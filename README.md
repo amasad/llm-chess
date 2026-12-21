@@ -66,4 +66,8 @@ The trainer saves checkpoints locally under `chess-trainer/artifacts/`. Training
 | [artifacts/learn](artifacts/learn/) | Interactive walkthrough |
 | [artifacts/chess](artifacts/chess/) | Playable chess client |
 
-This is a research release, not a copy of a running deployment. Some older chapters describe earlier versions. See [what is and isn't reproducible](RELEASE.md), [third-party notices](NOTICE.md) and [how to contribute](CONTRIBUTING.md).
+This is a research release, not a copy of a running deployment. Some older chapters describe earlier versions. See [what is and isn't reproducible](RELEASE.md) and [how to contribute](CONTRIBUTING.md).
+
+## License
+
+The project's original code and documentation are licensed under the [MIT License](LICENSE). See [third-party notices](NOTICE.md) for materials covered by other terms.

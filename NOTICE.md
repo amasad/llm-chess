@@ -1,6 +1,6 @@
 # Code and data notices
 
-Retain existing license and attribution notices. The original workspace package metadata identifies MIT for that package. This research snapshot does not grant a new blanket license over third-party code, datasets, model weights or generated material. Confirm the applicable terms before redistributing any of them.
+The [MIT License](LICENSE) covers this project's original code and documentation. Third-party code, datasets, model weights and other third-party material remain subject to their own terms. Retain their license and attribution notices.
 
 - Stockfish runs as a separate UCI engine and is not bundled. See [Stockfish](https://github.com/official-stockfish/Stockfish) for its source and GPL terms.
 - Lichess publishes open game and puzzle data at [database.lichess.org](https://database.lichess.org/). Review each source's terms before collecting data. No raw video transcript collection is included or licensed for redistribution here.
