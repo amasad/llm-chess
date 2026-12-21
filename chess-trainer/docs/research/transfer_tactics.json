@@ -1,0 +1,283 @@
+{
+  "inputs": "788516b009d7c5e445147595dbaeba20fdf8e005def157fed5d9e2d575e748fa",
+  "trace": "59fa4592b0442ab1bed00c004ade631f683e89927f3e5e97e0408a7bd66603f8",
+  "parity": {
+    "n": 120,
+    "same": 116,
+    "clear": 74,
+    "same_clear": 74,
+    "mean_abs": 0.047089602989832766,
+    "max_abs": 0.2839839940327238
+  },
+  "grades": "ce529c85344fb8a623237f5bd298509e1d81635eceb1bbe053c286de06f7d06c",
+  "sections": {
+    "fork": {
+      "n": 256,
+      "arms": {
+        "original": {
+          "correct": 82,
+          "top3": 182,
+          "severe": 169,
+          "mean_gap": 477.44921875
+        },
+        "D": {
+          "correct": 83,
+          "top3": 183,
+          "severe": 168,
+          "mean_gap": 479.80078125
+        },
+        "M": {
+          "correct": 83,
+          "top3": 181,
+          "severe": 168,
+          "mean_gap": 477.19140625
+        },
+        "E": {
+          "correct": 87,
+          "top3": 186,
+          "severe": 164,
+          "mean_gap": 463.16796875
+        },
+        "X": {
+          "correct": 82,
+          "top3": 183,
+          "severe": 169,
+          "mean_gap": 478.26953125
+        }
+      },
+      "comparisons": {
+        "D": {
+          "against": {
+            "original": {
+              "gain": 1,
+              "loss": 0,
+              "p": 1.0
+            },
+            "M": {
+              "gain": 0,
+              "loss": 0,
+              "p": 1.0
+            }
+          },
+          "passed": false
+        },
+        "E": {
+          "against": {
+            "D": {
+              "gain": 4,
+              "loss": 0,
+              "p": 0.125
+            },
+            "X": {
+              "gain": 5,
+              "loss": 0,
+              "p": 0.0625
+            }
+          },
+          "passed": false
+        }
+      }
+    },
+    "discovery": {
+      "n": 256,
+      "arms": {
+        "original": {
+          "correct": 62,
+          "top3": 126,
+          "severe": 192,
+          "mean_gap": 600.05859375
+        },
+        "D": {
+          "correct": 62,
+          "top3": 130,
+          "severe": 192,
+          "mean_gap": 599.56640625
+        },
+        "M": {
+          "correct": 62,
+          "top3": 126,
+          "severe": 192,
+          "mean_gap": 599.62109375
+        },
+        "E": {
+          "correct": 67,
+          "top3": 136,
+          "severe": 187,
+          "mean_gap": 588.16015625
+        },
+        "X": {
+          "correct": 65,
+          "top3": 130,
+          "severe": 189,
+          "mean_gap": 591.6015625
+        }
+      },
+      "comparisons": {
+        "D": {
+          "against": {
+            "original": {
+              "gain": 1,
+              "loss": 1,
+              "p": 1.0
+            },
+            "M": {
+              "gain": 2,
+              "loss": 2,
+              "p": 1.0
+            }
+          },
+          "passed": false
+        },
+        "E": {
+          "against": {
+            "D": {
+              "gain": 5,
+              "loss": 0,
+              "p": 0.0625
+            },
+            "X": {
+              "gain": 2,
+              "loss": 0,
+              "p": 0.5
+            }
+          },
+          "passed": false
+        }
+      }
+    },
+    "overload": {
+      "n": 256,
+      "arms": {
+        "original": {
+          "correct": 74,
+          "top3": 142,
+          "severe": 180,
+          "mean_gap": 502.1328125
+        },
+        "D": {
+          "correct": 74,
+          "top3": 141,
+          "severe": 180,
+          "mean_gap": 504.6875
+        },
+        "M": {
+          "correct": 75,
+          "top3": 144,
+          "severe": 179,
+          "mean_gap": 503.01171875
+        },
+        "E": {
+          "correct": 74,
+          "top3": 147,
+          "severe": 179,
+          "mean_gap": 504.28515625
+        },
+        "X": {
+          "correct": 74,
+          "top3": 140,
+          "severe": 180,
+          "mean_gap": 506.8359375
+        }
+      },
+      "comparisons": {
+        "D": {
+          "against": {
+            "original": {
+              "gain": 3,
+              "loss": 3,
+              "p": 1.0
+            },
+            "M": {
+              "gain": 2,
+              "loss": 3,
+              "p": 1.0
+            }
+          },
+          "passed": false
+        },
+        "E": {
+          "against": {
+            "D": {
+              "gain": 3,
+              "loss": 3,
+              "p": 1.0
+            },
+            "X": {
+              "gain": 3,
+              "loss": 3,
+              "p": 1.0
+            }
+          },
+          "passed": false
+        }
+      }
+    },
+    "all": {
+      "n": 768,
+      "arms": {
+        "original": {
+          "correct": 218,
+          "top3": 450,
+          "severe": 541,
+          "mean_gap": 526.546875
+        },
+        "D": {
+          "correct": 219,
+          "top3": 454,
+          "severe": 540,
+          "mean_gap": 528.0182291666666
+        },
+        "M": {
+          "correct": 220,
+          "top3": 451,
+          "severe": 539,
+          "mean_gap": 526.6080729166666
+        },
+        "E": {
+          "correct": 228,
+          "top3": 469,
+          "severe": 530,
+          "mean_gap": 518.5377604166666
+        },
+        "X": {
+          "correct": 221,
+          "top3": 453,
+          "severe": 538,
+          "mean_gap": 525.5690104166666
+        }
+      },
+      "comparisons": {
+        "D": {
+          "against": {
+            "original": {
+              "gain": 5,
+              "loss": 4,
+              "p": 1.0
+            },
+            "M": {
+              "gain": 4,
+              "loss": 5,
+              "p": 1.0
+            }
+          },
+          "passed": false
+        },
+        "E": {
+          "against": {
+            "D": {
+              "gain": 12,
+              "loss": 3,
+              "p": 0.03515625
+            },
+            "X": {
+              "gain": 10,
+              "loss": 3,
+              "p": 0.09228515625
+            }
+          },
+          "passed": false
+        }
+      }
+    }
+  }
+}

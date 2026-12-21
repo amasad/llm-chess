@@ -1,0 +1,281 @@
+{
+  "corpus_report": {
+    "total_rows_nominal": 400000,
+    "cot_fraction": 0.08,
+    "mod_fraction_of_total_tokens": 0.1,
+    "ctl_total_tokens": 49023458,
+    "target_slice_tokens": 4902345,
+    "modeling_slice": {
+      "rows": 27522,
+      "prompt_tokens": 3257462,
+      "loss_tokens": 1644915,
+      "total_tokens": 4902377,
+      "mean_total_tokens": 178.1,
+      "mean_loss_tokens": 59.8
+    },
+    "modeling_slice_task_mix": {
+      "legal_san_pgn": 2132,
+      "board_draw": 2092,
+      "legal_uci_pgn": 2240,
+      "uci2san": 2141,
+      "nextfen_uci": 2123,
+      "legal_san_fen": 2076,
+      "pgn2fen": 4211,
+      "san2uci": 2081,
+      "legal_uci_fen": 2139,
+      "nextfen_san": 2180,
+      "ucilist2fen": 4107
+    },
+    "removed_terse": {
+      "rows": 46430,
+      "total_tokens": 4902473
+    },
+    "cot_slice": {
+      "rows": 32000,
+      "prompt_tokens": 8681444,
+      "loss_tokens": 1502863,
+      "total_tokens": 10184307,
+      "mean_total_tokens": 318.3,
+      "mean_loss_tokens": 47.0
+    },
+    "loss_token_note": "terse rows carry ~5 loss tokens each; modeling completions are mostly loss-bearing, so at matched TOTAL tokens the mod arm sees far more loss-bearing tokens -- reported, favours mod, makes a LOSE strong and a FOLD one to read carefully",
+    "terse_pool_rows": 368000,
+    "cot_pool_rows": 32000,
+    "source_key": "egsweep_eg30_dataset_s400000",
+    "arms": {
+      "ctl": {
+        "arm": "ctl",
+        "modes": "terse,cot",
+        "rows": 400000,
+        "terse_rows": 368000,
+        "cot_rows": 32000,
+        "modeling_rows": 0,
+        "modeling_tokens": null,
+        "removed_terse": null,
+        "shuffle_seed": 492,
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "slice_source_key": null
+      },
+      "mod": {
+        "arm": "mod",
+        "modes": "terse,cot",
+        "rows": 381092,
+        "terse_rows": 321570,
+        "cot_rows": 32000,
+        "modeling_rows": 27522,
+        "modeling_tokens": {
+          "rows": 27522,
+          "prompt_tokens": 3257462,
+          "loss_tokens": 1644915,
+          "total_tokens": 4902377,
+          "mean_total_tokens": 178.1,
+          "mean_loss_tokens": 59.8
+        },
+        "removed_terse": {
+          "rows": 46430,
+          "total_tokens": 4902473
+        },
+        "shuffle_seed": 492,
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "slice_source_key": "chess_modeling_v1"
+      }
+    },
+    "steps_per_arm": {
+      "ctl": 3125,
+      "mod": 2978
+    }
+  },
+  "arms": {
+    "ctl": {
+      "checkpoint_id": "cmc_sft-f53cd36c",
+      "sampler_path": "tinker://sample-b997bcbb149b:train:0/sampler_weights/chess-sft-sampler-7c761f44",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.76,
+          "match_score": 0.33,
+          "avg_game_plies": 117.8,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 70.0,
+          "scored_moves": 2941,
+          "blunder_rate": 0.1914,
+          "severe_blunder_rate": 0.068,
+          "reached_winning": 29,
+          "won_from_winning": 11,
+          "conversion_rate": 0.3793,
+          "mate_in_one_offered": 36,
+          "mate_in_one_played": 13,
+          "mate_conversion_rate": 0.3611
+        },
+        "sampled": {
+          "completion_rate": 1.0,
+          "match_score": 0.48,
+          "avg_game_plies": 107.8,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "scored_moves": 2694,
+          "blunder_rate": 0.1578,
+          "severe_blunder_rate": 0.0535,
+          "reached_winning": 35,
+          "won_from_winning": 19,
+          "conversion_rate": 0.5429,
+          "mate_in_one_offered": 26,
+          "mate_in_one_played": 19,
+          "mate_conversion_rate": 0.7308
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.68,
+          "avg_game_plies": 112.8,
+          "games": 50,
+          "fallback_move_rate": 0.0135,
+          "max_game_fallback_share": 0.087,
+          "scored_moves": 2825,
+          "blunder_rate": 0.1628,
+          "severe_blunder_rate": 0.0506,
+          "reached_winning": 36,
+          "won_from_winning": 25,
+          "conversion_rate": 0.6944,
+          "mate_in_one_offered": 25,
+          "mate_in_one_played": 25,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 2825,
+          "greedy_legal": 2787,
+          "diverged": 747,
+          "greedy_illegal": 38,
+          "divergence_rate": 0.268,
+          "score_calls": 69075,
+          "calls_per_move": 24.5
+        },
+        "guard_fires": {
+          "draw-guard": 1,
+          "mate-guard": 97
+        }
+      },
+      "chess_modeling_diag": {
+        "state_tracking_exact": 0.0,
+        "legal_set_f1": 0.0155,
+        "conversion_exact": 0.0652,
+        "rows": 1291,
+        "label": "chessmodeling_ctl"
+      }
+    },
+    "mod": {
+      "checkpoint_id": "cmm_sft-9f4100a4",
+      "sampler_path": "tinker://sample-eb985b3189b9:train:0/sampler_weights/chess-sft-sampler-9e1b93b5",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.74,
+          "match_score": 0.37,
+          "avg_game_plies": 124.9,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 148.0,
+          "scored_moves": 3121,
+          "blunder_rate": 0.1365,
+          "severe_blunder_rate": 0.05,
+          "reached_winning": 24,
+          "won_from_winning": 13,
+          "conversion_rate": 0.5417,
+          "mate_in_one_offered": 20,
+          "mate_in_one_played": 14,
+          "mate_conversion_rate": 0.7
+        },
+        "sampled": {
+          "completion_rate": 1.0,
+          "match_score": 0.49,
+          "avg_game_plies": 116.0,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "scored_moves": 2901,
+          "blunder_rate": 0.1889,
+          "severe_blunder_rate": 0.0634,
+          "reached_winning": 30,
+          "won_from_winning": 14,
+          "conversion_rate": 0.4667,
+          "mate_in_one_offered": 29,
+          "mate_in_one_played": 15,
+          "mate_conversion_rate": 0.5172
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.68,
+          "avg_game_plies": 125.1,
+          "games": 50,
+          "fallback_move_rate": 0.0061,
+          "max_game_fallback_share": 0.0625,
+          "scored_moves": 3131,
+          "blunder_rate": 0.1817,
+          "severe_blunder_rate": 0.0498,
+          "reached_winning": 36,
+          "won_from_winning": 22,
+          "conversion_rate": 0.6111,
+          "mate_in_one_offered": 24,
+          "mate_in_one_played": 24,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 3131,
+          "greedy_legal": 3112,
+          "diverged": 791,
+          "greedy_illegal": 19,
+          "divergence_rate": 0.2542,
+          "score_calls": 73067,
+          "calls_per_move": 23.3
+        },
+        "guard_fires": {
+          "draw-guard": 6,
+          "mate-guard": 99
+        }
+      },
+      "chess_modeling_diag": {
+        "state_tracking_exact": 0.3921,
+        "legal_set_f1": 0.599,
+        "conversion_exact": 0.8828,
+        "rows": 1291,
+        "label": "chessmodeling_mod"
+      }
+    }
+  },
+  "parent_id": "commscale5_sft-3e25da17",
+  "prereg": {
+    "primary": "wide_bench sampled match_score (mod - ctl)",
+    "guards": [
+      "wide_bench_argmax greedy match_score",
+      "wide_bench sampled completion_rate"
+    ],
+    "noise_band": "2*sqrt(0.25/games) (~0.14 at 50 games)",
+    "FOLD": "mod wins the primary beyond noise with no guard tripped -> the modeling slice joins the standard recipe; a dose sweep is follow-up work, not run in this campaign",
+    "MATCH": "all axes inside the noise band -> lane CLOSED; scaling the slice up is pre-declared NOT to be the next step (data-scale lane lesson); diagnostic transfer recorded for the record",
+    "LOSE": "ctl wins the primary beyond noise, or mod trips a guard without winning the primary -> lane closed hard",
+    "diagnostic": "chess_modeling_eval state-tracking scores on both arms are a mechanism probe only, NEVER a verdict axis",
+    "baseline_diag": {
+      "state_tracking_exact": 0.0,
+      "legal_set_f1": 0.0053,
+      "conversion_exact": 0.0761,
+      "label": "shipped_default 2026-08-08"
+    }
+  },
+  "noise_threshold": 0.1414213562373095,
+  "outcome": "MATCH",
+  "notes": [
+    "sampled match (primary): mod - ctl = +0.010 (noise band +-0.14)",
+    "argmax match (shipped policy): mod - ctl = +0.000 (noise band +-0.14)",
+    "sampled completion (survival): mod - ctl = +0.000 (noise band +-0.14)",
+    "every axis inside the noise band -> MATCH (lane closes; scaling up is pre-declared not to be the answer)"
+  ]
+}

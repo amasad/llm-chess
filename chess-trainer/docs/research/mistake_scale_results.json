@@ -1,0 +1,92 @@
+{
+  "corpus_report": {
+    "total_rows": 400000,
+    "general_offset": 35760000,
+    "slice_key": "mistake_mix_sft_35d76d5f_cp100_g4000",
+    "slice_rows": 36871,
+    "upweight": 4,
+    "mist_terse_rows": 252516,
+    "mistake_fraction": 0.3687,
+    "realistic_counters": true,
+    "steps_per_arm": 3125,
+    "disjointness": "terse = cache tail rows [offset, offset+total) of the append-only dedup-by-FEN general cache, past every prior lineage's rows; the mist arm's terse rows are the first (total - slice*upweight) rows of ctl's"
+  },
+  "arms": {
+    "ctl": {
+      "checkpoint_id": "msc_sft-95282575",
+      "sampler_path": "tinker://sample-a3a3dd705321:train:0/sampler_weights/chess-sft-sampler-6bc7ea39",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.52,
+          "match_score": 0.21,
+          "avg_game_plies": 114.5,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 75.0,
+          "scored_moves": 2857,
+          "blunder_rate": 0.1362,
+          "severe_blunder_rate": 0.0452
+        },
+        "sampled": {
+          "completion_rate": 0.88,
+          "match_score": 0.41,
+          "avg_game_plies": 122.5,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 113.5,
+          "scored_moves": 3060,
+          "blunder_rate": 0.183,
+          "severe_blunder_rate": 0.0562
+        }
+      }
+    },
+    "mist": {
+      "checkpoint_id": "msm_sft-47abc7eb",
+      "sampler_path": "tinker://sample-3a8fdcafd3ba:train:0/sampler_weights/chess-sft-sampler-b04f0f34",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.52,
+          "match_score": 0.24,
+          "avg_game_plies": 80.3,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 57.0,
+          "scored_moves": 2002,
+          "blunder_rate": 0.2068,
+          "severe_blunder_rate": 0.0744
+        },
+        "sampled": {
+          "completion_rate": 0.76,
+          "match_score": 0.42,
+          "avg_game_plies": 114.1,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 58.0,
+          "scored_moves": 2850,
+          "blunder_rate": 0.1761,
+          "severe_blunder_rate": 0.0551
+        }
+      }
+    }
+  },
+  "deltas": {
+    "greedy": {
+      "blunder_rate": 0.0706,
+      "severe_blunder_rate": 0.0292,
+      "completion_rate": 0.0,
+      "match_score": 0.03
+    },
+    "sampled": {
+      "blunder_rate": -0.0069,
+      "severe_blunder_rate": -0.0011,
+      "completion_rate": -0.12,
+      "match_score": 0.01
+    }
+  },
+  "verdict": "NEUTRAL -- completion holds but blunder rate did not clear the 2pp bar even at 20k+ rows; own-mistake correction is now properly falsified as a blunder lever at this scale.",
+  "verdict_path": "chess-trainer/docs/research/MISTAKE_SCALE_VERDICT.md"
+}

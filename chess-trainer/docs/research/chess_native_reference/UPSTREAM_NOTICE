@@ -1,0 +1,11 @@
+Searchless Chess reference source attribution
+
+This experiment derives tokenization and action routines from Searchless Chess:
+https://github.com/google-deepmind/searchless_chess
+
+Upstream commit: 90ae0e6b121673fc3079aaeffa047580bb600c0a
+Copyright 2024 DeepMind Technologies Limited
+
+The upstream software is licensed under Apache License 2.0; see
+UPSTREAM_LICENSE. Model weights are separately licensed under Creative
+Commons Attribution 4.0 (CC-BY-4.0).

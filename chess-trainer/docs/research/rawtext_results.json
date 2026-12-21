@@ -1,0 +1,2741 @@
+{
+  "corpus_report": {
+    "total_rows_nominal": 400000,
+    "cot_fraction": 0.08,
+    "terse_rows": 368000,
+    "budget": {
+      "match_on": "total",
+      "target_tokens": 10184307,
+      "cot_slice": {
+        "rows": 32000,
+        "prompt_tokens": 8681444,
+        "loss_tokens": 1502863,
+        "total_tokens": 10184307,
+        "mean_total_tokens": 318.3,
+        "mean_loss_tokens": 47.0
+      },
+      "raw_slice": {
+        "rows": 19134,
+        "prompt_tokens": 57402,
+        "loss_tokens": 10127043,
+        "total_tokens": 10184445,
+        "mean_total_tokens": 532.3,
+        "mean_loss_tokens": 529.3
+      },
+      "raw_slice_per_source": {
+        "pgn": {
+          "rows": 18236,
+          "tokens": 9698081
+        },
+        "books": {
+          "rows": 856,
+          "tokens": 458557
+        },
+        "video": {
+          "rows": 42,
+          "tokens": 27807
+        }
+      },
+      "raw_pool_rows": 31307,
+      "raw_pool_tokens": 16661614,
+      "loss_token_ratio": 6.74
+    },
+    "terse_pool_rows": 368000,
+    "cot_pool_rows": 32000,
+    "source_key": "egsweep_eg30_dataset_s400000",
+    "arms": {
+      "ctl": {
+        "arm": "ctl",
+        "slice_kind": "commentary_cot",
+        "modes": "terse,cot",
+        "terse_rows": 368000,
+        "slice_rows": 32000,
+        "rows": 400000,
+        "shuffle_seed": 434,
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "slice_source_key": "egsweep_eg30_dataset_s400000",
+        "slice_tokens": {
+          "rows": 32000,
+          "prompt_tokens": 8681444,
+          "loss_tokens": 1502863,
+          "total_tokens": 10184307,
+          "mean_total_tokens": 318.3,
+          "mean_loss_tokens": 47.0
+        },
+        "terse_tokens_est": {
+          "total_tokens": 38862492,
+          "loss_tokens": 1843606
+        }
+      },
+      "raw": {
+        "arm": "raw",
+        "slice_kind": "rawtext",
+        "modes": "terse",
+        "terse_rows": 368000,
+        "slice_rows": 19134,
+        "rows": 387134,
+        "shuffle_seed": 434,
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "slice_source_key": "rawtext_chunks_v1",
+        "slice_tokens": {
+          "rows": 19134,
+          "prompt_tokens": 57402,
+          "loss_tokens": 10127043,
+          "total_tokens": 10184445,
+          "mean_total_tokens": 532.3,
+          "mean_loss_tokens": 529.3
+        },
+        "terse_tokens_est": {
+          "total_tokens": 38862492,
+          "loss_tokens": 1843606
+        }
+      }
+    },
+    "steps_per_arm": {
+      "ctl": 3125,
+      "raw": 3025
+    },
+    "identical_terse_base": "both arms train on the SAME 368,000 terse rows (the egsweep_eg30_dataset_s400000 corpus with its own CoT rows removed), so the only difference is whether the slice is structured commentary-CoT rows or raw prose chunks from the same sources"
+  },
+  "arms": {
+    "ctl": {
+      "checkpoint_id": "rtc_sft-b52157c9",
+      "sampler_path": "tinker://sample-289adf5db772:train:0/sampler_weights/chess-sft-sampler-87cc1472",
+      "slice_kind": "commentary_cot",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.68,
+          "match_score": 0.34,
+          "avg_game_plies": 110.0,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 58.5,
+          "scored_moves": 2745,
+          "blunder_rate": 0.1701,
+          "severe_blunder_rate": 0.0583,
+          "reached_winning": 27,
+          "won_from_winning": 14,
+          "conversion_rate": 0.5185,
+          "mate_in_one_offered": 22,
+          "mate_in_one_played": 15,
+          "mate_conversion_rate": 0.6818
+        },
+        "sampled": {
+          "completion_rate": 0.98,
+          "match_score": 0.52,
+          "avg_game_plies": 99.1,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 77.0,
+          "scored_moves": 2478,
+          "blunder_rate": 0.1683,
+          "severe_blunder_rate": 0.0577,
+          "reached_winning": 27,
+          "won_from_winning": 19,
+          "conversion_rate": 0.7037,
+          "mate_in_one_offered": 39,
+          "mate_in_one_played": 20,
+          "mate_conversion_rate": 0.5128
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.68,
+          "avg_game_plies": 120.8,
+          "games": 50,
+          "fallback_move_rate": 0.0102,
+          "max_game_fallback_share": 0.08,
+          "scored_moves": 3025,
+          "blunder_rate": 0.1891,
+          "severe_blunder_rate": 0.0602,
+          "reached_winning": 33,
+          "won_from_winning": 21,
+          "conversion_rate": 0.6364,
+          "mate_in_one_offered": 23,
+          "mate_in_one_played": 23,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 3025,
+          "greedy_legal": 2994,
+          "diverged": 818,
+          "greedy_illegal": 31,
+          "divergence_rate": 0.2732,
+          "score_calls": 72155,
+          "calls_per_move": 23.9
+        },
+        "guard_fires": {
+          "draw-guard": 7,
+          "mate-guard": 107
+        }
+      },
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.915,
+        "greedy_format_ok_rate": 0.925,
+        "sampled_legal_rate": 1.0,
+        "mean_regret_cp": 667.6994535519126,
+        "median_regret_cp": 15,
+        "best_move_rate": 0.3333333333333333,
+        "top3_rate": 0.5956284153005464,
+        "blunder_rate": 0.17486338797814208,
+        "severe_blunder_rate": 0.15300546448087432,
+        "mate_found_rate": 0.4,
+        "mate_avoided_rate": 0.6521739130434783,
+        "avg_reason_chars": 368.165,
+        "grounded_claim_rate": 0.9719626168224299,
+        "grounded_claims": 107,
+        "per_position": [
+          {
+            "legal": true,
+            "regret_cp": 103,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 50,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 9958,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 147,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 71,
+            "grounded_ok": 7,
+            "grounded_total": 7
+          },
+          {
+            "legal": true,
+            "regret_cp": 2,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 42,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 421,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 4,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 51,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 156,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 674,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 125,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 99,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 19,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 10218,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 304,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 9390,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 282,
+            "grounded_ok": 21,
+            "grounded_total": 24
+          },
+          {
+            "legal": true,
+            "regret_cp": 26,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 67,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 97,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 6,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 22,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 9416,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 123,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 10,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 31,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 433,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 100,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 11,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": true,
+            "regret_cp": 9877,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 14,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 70,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 9991,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 65,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": true,
+            "regret_cp": 103,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 468,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": true,
+            "regret_cp": 38,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 67,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 10259,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 589,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 2,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 213,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 107,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 135,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": true,
+            "regret_cp": 397,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 315,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 4,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 5,
+            "grounded_total": 5
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 2,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 71,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 9999,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 35,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 325,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 1,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 596,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 39,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 2,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 38,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": true,
+            "regret_cp": 1,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 66,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 181,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 274,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 8811,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 130,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 9,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 86,
+            "grounded_ok": 2,
+            "grounded_total": 2
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 52,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 553,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 4,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 17,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 20,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 96,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 1,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 130,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 43,
+            "grounded_total": 43
+          },
+          {
+            "legal": true,
+            "regret_cp": 312,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 7,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 42,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 79,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 2,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 781,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 92,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 2,
+            "grounded_total": 2
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 43,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 10,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 2,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 3,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 68,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 10755,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 50,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 147,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": true,
+            "regret_cp": 94,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 445,
+            "grounded_ok": 16,
+            "grounded_total": 16
+          },
+          {
+            "legal": true,
+            "regret_cp": 9,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 10460,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 15,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 10,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 18,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 33,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 76,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 352,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 340,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 333,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 2,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 15,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 233,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 32,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 19,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 6,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 23,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 19,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 44,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 144,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 171,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 14,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 1,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 51,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 14,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 48,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 14,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 50,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": true,
+            "regret_cp": 0,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          }
+        ]
+      }
+    },
+    "raw": {
+      "checkpoint_id": "rtr_sft-c6670465",
+      "sampler_path": "tinker://sample-fde6ceae8ff1:train:0/sampler_weights/chess-sft-sampler-285d61ad",
+      "slice_kind": "rawtext",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.82,
+          "match_score": 0.43,
+          "avg_game_plies": 123.6,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 71.0,
+          "scored_moves": 3091,
+          "blunder_rate": 0.1508,
+          "severe_blunder_rate": 0.0508,
+          "reached_winning": 37,
+          "won_from_winning": 16,
+          "conversion_rate": 0.4324,
+          "mate_in_one_offered": 32,
+          "mate_in_one_played": 16,
+          "mate_conversion_rate": 0.5
+        },
+        "sampled": {
+          "completion_rate": 0.94,
+          "match_score": 0.59,
+          "avg_game_plies": 94.5,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 80.0,
+          "scored_moves": 2365,
+          "blunder_rate": 0.1801,
+          "severe_blunder_rate": 0.0689,
+          "reached_winning": 37,
+          "won_from_winning": 25,
+          "conversion_rate": 0.6757,
+          "mate_in_one_offered": 38,
+          "mate_in_one_played": 25,
+          "mate_conversion_rate": 0.6579
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.66,
+          "avg_game_plies": 120.7,
+          "games": 50,
+          "fallback_move_rate": 0.0129,
+          "max_game_fallback_share": 0.1111,
+          "scored_moves": 3022,
+          "blunder_rate": 0.1843,
+          "severe_blunder_rate": 0.0543,
+          "reached_winning": 35,
+          "won_from_winning": 23,
+          "conversion_rate": 0.6571,
+          "mate_in_one_offered": 25,
+          "mate_in_one_played": 25,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 3022,
+          "greedy_legal": 2983,
+          "diverged": 799,
+          "greedy_illegal": 39,
+          "divergence_rate": 0.2679,
+          "score_calls": 72166,
+          "calls_per_move": 23.9
+        },
+        "guard_fires": {
+          "draw-guard": 5,
+          "mate-guard": 115
+        }
+      },
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.0,
+        "greedy_format_ok_rate": 0.0,
+        "sampled_legal_rate": 0.0,
+        "mean_regret_cp": null,
+        "median_regret_cp": null,
+        "best_move_rate": 0.0,
+        "top3_rate": 0.0,
+        "blunder_rate": 0.0,
+        "severe_blunder_rate": 0.0,
+        "mate_found_rate": 0.0,
+        "mate_avoided_rate": 0.0,
+        "avg_reason_chars": 3984.665,
+        "grounded_claim_rate": 0.632420091324201,
+        "grounded_claims": 438,
+        "per_position": [
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 1
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 30,
+            "grounded_total": 30
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 91,
+            "grounded_total": 101
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 84,
+            "grounded_total": 84
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 2,
+            "grounded_total": 2
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 40,
+            "grounded_total": 75
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 78
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 37
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 14,
+            "grounded_total": 14
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 1,
+            "grounded_total": 1
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 14,
+            "grounded_total": 14
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          },
+          {
+            "legal": false,
+            "regret_cp": null,
+            "grounded_ok": 0,
+            "grounded_total": 0
+          }
+        ]
+      }
+    }
+  },
+  "parent_id": "commscale5_sft-3e25da17",
+  "noise_threshold": 0.1414213562373095,
+  "outcome": "MATCH",
+  "notes": [
+    "sampled match (primary): raw - ctl = +0.070 (noise band +-0.14)",
+    "argmax match (shipped policy): raw - ctl = -0.020 (noise band +-0.14)",
+    "sampled completion (survival): raw - ctl = -0.040 (noise band +-0.14)",
+    "every axis inside the noise band -> MATCH"
+  ],
+  "supply": {
+    "raw": {
+      "books": {
+        "rows": 1311,
+        "tokens": 701166,
+        "docs": 14,
+        "duplicate_rows": 0
+      },
+      "video": {
+        "rows": 63,
+        "tokens": 41836,
+        "docs": 44,
+        "duplicate_rows": 0
+      },
+      "pgn": {
+        "rows": 29933,
+        "tokens": 15877015,
+        "docs": 35786,
+        "duplicate_rows": 32
+      }
+    },
+    "raw_total_tokens": 16620017,
+    "raw_total_rows": 31307,
+    "structured": {
+      "commentary_cot_cp15_v5": {
+        "rows": 162687,
+        "sources": null
+      },
+      "commentary_cot_cp15_v7": {
+        "rows": 162883,
+        "sources": null
+      },
+      "commentary_cot_cp15_v8": {
+        "rows": 162889,
+        "sources": null
+      }
+    }
+  }
+}

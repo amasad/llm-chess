@@ -1,0 +1,81 @@
+{
+  "task": 411,
+  "run_id": "conversion_rl",
+  "shakedown": false,
+  "parent": "commscale5_sft-3e25da17",
+  "recipe": {
+    "provider": "tinker",
+    "lora_rank": 128,
+    "positions": "static won-position corpus (2354 rows {'crushing': 378, 'mate': 316, 'winning': 1660}), stratified round-robin; on-policy harvest OFF",
+    "reward": "cp-loss vs best + conversion shaping (threshold-crossing penalty 0.5 below +300cp, full on a non-checkmate game end; mate credit 0.5, stall x0.4)",
+    "rehearsal": "weight 1.0 batch 112, anchor rebuilt from commscale5_sft_sampler",
+    "boundary_gate": true,
+    "lr": "2e-5",
+    "chunks": 1,
+    "chunk_steps": 4,
+    "gate_games": 20
+  },
+  "reward_decomposition": {
+    "candidates": 1024,
+    "legal_rate": 0.9893,
+    "var_share_within_group": {
+      "legality": 0.0537,
+      "cp_loss": 0.7926,
+      "conv_mate": 0.0591,
+      "conv_drop": 0.0946,
+      "var_total": 0.1214
+    },
+    "conversion_var_share_within_group": 0.1537,
+    "drop_fire_rate_legal": 0.0849,
+    "mate_fire_rate_legal": 0.0602,
+    "argmax_changed_rate": 0.0,
+    "gate": {
+      "var_share_min": 0.05,
+      "drop_fire_rate_min": 0.05
+    },
+    "pass": true
+  },
+  "chunks_benched": [
+    {
+      "chunk": 1,
+      "steps_total": 4,
+      "sampler_path": "tinker://sample-df814633c41f:train:0/sampler_weights/chess-rl-sampler-e6dd2477",
+      "greedy": {
+        "completion_rate": 0.85,
+        "match_score": 0.425,
+        "avg_game_plies": 149.9,
+        "games": 20,
+        "fallback_move_rate": 0.0,
+        "median_forfeit_ply": 109.0,
+        "scored_moves": 1499,
+        "blunder_rate": 0.1381,
+        "severe_blunder_rate": 0.044,
+        "reached_winning": 15,
+        "won_from_winning": 5,
+        "conversion_rate": 0.3333,
+        "mate_in_one_offered": 8,
+        "mate_in_one_played": 5,
+        "mate_conversion_rate": 0.625
+      },
+      "sampled": {
+        "completion_rate": 0.85,
+        "match_score": 0.45,
+        "avg_game_plies": 115.3,
+        "games": 20,
+        "fallback_move_rate": 0.0,
+        "median_forfeit_ply": 75.0,
+        "scored_moves": 1153,
+        "blunder_rate": 0.1778,
+        "severe_blunder_rate": 0.0538,
+        "reached_winning": 12,
+        "won_from_winning": 6,
+        "conversion_rate": 0.5,
+        "mate_in_one_offered": 14,
+        "mate_in_one_played": 6,
+        "mate_conversion_rate": 0.4286
+      }
+    }
+  ],
+  "gate_note": "The 20+20 completion gate is a stop signal only. Promotion-shaped verdict (always-score wide bench + conversion metrics + Elo rung vs the parent) is run separately and written to the verdict doc.",
+  "finished": "2026-08-03T09:05:05Z"
+}

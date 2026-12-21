@@ -1,0 +1,385 @@
+{
+  "corpus_report": {
+    "total_rows": 160000,
+    "general_offset": 24880000,
+    "cot_key": "mixfrontier2_cot_gpt-5.6-luna_cp15_mp40_s20000",
+    "cot_rows": 12273,
+    "mix_terse_rows": 147727,
+    "cot_fraction": 0.0767,
+    "slices": {
+      "mix": {
+        "key": "mixfrontier2_cot_gpt-5.6-luna_cp15_mp40_s20000",
+        "rows": 12273
+      },
+      "openings": {
+        "key": "openings_elite_cp15_p16_s12273",
+        "rows": 12273
+      },
+      "syn": {
+        "key": "mixed_cot_d12_k3_mp40_s5000_sub12273_seed0",
+        "rows": 12273
+      }
+    },
+    "syn_key": "mixed_cot_d12_k3_mp40_s5000_sub12273_seed0",
+    "syn_source_key": "mixed_cot_d12_k3_mp40_s5000",
+    "syn_rows": 12273,
+    "steps_per_arm": 1250,
+    "disjointness": "terse = cache tail rows [offset, offset+total) of the append-only dedup-by-FEN general cache; each non-terse arm's terse rows are the first (total - slice) rows of arm A's slice"
+  },
+  "arms": {
+    "terse": {
+      "checkpoint_id": "abt_sft-e7053704",
+      "sampler_path": "tinker://sample-d764f1abd7e6:train:0/sampler_weights/chess-sft-sampler-2e727cca",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.34,
+          "match_score": 0.11,
+          "avg_game_plies": 68.7,
+          "games": 50,
+          "fallback_move_rate": 0,
+          "median_forfeit_ply": 59,
+          "scored_moves": 1709,
+          "blunder_rate": 0.2071,
+          "severe_blunder_rate": 0.0714
+        },
+        "sampled": {
+          "completion_rate": 0.6,
+          "match_score": 0.2,
+          "avg_game_plies": 100.3,
+          "games": 50,
+          "fallback_move_rate": 0,
+          "median_forfeit_ply": 119,
+          "scored_moves": 2500,
+          "blunder_rate": 0.2136,
+          "severe_blunder_rate": 0.0796
+        }
+      }
+    },
+    "mix": {
+      "checkpoint_id": "abm_sft-2f132e5f",
+      "sampler_path": "tinker://sample-a7bf678e4060:train:0/sampler_weights/chess-sft-sampler-de979832",
+      "wide_bench": {
+        "games": 150,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.4867,
+          "match_score": 0.1533,
+          "avg_game_plies": 103.8,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 87.0,
+          "scored_moves": 7758,
+          "blunder_rate": 0.1651,
+          "severe_blunder_rate": 0.051
+        },
+        "sampled": {
+          "completion_rate": 0.9467,
+          "match_score": 0.4133,
+          "avg_game_plies": 122.7,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 153.0,
+          "scored_moves": 9196,
+          "blunder_rate": 0.1715,
+          "severe_blunder_rate": 0.0545
+        }
+      }
+    },
+    "syn": {
+      "checkpoint_id": "abs_sft-a95710fe",
+      "sampler_path": "tinker://sample-46890d7449e2:train:0/sampler_weights/chess-sft-sampler-ac804e31",
+      "wide_bench": {
+        "games": 150,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.4667,
+          "match_score": 0.2,
+          "avg_game_plies": 91.8,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 79.0,
+          "scored_moves": 6859,
+          "blunder_rate": 0.1876,
+          "severe_blunder_rate": 0.059
+        },
+        "sampled": {
+          "completion_rate": 0.7467,
+          "match_score": 0.3267,
+          "avg_game_plies": 112.6,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 106.5,
+          "scored_moves": 8435,
+          "blunder_rate": 0.1828,
+          "severe_blunder_rate": 0.0541
+        }
+      }
+    },
+    "commentary": {
+      "checkpoint_id": "abc_sft-e6c79e15",
+      "sampler_path": "tinker://sample-03f963f31db7:train:0/sampler_weights/chess-sft-sampler-3f3abaa1",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.72,
+          "match_score": 0.43,
+          "avg_game_plies": 100.6,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 109.5,
+          "scored_moves": 2514,
+          "blunder_rate": 0.1591,
+          "severe_blunder_rate": 0.0549
+        },
+        "sampled": {
+          "completion_rate": 0.94,
+          "match_score": 0.54,
+          "avg_game_plies": 123.4,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 137.0,
+          "scored_moves": 3087,
+          "blunder_rate": 0.1629,
+          "severe_blunder_rate": 0.0544
+        }
+      }
+    },
+    "v2commentary": {
+      "checkpoint_id": "abv_sft-f060a9ce",
+      "sampler_path": "tinker://sample-6e1c2db02224:train:0/sampler_weights/chess-sft-sampler-9ed3a4e7",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.72,
+          "match_score": 0.45,
+          "avg_game_plies": 113.8,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 70.5,
+          "scored_moves": 2844,
+          "blunder_rate": 0.1368,
+          "severe_blunder_rate": 0.0429
+        },
+        "sampled": {
+          "completion_rate": 0.92,
+          "match_score": 0.42,
+          "avg_game_plies": 120.0,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 63.5,
+          "scored_moves": 2999,
+          "blunder_rate": 0.1754,
+          "severe_blunder_rate": 0.059
+        }
+      }
+    },
+    "v3commentary": {
+      "checkpoint_id": "ab3_sft-1c2e98f3",
+      "sampler_path": "tinker://sample-e7ac3ee1f3ab:train:0/sampler_weights/chess-sft-sampler-afd4ea06",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.64,
+          "match_score": 0.28,
+          "avg_game_plies": 119.9,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 77.5,
+          "scored_moves": 2992,
+          "blunder_rate": 0.1648,
+          "severe_blunder_rate": 0.0518
+        },
+        "sampled": {
+          "completion_rate": 0.94,
+          "match_score": 0.41,
+          "avg_game_plies": 120.0,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 64.0,
+          "scored_moves": 2999,
+          "blunder_rate": 0.1797,
+          "severe_blunder_rate": 0.0534
+        }
+      }
+    },
+    "dose16": {
+      "checkpoint_id": "abd16_sft-a2715bc9",
+      "sampler_path": "tinker://sample-82c744289bfb:train:0/sampler_weights/chess-sft-sampler-d98266c0",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.5,
+          "match_score": 0.26,
+          "avg_game_plies": 88.4,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 83.0,
+          "scored_moves": 2204,
+          "blunder_rate": 0.1788,
+          "severe_blunder_rate": 0.0567
+        },
+        "sampled": {
+          "completion_rate": 0.84,
+          "match_score": 0.36,
+          "avg_game_plies": 124.7,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 107.5,
+          "scored_moves": 3114,
+          "blunder_rate": 0.1667,
+          "severe_blunder_rate": 0.0591
+        }
+      }
+    },
+    "dose24": {
+      "checkpoint_id": "abd24_sft-3743ecdf",
+      "sampler_path": "tinker://sample-34ea97b249f1:train:0/sampler_weights/chess-sft-sampler-37df00a4",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.68,
+          "match_score": 0.32,
+          "avg_game_plies": 119.8,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 86.0,
+          "scored_moves": 2990,
+          "blunder_rate": 0.1629,
+          "severe_blunder_rate": 0.0548
+        },
+        "sampled": {
+          "completion_rate": 0.92,
+          "match_score": 0.52,
+          "avg_game_plies": 126.4,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 103.5,
+          "scored_moves": 3160,
+          "blunder_rate": 0.1582,
+          "severe_blunder_rate": 0.0519
+        }
+      }
+    },
+    "openings": {
+      "checkpoint_id": "abo_sft-391afed1",
+      "sampler_path": "tinker://sample-2eaa33a1121a:train:0/sampler_weights/chess-sft-sampler-230f1d40",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.52,
+          "match_score": 0.26,
+          "avg_game_plies": 90.2,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 80.0,
+          "scored_moves": 2248,
+          "blunder_rate": 0.1882,
+          "severe_blunder_rate": 0.0583
+        },
+        "sampled": {
+          "completion_rate": 0.8,
+          "match_score": 0.26,
+          "avg_game_plies": 120.1,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 137.5,
+          "scored_moves": 2996,
+          "blunder_rate": 0.2006,
+          "severe_blunder_rate": 0.0751
+        }
+      }
+    }
+  },
+  "step0_mix_sft_wide_bench": {
+    "games": 50,
+    "vs_stockfish_skill": 0,
+    "greedy": {
+      "completion_rate": 0.54,
+      "match_score": 0.26,
+      "avg_game_plies": 98.2,
+      "games": 50,
+      "fallback_move_rate": 0,
+      "median_forfeit_ply": 62,
+      "scored_moves": 2450,
+      "blunder_rate": 0.1657,
+      "severe_blunder_rate": 0.0498
+    },
+    "sampled": {
+      "completion_rate": 0.96,
+      "match_score": 0.49,
+      "avg_game_plies": 129.2,
+      "games": 50,
+      "fallback_move_rate": 0,
+      "median_forfeit_ply": 109.5,
+      "scored_moves": 3231,
+      "blunder_rate": 0.1662,
+      "severe_blunder_rate": 0.052
+    }
+  },
+  "noise_threshold": 0.1414213562373095,
+  "verdict": "COT-AS-REGULARIZER IS REAL -- at a fixed budget, swapping 12,273 terse rows for CoT rows lifted sampled match score by +0.21 (> 0.14 noise); future terse corpora should include a ~8% CoT slice. || ARM SYN (`mixed_cot_d12_k3_mp40_s5000_sub12273_seed0`): sampled match +0.13 vs terse, -0.09 vs the gpt mix arm (noise +/-0.14) -- does NOT replicate the CoT lift beyond noise -- keep the engine-templated/gpt slices. || ARM OPENINGS (`openings_elite_cp15_p16_s12273`): sampled match +0.06 vs terse, -0.15 vs the gpt mix arm (noise +/-0.14) -- does NOT replicate the CoT lift beyond noise -- keep the engine-templated/gpt slices.",
+  "syn_verdict": "INCONCLUSIVE -- synthetic neither clearly matches gpt (syn-gpt -0.09) nor beats terse beyond noise (syn-terse +0.13, noise +/-0.14); gpt traces stay the standard until a bigger bench says otherwise.",
+  "dose_verdict": "DOSE IS NOT THE BINDING CONSTRAINT -- no dose arm beats the 8% control beyond +/-0.14 noise; keep the ~8% default and record the dose curve.",
+  "cot_interface": {
+    "v3commentary": {
+      "positions": 200,
+      "greedy_legal_rate": 0.815,
+      "greedy_format_ok_rate": 0.82,
+      "sampled_legal_rate": 0.98,
+      "mean_regret_cp": 787.4110429447853,
+      "median_regret_cp": 38,
+      "best_move_rate": 0.25153374233128833,
+      "top3_rate": 0.4601226993865031,
+      "blunder_rate": 0.20245398773006135,
+      "severe_blunder_rate": 0.15337423312883436,
+      "mate_found_rate": 0.3,
+      "mate_avoided_rate": 0.782608695652174,
+      "avg_reason_chars": 995.995,
+      "grounded_claim_rate": 0.4230769230769231,
+      "grounded_claims": 26
+    },
+    "dose16": {
+      "positions": 200,
+      "greedy_legal_rate": 0.96,
+      "greedy_format_ok_rate": 0.96,
+      "sampled_legal_rate": 0.995,
+      "mean_regret_cp": 728.1041666666666,
+      "median_regret_cp": 29.0,
+      "best_move_rate": 0.3020833333333333,
+      "top3_rate": 0.4791666666666667,
+      "blunder_rate": 0.18229166666666666,
+      "severe_blunder_rate": 0.15104166666666666,
+      "mate_found_rate": 0.2,
+      "mate_avoided_rate": 0.9130434782608695,
+      "avg_reason_chars": 137.98,
+      "grounded_claim_rate": 1.0,
+      "grounded_claims": 1
+    },
+    "dose24": {
+      "positions": 200,
+      "greedy_legal_rate": 0.84,
+      "greedy_format_ok_rate": 0.85,
+      "sampled_legal_rate": 0.985,
+      "mean_regret_cp": 851.4880952380952,
+      "median_regret_cp": 42.0,
+      "best_move_rate": 0.27380952380952384,
+      "top3_rate": 0.39285714285714285,
+      "blunder_rate": 0.23809523809523808,
+      "severe_blunder_rate": 0.20833333333333334,
+      "mate_found_rate": 0.2,
+      "mate_avoided_rate": 0.8260869565217391,
+      "avg_reason_chars": 823.7,
+      "grounded_claim_rate": 0.18783542039355994,
+      "grounded_claims": 559
+    }
+  },
+  "verdict_path": "chess-trainer/docs/research/COT_AB_VERDICT.md"
+}

@@ -1,0 +1,350 @@
+{
+  "corpus_report": {
+    "total_rows": 400000,
+    "general_offset": 38920000,
+    "endgame_slice_key": "egsweep_endgame_slice_seed2000_s240000",
+    "endgame_slice_rows": 240000,
+    "arms": {
+      "ctl": {
+        "arm": "ctl",
+        "endgame_fraction": 0.0,
+        "endgame_rows": 0,
+        "general_rows": 400000,
+        "post_blend_endgame_fraction": 0.0,
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v5",
+          "cot_rows": 32000,
+          "cot_fraction": 0.08,
+          "total_rows": 400000,
+          "opted_out": false,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "general_offset": 38920000,
+        "endgame_slice_key": "egsweep_endgame_slice_seed2000_s240000",
+        "shuffle_seed": 371,
+        "realistic_counters": true
+      },
+      "eg30": {
+        "arm": "eg30",
+        "endgame_fraction": 0.3,
+        "endgame_rows": 120000,
+        "general_rows": 280000,
+        "post_blend_endgame_fraction": 0.276,
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v5",
+          "cot_rows": 32000,
+          "cot_fraction": 0.08,
+          "total_rows": 400000,
+          "opted_out": false,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "general_offset": 38920000,
+        "endgame_slice_key": "egsweep_endgame_slice_seed2000_s240000",
+        "shuffle_seed": 371,
+        "realistic_counters": true
+      },
+      "eg45": {
+        "arm": "eg45",
+        "endgame_fraction": 0.45,
+        "endgame_rows": 180000,
+        "general_rows": 220000,
+        "post_blend_endgame_fraction": 0.414,
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v5",
+          "cot_rows": 32000,
+          "cot_fraction": 0.08,
+          "total_rows": 400000,
+          "opted_out": false,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "general_offset": 38920000,
+        "endgame_slice_key": "egsweep_endgame_slice_seed2000_s240000",
+        "shuffle_seed": 371,
+        "realistic_counters": true
+      },
+      "eg60": {
+        "arm": "eg60",
+        "endgame_fraction": 0.6,
+        "endgame_rows": 240000,
+        "general_rows": 160000,
+        "post_blend_endgame_fraction": 0.552,
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v5",
+          "cot_rows": 32000,
+          "cot_fraction": 0.08,
+          "total_rows": 400000,
+          "opted_out": false,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "general_offset": 38920000,
+        "endgame_slice_key": "egsweep_endgame_slice_seed2000_s240000",
+        "shuffle_seed": 371,
+        "realistic_counters": true
+      }
+    },
+    "steps_per_arm": 3125,
+    "disjointness": "general = cache tail rows [offset, offset+total) of the append-only dedup-by-FEN general cache, past every prior lineage's consumption (high-water: commscale5's 36.92M+2M); endgame = fresh seed-2000+ Syzygy lineage FEN-deduped against every prior endgame_seed* cache and all <=5-piece general FENs in [0, offset+total); arms are nested prefixes of the same two pools, so they differ ONLY in composition"
+  },
+  "parent_id": "commscale5_sft-3e25da17",
+  "parent_pack": {
+    "positions": 200,
+    "unmatched_legal_moves": 0,
+    "greedy_legal_rate": 1.0,
+    "mean_regret_cp": 589.2,
+    "strata": {
+      "defensive": {
+        "positions": 42,
+        "legal_rate": 1.0,
+        "mean_regret_cp": 95.0
+      },
+      "endgame": {
+        "positions": 42,
+        "legal_rate": 1.0,
+        "mean_regret_cp": 292.7
+      },
+      "midgame": {
+        "positions": 41,
+        "legal_rate": 1.0,
+        "mean_regret_cp": 78.6
+      },
+      "onpolicy_holdout": {
+        "positions": 34,
+        "legal_rate": 1.0,
+        "mean_regret_cp": 35.4
+      },
+      "tactics": {
+        "positions": 41,
+        "legal_rate": 1.0,
+        "mean_regret_cp": 2368.9
+      }
+    }
+  },
+  "arms": {
+    "ctl": {
+      "checkpoint_id": "egc_sft-bdb46f4e",
+      "sampler_path": "tinker://sample-192fd793b4f4:train:0/sampler_weights/chess-sft-sampler-825bb14e",
+      "endgame_fraction": 0.0,
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.62,
+          "match_score": 0.3,
+          "avg_game_plies": 126.6,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 105.0,
+          "scored_moves": 3161,
+          "blunder_rate": 0.1553,
+          "severe_blunder_rate": 0.0462
+        },
+        "sampled": {
+          "completion_rate": 0.96,
+          "match_score": 0.56,
+          "avg_game_plies": 117.4,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 182.0,
+          "scored_moves": 2935,
+          "blunder_rate": 0.1635,
+          "severe_blunder_rate": 0.0569
+        }
+      },
+      "paired_regret": {
+        "defensive": {
+          "n": 42,
+          "mean_regret_delta_cp": 0.7
+        },
+        "endgame": {
+          "n": 42,
+          "mean_regret_delta_cp": -223.4
+        },
+        "midgame": {
+          "n": 41,
+          "mean_regret_delta_cp": 227.7
+        },
+        "onpolicy_holdout": {
+          "n": 34,
+          "mean_regret_delta_cp": -0.8
+        },
+        "tactics": {
+          "n": 40,
+          "mean_regret_delta_cp": -240.5
+        }
+      }
+    },
+    "eg30": {
+      "checkpoint_id": "eg30_sft-ccbf713a",
+      "sampler_path": "tinker://sample-92673c0a3566:train:0/sampler_weights/chess-sft-sampler-72cc9eff",
+      "endgame_fraction": 0.3,
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.88,
+          "match_score": 0.49,
+          "avg_game_plies": 102.4,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 102.0,
+          "scored_moves": 2559,
+          "blunder_rate": 0.1575,
+          "severe_blunder_rate": 0.0492
+        },
+        "sampled": {
+          "completion_rate": 0.92,
+          "match_score": 0.41,
+          "avg_game_plies": 111.7,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 99.5,
+          "scored_moves": 2790,
+          "blunder_rate": 0.1935,
+          "severe_blunder_rate": 0.0634
+        }
+      },
+      "paired_regret": {
+        "defensive": {
+          "n": 42,
+          "mean_regret_delta_cp": 2.5
+        },
+        "endgame": {
+          "n": 42,
+          "mean_regret_delta_cp": -218.4
+        },
+        "midgame": {
+          "n": 41,
+          "mean_regret_delta_cp": -6.7
+        },
+        "onpolicy_holdout": {
+          "n": 34,
+          "mean_regret_delta_cp": -4.2
+        },
+        "tactics": {
+          "n": 40,
+          "mean_regret_delta_cp": -16.0
+        }
+      }
+    },
+    "eg45": {
+      "checkpoint_id": "eg45_sft-d4f52aea",
+      "sampler_path": "tinker://sample-5068724e9751:train:0/sampler_weights/chess-sft-sampler-7db765eb",
+      "endgame_fraction": 0.45,
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.74,
+          "match_score": 0.35,
+          "avg_game_plies": 95.6,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 61.0,
+          "scored_moves": 2387,
+          "blunder_rate": 0.1789,
+          "severe_blunder_rate": 0.0545
+        },
+        "sampled": {
+          "completion_rate": 0.9,
+          "match_score": 0.4,
+          "avg_game_plies": 114.6,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 63.0,
+          "scored_moves": 2864,
+          "blunder_rate": 0.1795,
+          "severe_blunder_rate": 0.0527
+        }
+      },
+      "paired_regret": {
+        "defensive": {
+          "n": 42,
+          "mean_regret_delta_cp": -19.2
+        },
+        "endgame": {
+          "n": 42,
+          "mean_regret_delta_cp": 47.3
+        },
+        "midgame": {
+          "n": 41,
+          "mean_regret_delta_cp": 26.2
+        },
+        "onpolicy_holdout": {
+          "n": 34,
+          "mean_regret_delta_cp": -1.2
+        },
+        "tactics": {
+          "n": 41,
+          "mean_regret_delta_cp": 14.9
+        }
+      }
+    },
+    "eg60": {
+      "checkpoint_id": "eg60_sft-997a269b",
+      "sampler_path": "tinker://sample-a30f2ae107f3:train:0/sampler_weights/chess-sft-sampler-174191d6",
+      "endgame_fraction": 0.6,
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.62,
+          "match_score": 0.38,
+          "avg_game_plies": 100.1,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 53.0,
+          "scored_moves": 2499,
+          "blunder_rate": 0.1485,
+          "severe_blunder_rate": 0.0556
+        },
+        "sampled": {
+          "completion_rate": 0.92,
+          "match_score": 0.48,
+          "avg_game_plies": 124.5,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 70.5,
+          "scored_moves": 3113,
+          "blunder_rate": 0.1796,
+          "severe_blunder_rate": 0.062
+        }
+      },
+      "paired_regret": {
+        "defensive": {
+          "n": 42,
+          "mean_regret_delta_cp": -11.3
+        },
+        "endgame": {
+          "n": 42,
+          "mean_regret_delta_cp": -212.9
+        },
+        "midgame": {
+          "n": 41,
+          "mean_regret_delta_cp": -5.2
+        },
+        "onpolicy_holdout": {
+          "n": 34,
+          "mean_regret_delta_cp": -5.9
+        },
+        "tactics": {
+          "n": 41,
+          "mean_regret_delta_cp": -230.2
+        }
+      }
+    }
+  },
+  "noise_threshold": 0.1414213562373095,
+  "recommendation": "recommend ~30% pre-blend endgame fraction (arm eg30: greedy completion 62->88%, +0.19 greedy match, no paired midgame cost; curve peaks at ~30% and declines above). Auto-guard suggestion of 60% overridden on manual review -- see EGSWEEP_VERDICT.md."
+}

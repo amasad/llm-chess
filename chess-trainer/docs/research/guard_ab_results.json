@@ -1,0 +1,239 @@
+{
+  "arms": {
+    "guards": {
+      "policy": "shipped argmax-legal on every move (always-score) + opening variance + finishing guards (mate, draw)",
+      "levels": [
+        {
+          "opponent_elo": 1320,
+          "games": 40,
+          "wins": 19,
+          "draws": 7,
+          "losses": 14,
+          "score": 0.5625,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "random_fires": 0,
+          "random_fallback_games": 0,
+          "honest_completions": 40,
+          "avg_game_plies": 101.5
+        },
+        {
+          "opponent_elo": 1500,
+          "games": 40,
+          "wins": 6,
+          "draws": 12,
+          "losses": 22,
+          "score": 0.3,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "random_fires": 0,
+          "random_fallback_games": 0,
+          "honest_completions": 40,
+          "avg_game_plies": 137.1
+        },
+        {
+          "opponent_elo": 1700,
+          "games": 40,
+          "wins": 6,
+          "draws": 6,
+          "losses": 28,
+          "score": 0.225,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "random_fires": 0,
+          "random_fallback_games": 0,
+          "honest_completions": 40,
+          "avg_game_plies": 122.3
+        },
+        {
+          "opponent_elo": 1900,
+          "games": 40,
+          "wins": 5,
+          "draws": 9,
+          "losses": 26,
+          "score": 0.2375,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "random_fires": 0,
+          "random_fallback_games": 0,
+          "honest_completions": 40,
+          "avg_game_plies": 114.1
+        }
+      ],
+      "elo": {
+        "display": "1439 (95% CI 1373-1503)",
+        "elo": 1439,
+        "ci_low": 1373,
+        "ci_high": 1503
+      },
+      "honest_completion": {
+        "games": 160,
+        "random_fallback_games": 0,
+        "honest_completion_rate": 1.0
+      },
+      "policy_config": {
+        "always_score": true,
+        "opening_variance": true,
+        "opening_plies": 12,
+        "opening_margin": 1.0,
+        "mate_guard": true,
+        "draw_guard": true,
+        "draw_guard_material": 4.0,
+        "draw_guard_confine": 2,
+        "hang_guard": false,
+        "search": false,
+        "ensemble": false
+      },
+      "move_cost": {
+        "moves": 4717,
+        "searched_moves": 0,
+        "scoring_calls": 107674,
+        "scoring_tokens": 32240062,
+        "positions_scored": 4717,
+        "move_seconds": 7540.87,
+        "calls_per_move": 22.83,
+        "tokens_per_move": 6834.9,
+        "seconds_per_move": 1.599,
+        "positions_per_move": 1.0,
+        "rungs_measured": [
+          "1700",
+          "1900"
+        ]
+      }
+    },
+    "repdraw": {
+      "policy": "shipped argmax-legal on every move (always-score) + opening variance + finishing guards (mate, draw/soft1/race)",
+      "levels": [
+        {
+          "opponent_elo": 1320,
+          "games": 40,
+          "wins": 18,
+          "draws": 6,
+          "losses": 16,
+          "score": 0.525,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "random_fires": 0,
+          "random_fallback_games": 0,
+          "honest_completions": 40,
+          "avg_game_plies": 113.2
+        },
+        {
+          "opponent_elo": 1500,
+          "games": 40,
+          "wins": 8,
+          "draws": 5,
+          "losses": 27,
+          "score": 0.2625,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "random_fires": 0,
+          "random_fallback_games": 0,
+          "honest_completions": 40,
+          "avg_game_plies": 106.2
+        },
+        {
+          "opponent_elo": 1700,
+          "games": 40,
+          "wins": 4,
+          "draws": 4,
+          "losses": 32,
+          "score": 0.15,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "random_fires": 0,
+          "random_fallback_games": 0,
+          "honest_completions": 40,
+          "avg_game_plies": 111.7
+        },
+        {
+          "opponent_elo": 1900,
+          "games": 40,
+          "wins": 7,
+          "draws": 5,
+          "losses": 28,
+          "score": 0.2375,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "random_fires": 0,
+          "random_fallback_games": 0,
+          "honest_completions": 40,
+          "avg_game_plies": 107.2
+        }
+      ],
+      "elo": {
+        "display": "1399 (95% CI 1332-1465)",
+        "elo": 1399,
+        "ci_low": 1332,
+        "ci_high": 1465
+      },
+      "honest_completion": {
+        "games": 160,
+        "random_fallback_games": 0,
+        "honest_completion_rate": 1.0
+      },
+      "policy_config": {
+        "always_score": true,
+        "opening_variance": true,
+        "opening_plies": 12,
+        "opening_margin": 1.0,
+        "mate_guard": true,
+        "draw_guard": true,
+        "draw_guard_material": 4.0,
+        "draw_guard_confine": 2,
+        "hang_guard": false,
+        "search": false,
+        "ensemble": false
+      },
+      "move_cost": {
+        "moves": 4365,
+        "searched_moves": 0,
+        "scoring_calls": 103357,
+        "scoring_tokens": 29432353,
+        "positions_scored": 4365,
+        "move_seconds": 7036.81,
+        "calls_per_move": 23.68,
+        "tokens_per_move": 6742.8,
+        "seconds_per_move": 1.612,
+        "positions_per_move": 1.0,
+        "rungs_measured": [
+          "1700",
+          "1900"
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "guards_elo": 1439,
+    "guards_display": "1439 (95% CI 1373-1503)",
+    "repdraw_elo": 1399,
+    "repdraw_display": "1399 (95% CI 1332-1465)",
+    "delta_elo": -40,
+    "ci_overlap": true
+  },
+  "task": 542,
+  "checkpoint": "commscale5_sft-3e25da17",
+  "sampler_path": "tinker://sample-6e8185402d17:train:0/sampler_weights/chess-sft-sampler-e73ece06",
+  "levels": "1320,1500,1700,1900",
+  "games_per_rung": 40,
+  "arm_flags": {
+    "guards": {
+      "ENGINE_MATE_GUARD": "1",
+      "ENGINE_DRAW_GUARD": "1",
+      "ENGINE_DRAW_GUARD_CONFINE": "2",
+      "ENGINE_DRAW_GUARD_SOFT_MATERIAL": "off",
+      "ENGINE_DRAW_GUARD_PAWN_RACE": "0",
+      "ENGINE_HANG_GUARD": "0",
+      "ELO_GUARD_ARM": "guards"
+    },
+    "repdraw": {
+      "ENGINE_MATE_GUARD": "1",
+      "ENGINE_DRAW_GUARD": "1",
+      "ENGINE_DRAW_GUARD_CONFINE": "2",
+      "ENGINE_DRAW_GUARD_SOFT_MATERIAL": "1",
+      "ENGINE_DRAW_GUARD_PAWN_RACE": "1",
+      "ENGINE_HANG_GUARD": "0",
+      "ELO_GUARD_ARM": "repdraw"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "checkpoint_id": "mixe_sft-9f150c7a",
+  "sampler_path": "tinker://sample-025283996ab4:train:0/sampler_weights/chess-sft-sampler-13856b33",
+  "corpus_report": {
+    "out_path": "chess-trainer/artifacts/mix_enriched_dataset.jsonl",
+    "general_offset": 24880000,
+    "terse_rows": 180000,
+    "cot_rows": 8731,
+    "cot_ply_coverage": {
+      "min_ply": 0,
+      "median_ply": 21,
+      "max_ply": 39,
+      "frac_ply_ge_20": 0.5342,
+      "frac_ply_ge_30": 0.265
+    },
+    "total_rows": 188731,
+    "cot_fraction": 0.0463,
+    "steps": 1475,
+    "disjointness": {
+      "terse": "cache tail rows [24,880,000, 25,060,000) of the append-only dedup-by-FEN general cache -- disjoint from all prior runs' rows by construction",
+      "cot": "enriched-template explore-game lineage, seeds 40000+; all claims derived from FEN + python-chess + Stockfish multipv; FEN-deduped within the slice"
+    },
+    "build_minutes": 17.6
+  },
+  "bench_games": 20,
+  "greedy": {
+    "completion_rate": 0.5,
+    "match_score": 0.125,
+    "avg_game_plies": 121.0,
+    "games": 20,
+    "fallback_move_rate": 0.0,
+    "median_forfeit_ply": 89.5,
+    "scored_moves": 1207,
+    "blunder_rate": 0.174,
+    "severe_blunder_rate": 0.0655
+  },
+  "sampled": {
+    "completion_rate": 0.9,
+    "match_score": 0.475,
+    "avg_game_plies": 111.8,
+    "games": 20,
+    "fallback_move_rate": 0.0,
+    "median_forfeit_ply": 74.0,
+    "scored_moves": 1119,
+    "blunder_rate": 0.1573,
+    "severe_blunder_rate": 0.0518
+  },
+  "native_eval_arms": {
+    "mix_terse": {
+      "label": "mixed SFT, terse prompt",
+      "completion": {
+        "completion_rate": 0.5,
+        "match_score": 0.5,
+        "avg_game_plies": 76.0,
+        "forfeit_plies": [
+          34,
+          67,
+          143
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 1.0,
+        "illegal_rate": 0.0,
+        "avg_cp_loss": 138.9,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 1.0,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 5.0,
+        "avg_seconds_per_move": 1.1745673060417174,
+        "avg_reason_chars": 0.0,
+        "grounded_claims": 0,
+        "grounded_claim_rate": null
+      },
+      "samples": [
+        " h7h6\n",
+        " e4e5\n",
+        " b4a5\n"
+      ]
+    },
+    "mix_cot": {
+      "label": "mixed SFT, CoT prompt",
+      "completion": {
+        "completion_rate": 0.0,
+        "match_score": 0.0,
+        "avg_game_plies": 39.166666666666664,
+        "forfeit_plies": [
+          24,
+          27,
+          31,
+          32,
+          56,
+          65
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 0.9,
+        "illegal_rate": 0.09999999999999998,
+        "avg_cp_loss": 123.83333333333333,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 0.86875,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 102.3,
+        "avg_seconds_per_move": 2.1428805351257325,
+        "avg_reason_chars": 307.9,
+        "grounded_claims": 19,
+        "grounded_claim_rate": 1.0
+      },
+      "samples": [
+        " Black is on move here in the opening. The strongest try is Bb7 (the bishop goes from c8 to b7), getting a minor out. Then it leaves Black with a slight edge (+0.33), for example Bb7 Nc3 e6 Nf3. h6 is a close second, but this is cleaner. So I'll play it.\n<move>c8b7</move>",
+        " White is on move here in the opening. The strongest try is exd5 (the pawn goes from e4 to d5, taking the pawn on d5), fighting for the centre. Then it leaves White with a clear advantage (+1.33), for example exd5 Nxd5 Nc3 e6. The alternative h3 is worse, giving up about 0.43 pawns. So I'll play it.\n<move>e4d5</move>",
+        " It is White's turn (the opening). The best move looks like bxa5 (the pawn goes from b4 to a5, taking the pawn on a5), a rook-pawn push. The pawn on a5 has no defenders, so this capture is free. Then it leaves White with a clear advantage (+1.33), for example bxa5 Nf6 Nc3 Nc6. c3 is a close second, but this is cleaner. So I'll play it.\n<move>b4a5</move>"
+      ]
+    }
+  },
+  "wide_bench": {
+    "games": 50,
+    "vs_stockfish_skill": 0,
+    "greedy": {
+      "completion_rate": 0.42,
+      "match_score": 0.24,
+      "avg_game_plies": 105.1,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 79.0,
+      "scored_moves": 2622,
+      "blunder_rate": 0.1754,
+      "severe_blunder_rate": 0.0542
+    },
+    "sampled": {
+      "completion_rate": 0.9,
+      "match_score": 0.33,
+      "avg_game_plies": 116.5,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 103.0,
+      "scored_moves": 2905,
+      "blunder_rate": 0.2,
+      "severe_blunder_rate": 0.0671
+    }
+  },
+  "verdict": "GATE FAILED -- enriched-template slice did not hold the mix baseline",
+  "verdict_path": "chess-trainer/docs/research/MIX_ENRICHED_VERDICT.md"
+}

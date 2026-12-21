@@ -1,0 +1,274 @@
+{
+  "completed_at_utc": "2026-08-18T00:44:02Z",
+  "completion_games": {
+    "alternating_model_color": true,
+    "arms": {
+      "cot_greedy": {
+        "avg_survival_plies": 8.5,
+        "completion_rate": 0.0,
+        "fallback_moves_played": 0,
+        "games": 2,
+        "match_score": 0.0,
+        "max_plies": 80,
+        "median_forfeit_ply": 9.5,
+        "outcomes": [
+          {
+            "avg_tokens_per_model_move": 481.6666666666667,
+            "completed": false,
+            "fallback_moves_played": 0,
+            "forfeit_completion": "\n\n<think>\nLet me analyze the position after 1.e4 c5 2.Nf3 e6 3.d4 d5 4.exd5 Qxd5 5.Nc3 Qd6.\n\nThe position:\n- White: Ra1, Bc1, Qd1, Rf1, Bf1, Nc3, Nf3, pawns on a2, b2, c2, d4, f2, g2, h2\n- Black: Ra8, Bc8, Qd6, Re8, Bf8, Ng8, Nh8, pawns on a7, b7, c5, e6, f7, g7, h7\n\nWhite to move. Let me think about the best move.\n\nKey considerations:\n- Black's queen is on d6, which is a bit exposed\n- Black has played ...c5 and ...e6, a Sicilian-like setup\n- White has a knight on c3 and f3, pawn on d4\n- Black's queen on d6 is somewhat awkward - it's not on a great square\n\nOptions:\n1. Bb5+ - This would be a check, forcing Black to respond. After Bb5+, Black could play Nc6 (blocking), or Be7, or Qd7. This seems like a natural developing move with tempo.\n2. Bg5 - Pinning the knight on f6... wait, there's no knight on f6. The knight is still on g8. So Bg5 doesn't pin anything useful.\n3. O-O - Castling is always good, but let me check if there's something better first.\n4. Bb5+ - Let me think more carefully. After Bb5+, Black's options:\n   - Nc6: Then White has developed with tempo, and the position is fine for White.\n   - Be7: Then White can continue development.\n   - Qd7: Then the queen is back on d7, and White has gained a tempo.\n   \n   Actually, Bb5+ seems very natural here. It's a developing move with check, forcing Black to respond.\n\n5. a3 - Preventing ...Bb4, but less urgent.\n6. Bg5 - Not pinning anything since no piece on f6.\n\nI think Bb5+ is the strongest move here. It develops the bishop with tempo, and Black has to respond to the check. After Nc6, White can continue with O-O or other developing moves. After Be7, White can play O-O. After Qd7, White has simply gained a tempo.\n\nLet me go with Bb5+.\n</think>\n\nLooking at this position, Black's queen on d6 is somewhat exposed and Black hasn't completed development. The most natural and strong move is to develop the bishop with check, gaining a tempo and forcing Black to respond. Bb5+ attacks the king and forces Black to either block with Nc6, interpose with Be7, or move the queen back to d7 \u2014 all of which allow White to continue smooth development.\n\n<move>b1b5</move>",
+            "forfeit_ply": 11,
+            "forfeit_reason": "illegal_or_unparseable",
+            "game_index": 0,
+            "model_color": "white",
+            "model_completion_tokens": 2890,
+            "model_moves": 6,
+            "model_score": 0.0,
+            "moves_uci": [
+              "e2e4",
+              "c7c5",
+              "g1f3",
+              "e7e6",
+              "d2d4",
+              "d7d5",
+              "e4d5",
+              "d8d5",
+              "b1c3",
+              "d5d6"
+            ],
+            "plies": 10,
+            "termination": "model_illegal_or_unparseable_forfeit"
+          },
+          {
+            "avg_tokens_per_model_move": 435.75,
+            "completed": false,
+            "fallback_moves_played": 0,
+            "forfeit_completion": "\n\n<think>\nLet me analyze the position after 1.d4 d5 2.Nf3 Nc6 3.Nd2 Nf6 4.e3.\n\nBlack to move. Let me think about the position:\n\n- White has played a solid, somewhat passive setup with e3, Nd2, Nf3, d4\n- Black has a symmetrical setup with d5, Nc6, Nf6\n- White's e3 is a bit passive, not controlling the center as effectively as e4 would\n- Black can play e6 to solidify the center, or c5 to challenge the center, or Bf5 to develop\n\nLet me consider the main options:\n\n1. **e6** - Solid, prepares to develop the bishop, controls d5. This is a very standard move in this type of position. It's a bit passive but very solid.\n\n2. **c5** - Challenges White's d4 pawn, creates counterplay. This is a very active move. After dxc5, Black can recapture with the knight or queen. This is a common and strong move in the Queen's Gambit Declined type positions.\n\n3. **Bf5** - Develops the bishop to an active square before it gets blocked by e6. This is a common idea in the QGD.\n\n4. **e5** - More aggressive, but might be premature.\n\n5. **Bf4** - Another developing move.\n\nLet me think more carefully. The position is essentially a Queen's Gambit Declined type structure. White played e3 instead of c4, which is a bit unusual.\n\nWith e3 played, White's center is somewhat fixed. Black can:\n- Play c5 to challenge d4 - this is very strong because White's e3 doesn't support d4 as well as e4 would\n- Play e6 to solidify\n- Play Bf5 to develop actively\n\nI think **c5** is the most principled move here. It challenges White's center immediately. After dxc5, Nxc5 or Qxc5, Black gets good piece activity. White's e3 is a bit of a weakness since it doesn't support the center as well.\n\nActually, let me reconsider. With e3, if Black plays c5, and White plays dxc5, then Nxc5, White can play Bb5 pinning the knight, or just continue developing. This seems fine for Black.\n\nAlternatively, e6 is very solid and prepares Bg4 or Bf5. \n\nI'll go with **c5** as it's the most active and principled move, challenging the center immediately.\n</think>\n\nLooking at this position, White has played a somewhat passive e3, not supporting the d4 pawn as effectively as e4 would. Black should take the opportunity to challenge the center immediately with c5, putting pressure on d4 and gaining active counterplay. This is the most principled move in this QGD-type structure, especially since White's e3 doesn't back up the center well.\n\n<move>c7c5</move>",
+            "forfeit_ply": 8,
+            "forfeit_reason": "illegal_or_unparseable",
+            "game_index": 1,
+            "model_color": "black",
+            "model_completion_tokens": 1743,
+            "model_moves": 4,
+            "model_score": 0.0,
+            "moves_uci": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "b8c6",
+              "b1d2",
+              "g8f6",
+              "e2e3"
+            ],
+            "plies": 7,
+            "termination": "model_illegal_or_unparseable_forfeit"
+          }
+        ],
+        "strict_no_fallback_policy": true
+      },
+      "cot_sampled": {
+        "avg_survival_plies": 6.5,
+        "completion_rate": 0.0,
+        "fallback_moves_played": 0,
+        "games": 2,
+        "match_score": 0.0,
+        "max_plies": 80,
+        "median_forfeit_ply": 7.5,
+        "outcomes": [
+          {
+            "avg_tokens_per_model_move": 287.8,
+            "completed": false,
+            "fallback_moves_played": 0,
+            "forfeit_completion": "\n\n<think>\nLet me analyze the position. White has played 1.e4, d4, Nc3, Nf3. Black has played d6, Nf6, Nd7, a6. This looks like a Philidor Defense setup with an extra a6.\n\nLet me think about the position:\n- White: e4, d4, Nc3, Nf3, pawns on a2, b2, c2, e4, d4, f2, g2, h2\n- Black: d6, Nf6, Nd7, a6, pawns on a6, b7, c7, d6, e7, f7, g7, h7\n\nWhite has a strong center with e4 and d4. Black has a somewhat passive setup with the knight on d7 and the a6 pawn.\n\nOptions for White:\n1. c4 - This would give White a strong center, similar to a Queen's Gambit structure. It controls more space and prepares to expand on the queenside.\n2. Be2 - Developing the bishop, but not as ambitious.\n3. h3 - Preventing ...Bg4, but passive.\n4. Be3 - Developing with tempo on the knight (if it were on c6, but it's on d7, so not really tempo).\n5. O-O - Castling to secure the king.\n6. c3 - Supporting d4, but c4 is stronger since the center is already established.\n\nI think c4 is the strongest move here. It expands White's center, gives more space, and puts pressure on d5. Black's setup with Nf6 and Nd7 is somewhat passive, and White should take the initiative with c4. This is a classic move in this type of position.\n\nActually, let me reconsider. With Black's pawn on a6 and knight on d7, c4 gives White a very comfortable position. The center is solid and White has more space.\n\nAnother option is Be2 or Be3 to complete development before castling. But c4 is the most thematic and strongest move - it seizes the initiative.\n\nI'll go with c4.\n</think>\n\nWhite has a strong center with e4 and d4. Black's setup with Nd7 and a6 is somewhat passive. Playing c4 expands White's center further, increases space, and puts pressure on d5. This is the most natural and strong move to maintain the initiative.\n\n<move>c2c4</move>",
+            "forfeit_ply": 9,
+            "forfeit_reason": "illegal_or_unparseable",
+            "game_index": 0,
+            "model_color": "white",
+            "model_completion_tokens": 1439,
+            "model_moves": 5,
+            "model_score": 0.0,
+            "moves_uci": [
+              "e2e4",
+              "d7d6",
+              "d2d4",
+              "g8f6",
+              "b1c3",
+              "b8d7",
+              "g1f3",
+              "a7a6"
+            ],
+            "plies": 8,
+            "termination": "model_illegal_or_unparseable_forfeit"
+          },
+          {
+            "avg_tokens_per_model_move": 216.33333333333334,
+            "completed": false,
+            "fallback_moves_played": 0,
+            "forfeit_completion": "\n\n<think>\nLet me analyze the position after 1. Nf3 Nf6 2. c4 d5 3. d4.\n\nThis is a standard Queen's Gambit opening. White has played 1. Nf3, 2. c4, 3. d4. Black has played 1...Nf6, 2...d5.\n\nNow it's Black's move. The most common and strongest response here is 3...c6 (Slav Defense) or 3...e6 (QGD) or 3...Nc6 (QGD with Nc6) or 3...c5 (QGD with c5 - actually this would be more like a Queen's Indian type).\n\nLet me think about the main options:\n\n1. 3...c6 (Slav Defense) - Very solid, allows ...d4 in some lines, doesn't block the c8 bishop\n2. 3...e6 (Queen's Gambit Declined) - Classical, solid\n3. 3...Nc6 - Queen's Gambit Accepted/Declined with Nc6\n4. 3...c5 - Queen's Gambit with ...c5\n\nThe most principled and common moves are 3...c6 (Slav) or 3...e6 (QGD). Both are extremely solid. 3...Nc6 is also very popular.\n\nI'll go with 3...c6 (Slav Defense) as it's one of the most solid and popular responses, allowing Black to maintain the center and develop pieces harmoniously.\n</think>\n\nThe position is a standard Queen's Gambit after 1.Nf3 Nf6 2.c4 d5 3.d4. Black needs to address the tension on d5. The Slav Defense with 3...c6 is a solid, principled choice: it supports the d5 pawn, doesn't block the c8-bishop, and allows flexible development. Black can later play ...e6 or ...Nc6 to complete development.\n\n<move>b7c6</move>",
+            "forfeit_ply": 6,
+            "forfeit_reason": "illegal_or_unparseable",
+            "game_index": 1,
+            "model_color": "black",
+            "model_completion_tokens": 649,
+            "model_moves": 3,
+            "model_score": 0.0,
+            "moves_uci": [
+              "g1f3",
+              "g8f6",
+              "c2c4",
+              "d7d5",
+              "d2d4"
+            ],
+            "plies": 5,
+            "termination": "model_illegal_or_unparseable_forfeit"
+          }
+        ],
+        "strict_no_fallback_policy": true
+      },
+      "terse_greedy": {
+        "avg_survival_plies": 0.5,
+        "completion_rate": 0.0,
+        "fallback_moves_played": 0,
+        "games": 2,
+        "match_score": 0.0,
+        "max_plies": 80,
+        "median_forfeit_ply": 1.5,
+        "outcomes": [
+          {
+            "avg_tokens_per_model_move": 1.0,
+            "completed": false,
+            "fallback_moves_played": 0,
+            "forfeit_completion": "\n\n",
+            "forfeit_ply": 1,
+            "forfeit_reason": "illegal_or_unparseable",
+            "game_index": 0,
+            "model_color": "white",
+            "model_completion_tokens": 1,
+            "model_moves": 1,
+            "model_score": 0.0,
+            "moves_uci": [],
+            "plies": 0,
+            "termination": "model_illegal_or_unparseable_forfeit"
+          },
+          {
+            "avg_tokens_per_model_move": 1.0,
+            "completed": false,
+            "fallback_moves_played": 0,
+            "forfeit_completion": "\n\n",
+            "forfeit_ply": 2,
+            "forfeit_reason": "illegal_or_unparseable",
+            "game_index": 1,
+            "model_color": "black",
+            "model_completion_tokens": 1,
+            "model_moves": 1,
+            "model_score": 0.0,
+            "moves_uci": [
+              "c2c4"
+            ],
+            "plies": 1,
+            "termination": "model_illegal_or_unparseable_forfeit"
+          }
+        ],
+        "strict_no_fallback_policy": true
+      },
+      "terse_sampled": {
+        "avg_survival_plies": 0.5,
+        "completion_rate": 0.0,
+        "fallback_moves_played": 0,
+        "games": 2,
+        "match_score": 0.0,
+        "max_plies": 80,
+        "median_forfeit_ply": 1.5,
+        "outcomes": [
+          {
+            "avg_tokens_per_model_move": 1.0,
+            "completed": false,
+            "fallback_moves_played": 0,
+            "forfeit_completion": "\n\n",
+            "forfeit_ply": 1,
+            "forfeit_reason": "illegal_or_unparseable",
+            "game_index": 0,
+            "model_color": "white",
+            "model_completion_tokens": 1,
+            "model_moves": 1,
+            "model_score": 0.0,
+            "moves_uci": [],
+            "plies": 0,
+            "termination": "model_illegal_or_unparseable_forfeit"
+          },
+          {
+            "avg_tokens_per_model_move": 1.0,
+            "completed": false,
+            "fallback_moves_played": 0,
+            "forfeit_completion": "\n\n",
+            "forfeit_ply": 2,
+            "forfeit_reason": "illegal_or_unparseable",
+            "game_index": 1,
+            "model_color": "black",
+            "model_completion_tokens": 1,
+            "model_moves": 1,
+            "model_score": 0.0,
+            "moves_uci": [
+              "e2e3"
+            ],
+            "plies": 1,
+            "termination": "model_illegal_or_unparseable_forfeit"
+          }
+        ],
+        "strict_no_fallback_policy": true
+      }
+    },
+    "opponent": "Stockfish skill 0, depth 4"
+  },
+  "model": {
+    "adapter": null,
+    "architectures": [
+      "Qwen3_5ForConditionalGeneration"
+    ],
+    "checkpoint_origin": "upstream post-trained checkpoint, per Hugging Face model card; untouched by this project",
+    "config_sha256": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "gpu": "NVIDIA GH200 480GB",
+    "gpu_memory_bytes": 101468602368,
+    "model_class": "Qwen3_5ForConditionalGeneration",
+    "model_id": "Qwen/Qwen3.8-27B",
+    "model_load_seconds": 10.653239680001207,
+    "model_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "model_type": "qwen3_5",
+    "parameter_count": 27356728560,
+    "python_version": "3.10.12",
+    "quantization": null,
+    "tokenizer_class": "Qwen2Tokenizer",
+    "tokenizer_vocab_size": 248044,
+    "torch_version": "2.7.0",
+    "transformers_git_revision": "2e97985096c1952ef4ab6218148e425f212eaab6",
+    "transformers_version": "5.16.0.dev0",
+    "trust_remote_code": false,
+    "weight_bytes": 55563006776,
+    "weight_index_sha256": "77042094076611b69791a610065f28b7013b8c621795fa86ddccc8bac7d1b9df",
+    "weight_shards": 18
+  },
+  "prompt_protocol": {
+    "cot_max_new_tokens": 1024,
+    "parser_recovery_is_a_forfeit": true,
+    "random_legal_fallback": false,
+    "raw_completion_not_chat_template": true,
+    "sampled_temperature": 0.8,
+    "sampled_top_k": 20,
+    "sampled_top_p": 0.95,
+    "seed": 380027,
+    "strict_format_required_to_play": true,
+    "terse_max_new_tokens": 8
+  },
+  "provider": "huggingface_self_hosted_on_lambda_labs",
+  "run_kind": "strict_completion_games_only",
+  "schema_version": 1,
+  "segment_kind": "corrected_strict_completion_games_only",
+  "started_at_utc": "2026-08-18T00:34:08Z",
+  "transcripts": {
+    "path": "qwen38_hf_strict_games_segment_transcripts.jsonl",
+    "records": 22,
+    "sha256": "a8c55d1db72a2666208bd24bdec8b5abba8dcef0b902b65ef3cba371ae7d3180"
+  }
+}

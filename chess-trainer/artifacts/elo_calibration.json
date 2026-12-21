@@ -1,0 +1,28 @@
+{
+  "rungs": {
+    "sfmix-10": {
+      "elo": 1087.0,
+      "ci_low": 1026.0,
+      "ci_high": 1144.0,
+      "anchor": "1320",
+      "spec": {
+        "skill": 0,
+        "nodes": 16,
+        "p_random": 0.1
+      },
+      "method": "logistic ML fit of a match vs the anchor (colors alternated); restored from run-doc snapshot"
+    },
+    "sfmix-20": {
+      "elo": 962.0,
+      "ci_low": 910.0,
+      "ci_high": 1012.0,
+      "anchor": "sfmix-10",
+      "spec": {
+        "skill": 0,
+        "nodes": 16,
+        "p_random": 0.2
+      },
+      "method": "logistic ML fit of a match vs the anchor (colors alternated); restored from run-doc snapshot"
+    }
+  }
+}

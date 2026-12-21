@@ -1,0 +1,116 @@
+{
+  "checkpoint_id": "mix_sft-35d76d5f",
+  "sampler_path": "tinker://sample-21770f317576:train:0/sampler_weights/chess-sft-sampler-257fd73f",
+  "corpus_report": {
+    "out_path": "chess-trainer/artifacts/mixed_sft_dataset.jsonl",
+    "general_offset": 23700000,
+    "terse_rows": 460000,
+    "cot_rows": 40000,
+    "total_rows": 500000,
+    "cot_fraction": 0.08,
+    "steps": 3907,
+    "disjointness": {
+      "terse": "cache tail rows [offset, offset+new) of the append-only dedup-by-FEN general cache -- disjoint from all prior scale runs' rows [0, offset) by construction",
+      "cot": "fresh explore-game lineage, seeds 5000+, FEN-deduped within the slice; a different prompt format from every terse row by construction"
+    },
+    "build_minutes": 41.7
+  },
+  "bench_games": 20,
+  "greedy": {
+    "completion_rate": 0.55,
+    "match_score": 0.275,
+    "avg_game_plies": 111.1,
+    "games": 20,
+    "median_forfeit_ply": 73.0
+  },
+  "sampled": {
+    "completion_rate": 0.85,
+    "match_score": 0.375,
+    "avg_game_plies": 121.6,
+    "games": 20,
+    "median_forfeit_ply": 121.0
+  },
+  "native_eval_arms": {
+    "mix_terse": {
+      "label": "mixed SFT, terse prompt",
+      "completion": {
+        "completion_rate": 0.8333333333333334,
+        "match_score": 0.4166666666666667,
+        "avg_game_plies": 88.33333333333333,
+        "forfeit_plies": [
+          77
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 1.0,
+        "illegal_rate": 0.0,
+        "avg_cp_loss": 90.95
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 1.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 5.0,
+        "avg_seconds_per_move": 1.0858144521713258,
+        "avg_reason_chars": 0.0,
+        "grounded_claims": 0,
+        "grounded_claim_rate": NaN
+      },
+      "samples": [
+        " h7h6\n",
+        " e4e5\n",
+        " b4a5\n"
+      ]
+    },
+    "mix_cot": {
+      "label": "mixed SFT, CoT prompt",
+      "completion": {
+        "completion_rate": 0.0,
+        "match_score": 0.0,
+        "avg_game_plies": 22.5,
+        "forfeit_plies": [
+          6,
+          14,
+          17,
+          18,
+          39,
+          41
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 0.9,
+        "illegal_rate": 0.09999999999999998,
+        "avg_cp_loss": 45.5
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 0.80625,
+        "vote_legal_rate": 0.95
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 95.35,
+        "avg_seconds_per_move": 1.752124583721161,
+        "avg_reason_chars": 276.05,
+        "grounded_claims": 12,
+        "grounded_claim_rate": 0.9166666666666666
+      },
+      "samples": [
+        " Black to move in the opening. The strongest try is h6 (the pawn goes from h7 to h6), a rook-pawn push. After it, it leaves Black with a slight edge (+0.35); play might continue h6 Bf4 e6 e3. e6 is a close second, but this is cleaner. I commit to it.\n<move>h7h6</move>",
+        " White to move in the opening. The strongest try is e5 (the pawn goes from e4 to e5), fighting for the centre. After it, it leaves White with a clear advantage (+1.16); play might continue e5 Ne4 d4 Nc6. d3 is a close second, but this is cleaner. I commit to it.\n<move>e4e5</move>",
+        " White to move in the opening. The strongest try is bxa5 (the pawn goes from b4 to a5, taking the pawn on a5), a rook-pawn push. After it, it leaves White with a clear advantage (+1.66); play might continue bxa5 d5 Nc4 Nf6. The alternative bxa5 is worse, giving up about 1.16 pawns. I commit to it.\n<move>b4a5</move>"
+      ]
+    }
+  },
+  "verdict": "YES -- one checkpoint serves both interfaces",
+  "verdict_path": "chess-trainer/docs/research/MIXED_SFT_VERDICT.md"
+}

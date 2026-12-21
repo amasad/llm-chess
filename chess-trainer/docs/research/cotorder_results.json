@@ -1,0 +1,958 @@
+{
+  "corpus_report": {
+    "total_rows": 160000,
+    "control_arm": "mixed",
+    "cot_fraction": 0.08,
+    "cot_budget_rows": 12800,
+    "terse_rows": 147200,
+    "row_multiset_digest": "eeff1b85511f20f7e6e4708d51365910d1ba82aa896db88296056e6affdcca12",
+    "arm_digests": {
+      "mixed": "eeff1b85511f20f7e6e4708d51365910d1ba82aa896db88296056e6affdcca12",
+      "staged": "eeff1b85511f20f7e6e4708d51365910d1ba82aa896db88296056e6affdcca12",
+      "frontload": "eeff1b85511f20f7e6e4708d51365910d1ba82aa896db88296056e6affdcca12"
+    },
+    "placement": {
+      "mixed": {
+        "row_share_by_decile": [
+          0.0824,
+          0.0806,
+          0.0821,
+          0.0754,
+          0.0807,
+          0.0773,
+          0.0798,
+          0.0795,
+          0.0799,
+          0.0822
+        ],
+        "centre_of_mass": 0.4992
+      },
+      "staged": {
+        "row_share_by_decile": [
+          0.8,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "centre_of_mass": 0.04
+      },
+      "frontload": {
+        "row_share_by_decile": [
+          0.152,
+          0.136,
+          0.12,
+          0.104,
+          0.088,
+          0.072,
+          0.056,
+          0.04,
+          0.024,
+          0.008
+        ],
+        "centre_of_mass": 0.3333
+      }
+    },
+    "cot_pool": {
+      "cot_pool_key": "commentary_cot_cp15_v7_shufmix12800_seed426",
+      "cot_pool_rows": 12800
+    },
+    "terse_pool": {
+      "terse_key": "egsweep_eg30_dataset_s400000",
+      "terse_pool_rows": 160000,
+      "shuffle_pool_rows": 400000,
+      "terse_rows_from_main": 368000,
+      "terse_rows_from_topup": 32000,
+      "topup_key": "egsweep_ctl_dataset_s400000",
+      "terse_cot_rows_stripped": 64000,
+      "endgame_rows_estimated": 44160,
+      "endgame_fraction_estimated": 0.276
+    },
+    "supply": {
+      "cot_key": "commentary_cot_cp15_v7",
+      "unique_supply_rows": 162883,
+      "budget_rows": 12800,
+      "fill": "unique"
+    },
+    "arms": {
+      "mixed": {
+        "arm": "mixed",
+        "campaign": "cotorder",
+        "order": "interleaved: uniform ~8% commentary throughout (today's standard)",
+        "cot_fraction": 0.08,
+        "cot_budget_rows": 12800,
+        "terse_rows": 147200,
+        "rows": 160000,
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v7_shufmix12800_seed426",
+          "cot_rows": 12800,
+          "cot_fraction": 0.08,
+          "total_rows": 160000,
+          "opted_out": false,
+          "budget_rows": 12800,
+          "budget_fraction": 0.08,
+          "unique_supply_rows": 12800,
+          "requested_fill": "repeat",
+          "max_repeats": 4,
+          "repeats": 1,
+          "repeat_capped": false,
+          "pad_key": null,
+          "pad_rows": 0,
+          "raw_key": null,
+          "raw_overflow_rows": 0,
+          "raw_overflow_tokens": 0,
+          "fill_strategy": "unique",
+          "unique_cot_rows": 12800,
+          "shortfall_rows": 0,
+          "structured_rows": 12800,
+          "repeat_copy_rows": 0,
+          "slice_token_share": {
+            "structured": 1.0,
+            "raw_overflow": 0.0,
+            "repeat_copies": 0.0
+          },
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "topup_source_key": "egsweep_ctl_dataset_s400000",
+        "cot_pool_key": "commentary_cot_cp15_v7_shufmix12800_seed426",
+        "shuffle_seed": 426,
+        "row_multiset_digest": "eeff1b85511f20f7e6e4708d51365910d1ba82aa896db88296056e6affdcca12",
+        "trained_in_file_order": true
+      },
+      "staged": {
+        "arm": "staged",
+        "campaign": "cotorder",
+        "order": "pure terse, continued from the commentary stage's training state",
+        "cot_fraction": 0.08,
+        "cot_budget_rows": 12800,
+        "terse_rows": 147200,
+        "rows": 147200,
+        "cot": null,
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "topup_source_key": "egsweep_ctl_dataset_s400000",
+        "cot_pool_key": "commentary_cot_cp15_v7_shufmix12800_seed426",
+        "shuffle_seed": 426,
+        "row_multiset_digest": "eeff1b85511f20f7e6e4708d51365910d1ba82aa896db88296056e6affdcca12",
+        "trained_in_file_order": true
+      },
+      "frontload": {
+        "arm": "frontload",
+        "campaign": "cotorder",
+        "order": "front-weighted: commentary density decays linearly from 2x to 0",
+        "cot_fraction": 0.08,
+        "cot_budget_rows": 12800,
+        "terse_rows": 147200,
+        "rows": 160000,
+        "cot": null,
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "topup_source_key": "egsweep_ctl_dataset_s400000",
+        "cot_pool_key": "commentary_cot_cp15_v7_shufmix12800_seed426",
+        "shuffle_seed": 426,
+        "row_multiset_digest": "eeff1b85511f20f7e6e4708d51365910d1ba82aa896db88296056e6affdcca12",
+        "trained_in_file_order": true
+      },
+      "staged_cot": {
+        "arm": "staged_cot",
+        "campaign": "cotorder",
+        "order": "commentary-only opening stage (the staged arm at its midpoint)",
+        "cot_fraction": 0.08,
+        "cot_budget_rows": 12800,
+        "terse_rows": 147200,
+        "rows": 12800,
+        "cot": null,
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "topup_source_key": "egsweep_ctl_dataset_s400000",
+        "cot_pool_key": "commentary_cot_cp15_v7_shufmix12800_seed426",
+        "shuffle_seed": 426,
+        "row_multiset_digest": "eeff1b85511f20f7e6e4708d51365910d1ba82aa896db88296056e6affdcca12",
+        "trained_in_file_order": true
+      }
+    },
+    "steps": {
+      "mixed": 1250,
+      "staged_cot": 100,
+      "staged": 1150,
+      "frontload": 1250
+    },
+    "steps_per_arm": 1250,
+    "trained_examples_per_arm": 160000,
+    "identity": "the three arms are permutations of ONE multiset of rows (equal sorted-line digests), trained in FILE ORDER (SFT_SHUFFLE=0) for exactly one epoch at a constant learning rate -- so the only difference between them is where the commentary sits"
+  },
+  "token_accounting": {
+    "method": "tokenizer",
+    "sample_rows": 2000,
+    "terse_tokens_per_row": 106.1,
+    "cot_tokens_per_row": 301.4,
+    "cot_over_terse": 2.84,
+    "terse_chars_per_row": 267.2,
+    "cot_chars_per_row": 683.1,
+    "shared_budget": {
+      "cot_rows": 12800,
+      "terse_rows": 147200,
+      "row_fraction": 0.08,
+      "cot_tokens": 3857651,
+      "terse_tokens": 15619392,
+      "total_tokens": 19477043,
+      "token_share": 0.1981
+    },
+    "placement": {
+      "mixed": {
+        "token_share_by_decile": [
+          0.2033,
+          0.1994,
+          0.2026,
+          0.1881,
+          0.1995,
+          0.1922,
+          0.1975,
+          0.197,
+          0.1979,
+          0.2028
+        ],
+        "centre_of_mass": 0.4992
+      },
+      "staged": {
+        "token_share_by_decile": [
+          0.9191,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "centre_of_mass": 0.04
+      },
+      "frontload": {
+        "token_share_by_decile": [
+          0.3374,
+          0.309,
+          0.2792,
+          0.2479,
+          0.2151,
+          0.1806,
+          0.1442,
+          0.1058,
+          0.0653,
+          0.0224
+        ],
+        "centre_of_mass": 0.3333
+      }
+    },
+    "equal_by_construction": "eeff1b85511f20f7e6e4708d51365910d1ba82aa896db88296056e6affdcca12"
+  },
+  "parent_id": "commscale5_sft-3e25da17",
+  "parent_wide_bench": {
+    "wide_bench": {
+      "games": 50,
+      "vs_stockfish_skill": 0,
+      "greedy": {
+        "completion_rate": 0.7,
+        "match_score": 0.34,
+        "avg_game_plies": 122.9,
+        "games": 50,
+        "fallback_move_rate": 0,
+        "median_forfeit_ply": 100,
+        "scored_moves": 3069,
+        "blunder_rate": 0.1496,
+        "severe_blunder_rate": 0.0512
+      },
+      "sampled": {
+        "completion_rate": 1,
+        "match_score": 0.62,
+        "avg_game_plies": 127.2,
+        "games": 50,
+        "fallback_move_rate": 0,
+        "scored_moves": 3185,
+        "blunder_rate": 0.167,
+        "severe_blunder_rate": 0.0537
+      },
+      "baseline_id": "commscale_sft-bf6c5d9c",
+      "verdict": "PASS"
+    },
+    "wide_bench_argmax": {
+      "games": 50,
+      "vs_stockfish_skill": 0,
+      "greedy": {
+        "completion_rate": 1,
+        "match_score": 0.72,
+        "avg_game_plies": 114.3,
+        "games": 50,
+        "fallback_move_rate": 0.0087,
+        "max_game_fallback_share": 0.0645,
+        "scored_moves": 2862,
+        "blunder_rate": 0.1593,
+        "severe_blunder_rate": 0.0535
+      },
+      "argmax_stats": {
+        "plies": 2862,
+        "greedy_legal": 2837,
+        "diverged": 777,
+        "greedy_illegal": 25,
+        "divergence_rate": 0.2739,
+        "score_calls": 77667,
+        "calls_per_move": 27.1
+      }
+    }
+  },
+  "parent_cot_interface": {
+    "positions": 200,
+    "greedy_legal_rate": 0.96,
+    "greedy_format_ok_rate": 0.965,
+    "sampled_legal_rate": 1,
+    "mean_regret_cp": 676.7239583333334,
+    "median_regret_cp": 23,
+    "best_move_rate": 0.3072916666666667,
+    "top3_rate": 0.5416666666666666,
+    "blunder_rate": 0.16145833333333334,
+    "severe_blunder_rate": 0.13020833333333334,
+    "mate_found_rate": 0.3,
+    "mate_avoided_rate": 0.9130434782608695,
+    "avg_reason_chars": 255.335,
+    "grounded_claim_rate": 0.8252427184466019,
+    "grounded_claims": 103
+  },
+  "control_arm": "mixed",
+  "rule": "Primary axis: wide-bench SAMPLED match score vs the interleaved control. A placement arm wins only if it beats the control by at least the bench's noise band (~2 SE) at the resolved game count. Hard guard: its always-score argmax match score may not be below the control's by more than that band. The frozen-pack CoT interface guard is REPORTED for every arm but does not disqualify -- the staged arm is expected to lose the interface by construction, and the question is about the terse residue; what the guard decides is where a placement win may be APPLIED. If the leader's margin lands inside the band at 50 games, the leader and the control alone are re-benched at 150 games and the rule is re-applied there. If no arm wins, placement is neutral: the interleaved default stands and the placement axis is closed.",
+  "arms": {
+    "mixed": {
+      "checkpoint_id": "co_mix_sft-dfbd451f",
+      "sampler_path": "tinker://sample-1814f16c4d4a:train:0/sampler_weights/chess-sft-sampler-ec0b6cdf",
+      "order": "interleaved: uniform ~8% commentary throughout (today's standard)",
+      "steps": 1250,
+      "wide_bench": {
+        "games": 150,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.7867,
+          "match_score": 0.4167,
+          "avg_game_plies": 106.4,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 80.0,
+          "scored_moves": 7975,
+          "blunder_rate": 0.1699,
+          "severe_blunder_rate": 0.0588,
+          "reached_winning": 90,
+          "won_from_winning": 48,
+          "conversion_rate": 0.5333,
+          "mate_in_one_offered": 83,
+          "mate_in_one_played": 52,
+          "mate_conversion_rate": 0.6265
+        },
+        "sampled": {
+          "completion_rate": 0.9467,
+          "match_score": 0.4733,
+          "avg_game_plies": 116.3,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 96.5,
+          "scored_moves": 8723,
+          "blunder_rate": 0.1761,
+          "severe_blunder_rate": 0.0626,
+          "reached_winning": 93,
+          "won_from_winning": 49,
+          "conversion_rate": 0.5269,
+          "mate_in_one_offered": 82,
+          "mate_in_one_played": 49,
+          "mate_conversion_rate": 0.5976
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.71,
+          "avg_game_plies": 121.0,
+          "games": 50,
+          "fallback_move_rate": 0.0092,
+          "max_game_fallback_share": 0.1154,
+          "scored_moves": 3030,
+          "blunder_rate": 0.1611,
+          "severe_blunder_rate": 0.0495,
+          "reached_winning": 32,
+          "won_from_winning": 26,
+          "conversion_rate": 0.8125,
+          "mate_in_one_offered": 26,
+          "mate_in_one_played": 26,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 3030,
+          "greedy_legal": 3002,
+          "diverged": 743,
+          "greedy_illegal": 28,
+          "divergence_rate": 0.2475,
+          "score_calls": 68590,
+          "calls_per_move": 22.6
+        },
+        "guard_fires": {
+          "draw-guard": 6,
+          "mate-guard": 88
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": 0.01,
+        "format_rate_drop": 0.01,
+        "cp_regret_worse": 63.967,
+        "grounded_rate_drop": -0.008091,
+        "paired": true,
+        "paired_positions": 182,
+        "changed_decisions": {
+          "n": 105,
+          "better": 46,
+          "worse": 59,
+          "tied": 0,
+          "mean_delta_cp": 110.9,
+          "median_delta_cp": 5.0,
+          "warning": "NEAR-EVEN SPLIT: 46 better / 59 worse (sign-test z = -1.27 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+        },
+        "split_warning": "NEAR-EVEN SPLIT: 46 better / 59 worse (sign-test z = -1.27 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+      },
+      "cot_guard_ok": false,
+      "wide_bench_first_round": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.8,
+          "match_score": 0.48,
+          "avg_game_plies": 116.8,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 110.0,
+          "scored_moves": 2919,
+          "blunder_rate": 0.1576,
+          "severe_blunder_rate": 0.048,
+          "reached_winning": 40,
+          "won_from_winning": 20,
+          "conversion_rate": 0.5,
+          "mate_in_one_offered": 26,
+          "mate_in_one_played": 21,
+          "mate_conversion_rate": 0.8077
+        },
+        "sampled": {
+          "completion_rate": 0.98,
+          "match_score": 0.62,
+          "avg_game_plies": 121.8,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 42.0,
+          "scored_moves": 3048,
+          "blunder_rate": 0.1624,
+          "severe_blunder_rate": 0.0509,
+          "reached_winning": 31,
+          "won_from_winning": 22,
+          "conversion_rate": 0.7097,
+          "mate_in_one_offered": 32,
+          "mate_in_one_played": 24,
+          "mate_conversion_rate": 0.75
+        }
+      },
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.95,
+        "greedy_format_ok_rate": 0.955,
+        "sampled_legal_rate": 0.985,
+        "mean_regret_cp": 748.5368421052632,
+        "median_regret_cp": 33.5,
+        "best_move_rate": 0.30526315789473685,
+        "top3_rate": 0.5105263157894737,
+        "blunder_rate": 0.18421052631578946,
+        "severe_blunder_rate": 0.14736842105263157,
+        "mate_found_rate": 0.5,
+        "mate_avoided_rate": 0.8260869565217391,
+        "avg_reason_chars": 243.855,
+        "grounded_claim_rate": 0.8333333333333334,
+        "grounded_claims": 24
+      }
+    },
+    "staged": {
+      "checkpoint_id": "co_stg_sft-9855e45b",
+      "sampler_path": "tinker://sample-7983307ec500:train:0/sampler_weights/chess-sft-sampler-e42fa0e1",
+      "order": "pure terse, continued from the commentary stage's training state",
+      "steps": 1150,
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.58,
+          "match_score": 0.25,
+          "avg_game_plies": 108.9,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 96.0,
+          "scored_moves": 2714,
+          "blunder_rate": 0.175,
+          "severe_blunder_rate": 0.0578,
+          "reached_winning": 24,
+          "won_from_winning": 5,
+          "conversion_rate": 0.2083,
+          "mate_in_one_offered": 16,
+          "mate_in_one_played": 7,
+          "mate_conversion_rate": 0.4375
+        },
+        "sampled": {
+          "completion_rate": 0.94,
+          "match_score": 0.35,
+          "avg_game_plies": 121.2,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 69.0,
+          "scored_moves": 3028,
+          "blunder_rate": 0.1757,
+          "severe_blunder_rate": 0.0509,
+          "reached_winning": 26,
+          "won_from_winning": 10,
+          "conversion_rate": 0.3846,
+          "mate_in_one_offered": 23,
+          "mate_in_one_played": 10,
+          "mate_conversion_rate": 0.4348
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.62,
+          "avg_game_plies": 137.2,
+          "games": 50,
+          "fallback_move_rate": 0.0114,
+          "max_game_fallback_share": 0.0421,
+          "scored_moves": 3434,
+          "blunder_rate": 0.1622,
+          "severe_blunder_rate": 0.0638,
+          "reached_winning": 32,
+          "won_from_winning": 18,
+          "conversion_rate": 0.5625,
+          "mate_in_one_offered": 20,
+          "mate_in_one_played": 20,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 3434,
+          "greedy_legal": 3395,
+          "diverged": 819,
+          "greedy_illegal": 39,
+          "divergence_rate": 0.2412,
+          "score_calls": 71690,
+          "calls_per_move": 20.9
+        },
+        "guard_fires": {
+          "draw-guard": 2,
+          "mate-guard": 105
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": 0.64,
+        "format_rate_drop": 0.96,
+        "cp_regret_worse": -132.574,
+        "grounded_rate_drop": null,
+        "paired": true,
+        "paired_positions": 61,
+        "changed_decisions": {
+          "n": 37,
+          "better": 15,
+          "worse": 22,
+          "tied": 0,
+          "mean_delta_cp": -218.6,
+          "median_delta_cp": 12.0,
+          "warning": "NEAR-EVEN SPLIT: 15 better / 22 worse (sign-test z = -1.15 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+        },
+        "split_warning": "NEAR-EVEN SPLIT: 15 better / 22 worse (sign-test z = -1.15 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+      },
+      "cot_guard_ok": false,
+      "wide_bench_first_round": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.58,
+          "match_score": 0.25,
+          "avg_game_plies": 108.9,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 96.0,
+          "scored_moves": 2714,
+          "blunder_rate": 0.175,
+          "severe_blunder_rate": 0.0578,
+          "reached_winning": 24,
+          "won_from_winning": 5,
+          "conversion_rate": 0.2083,
+          "mate_in_one_offered": 16,
+          "mate_in_one_played": 7,
+          "mate_conversion_rate": 0.4375
+        },
+        "sampled": {
+          "completion_rate": 0.94,
+          "match_score": 0.35,
+          "avg_game_plies": 121.2,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 69.0,
+          "scored_moves": 3028,
+          "blunder_rate": 0.1757,
+          "severe_blunder_rate": 0.0509,
+          "reached_winning": 26,
+          "won_from_winning": 10,
+          "conversion_rate": 0.3846,
+          "mate_in_one_offered": 23,
+          "mate_in_one_played": 10,
+          "mate_conversion_rate": 0.4348
+        }
+      },
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.32,
+        "greedy_format_ok_rate": 0.005,
+        "sampled_legal_rate": 0.685,
+        "mean_regret_cp": 852.828125,
+        "median_regret_cp": 71.0,
+        "best_move_rate": 0.265625,
+        "top3_rate": 0.484375,
+        "blunder_rate": 0.25,
+        "severe_blunder_rate": 0.21875,
+        "mate_found_rate": 0.0,
+        "mate_avoided_rate": 0.391304347826087,
+        "avg_reason_chars": 1436.025,
+        "grounded_claim_rate": null,
+        "grounded_claims": 0
+      }
+    },
+    "frontload": {
+      "checkpoint_id": "co_fwd_sft-7811e678",
+      "sampler_path": "tinker://sample-c82b7f47ca13:train:0/sampler_weights/chess-sft-sampler-88d9cd5a",
+      "order": "front-weighted: commentary density decays linearly from 2x to 0",
+      "steps": 1250,
+      "wide_bench": {
+        "games": 150,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.7267,
+          "match_score": 0.4267,
+          "avg_game_plies": 103.8,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 72.0,
+          "scored_moves": 7780,
+          "blunder_rate": 0.1626,
+          "severe_blunder_rate": 0.0537,
+          "reached_winning": 90,
+          "won_from_winning": 50,
+          "conversion_rate": 0.5556,
+          "mate_in_one_offered": 106,
+          "mate_in_one_played": 53,
+          "mate_conversion_rate": 0.5
+        },
+        "sampled": {
+          "completion_rate": 0.94,
+          "match_score": 0.5,
+          "avg_game_plies": 109.8,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 61.0,
+          "scored_moves": 8238,
+          "blunder_rate": 0.1897,
+          "severe_blunder_rate": 0.0688,
+          "reached_winning": 94,
+          "won_from_winning": 52,
+          "conversion_rate": 0.5532,
+          "mate_in_one_offered": 102,
+          "mate_in_one_played": 55,
+          "mate_conversion_rate": 0.5392
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.69,
+          "avg_game_plies": 117.5,
+          "games": 50,
+          "fallback_move_rate": 0.0095,
+          "max_game_fallback_share": 0.0741,
+          "scored_moves": 2943,
+          "blunder_rate": 0.175,
+          "severe_blunder_rate": 0.0591,
+          "reached_winning": 31,
+          "won_from_winning": 23,
+          "conversion_rate": 0.7419,
+          "mate_in_one_offered": 26,
+          "mate_in_one_played": 26,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 2943,
+          "greedy_legal": 2915,
+          "diverged": 770,
+          "greedy_illegal": 28,
+          "divergence_rate": 0.2642,
+          "score_calls": 69827,
+          "calls_per_move": 23.7
+        },
+        "guard_fires": {
+          "draw-guard": 23,
+          "mate-guard": 140
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": 0.045,
+        "format_rate_drop": 0.04,
+        "cp_regret_worse": -181.602,
+        "grounded_rate_drop": -0.049757,
+        "paired": true,
+        "paired_positions": 176,
+        "changed_decisions": {
+          "n": 107,
+          "better": 44,
+          "worse": 63,
+          "tied": 0,
+          "mean_delta_cp": -298.7,
+          "median_delta_cp": 11.0,
+          "warning": "NEAR-EVEN SPLIT: 44 better / 63 worse (sign-test z = -1.84 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+        },
+        "split_warning": "NEAR-EVEN SPLIT: 44 better / 63 worse (sign-test z = -1.84 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+      },
+      "cot_guard_ok": true,
+      "wide_bench_first_round": {
+        "games": 150,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.7267,
+          "match_score": 0.4267,
+          "avg_game_plies": 103.8,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 72.0,
+          "scored_moves": 7780,
+          "blunder_rate": 0.1626,
+          "severe_blunder_rate": 0.0537,
+          "reached_winning": 90,
+          "won_from_winning": 50,
+          "conversion_rate": 0.5556,
+          "mate_in_one_offered": 106,
+          "mate_in_one_played": 53,
+          "mate_conversion_rate": 0.5
+        },
+        "sampled": {
+          "completion_rate": 0.94,
+          "match_score": 0.5,
+          "avg_game_plies": 109.8,
+          "games": 150,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 61.0,
+          "scored_moves": 8238,
+          "blunder_rate": 0.1897,
+          "severe_blunder_rate": 0.0688,
+          "reached_winning": 94,
+          "won_from_winning": 52,
+          "conversion_rate": 0.5532,
+          "mate_in_one_offered": 102,
+          "mate_in_one_played": 55,
+          "mate_conversion_rate": 0.5392
+        }
+      },
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.915,
+        "greedy_format_ok_rate": 0.925,
+        "sampled_legal_rate": 0.995,
+        "mean_regret_cp": 530.4972677595629,
+        "median_regret_cp": 38,
+        "best_move_rate": 0.2677595628415301,
+        "top3_rate": 0.48633879781420764,
+        "blunder_rate": 0.18579234972677597,
+        "severe_blunder_rate": 0.14754098360655737,
+        "mate_found_rate": 0.3,
+        "mate_avoided_rate": 0.9565217391304348,
+        "avg_reason_chars": 260.33,
+        "grounded_claim_rate": 0.875,
+        "grounded_claims": 8
+      }
+    },
+    "staged_cot": {
+      "checkpoint_id": "co_cot_sft-be8e68bb",
+      "sampler_path": "tinker://sample-59596385f013:train:0/sampler_weights/chess-sft-sampler-a33c046c",
+      "order": "commentary-only opening stage (the staged arm at its midpoint)",
+      "steps": 100,
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.68,
+          "match_score": 0.36,
+          "avg_game_plies": 90.4,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 65.0,
+          "scored_moves": 2255,
+          "blunder_rate": 0.1734,
+          "severe_blunder_rate": 0.0625,
+          "reached_winning": 28,
+          "won_from_winning": 13,
+          "conversion_rate": 0.4643,
+          "mate_in_one_offered": 23,
+          "mate_in_one_played": 14,
+          "mate_conversion_rate": 0.6087
+        },
+        "sampled": {
+          "completion_rate": 0.94,
+          "match_score": 0.48,
+          "avg_game_plies": 113.2,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 140.0,
+          "scored_moves": 2831,
+          "blunder_rate": 0.1625,
+          "severe_blunder_rate": 0.0533,
+          "reached_winning": 32,
+          "won_from_winning": 17,
+          "conversion_rate": 0.5312,
+          "mate_in_one_offered": 28,
+          "mate_in_one_played": 17,
+          "mate_conversion_rate": 0.6071
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.78,
+          "avg_game_plies": 112.9,
+          "games": 50,
+          "fallback_move_rate": 0.006,
+          "max_game_fallback_share": 0.04,
+          "scored_moves": 2829,
+          "blunder_rate": 0.1622,
+          "severe_blunder_rate": 0.0488,
+          "reached_winning": 41,
+          "won_from_winning": 33,
+          "conversion_rate": 0.8049,
+          "mate_in_one_offered": 33,
+          "mate_in_one_played": 33,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 2829,
+          "greedy_legal": 2812,
+          "diverged": 695,
+          "greedy_illegal": 17,
+          "divergence_rate": 0.2472,
+          "score_calls": 71565,
+          "calls_per_move": 25.3
+        },
+        "guard_fires": {
+          "draw-guard": 20,
+          "mate-guard": 104
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": -0.025,
+        "format_rate_drop": -0.02,
+        "cp_regret_worse": 19.286,
+        "grounded_rate_drop": -0.100433,
+        "paired": true,
+        "paired_positions": 189,
+        "changed_decisions": {
+          "n": 99,
+          "better": 35,
+          "worse": 64,
+          "tied": 0,
+          "mean_delta_cp": 36.8,
+          "median_delta_cp": 11.0,
+          "warning": "NEAR-EVEN SPLIT: 35 better / 64 worse (sign-test z = -2.91 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+        },
+        "split_warning": "NEAR-EVEN SPLIT: 35 better / 64 worse (sign-test z = -2.91 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+      },
+      "cot_guard_ok": true,
+      "wide_bench_first_round": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.68,
+          "match_score": 0.36,
+          "avg_game_plies": 90.4,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 65.0,
+          "scored_moves": 2255,
+          "blunder_rate": 0.1734,
+          "severe_blunder_rate": 0.0625,
+          "reached_winning": 28,
+          "won_from_winning": 13,
+          "conversion_rate": 0.4643,
+          "mate_in_one_offered": 23,
+          "mate_in_one_played": 14,
+          "mate_conversion_rate": 0.6087
+        },
+        "sampled": {
+          "completion_rate": 0.94,
+          "match_score": 0.48,
+          "avg_game_plies": 113.2,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 140.0,
+          "scored_moves": 2831,
+          "blunder_rate": 0.1625,
+          "severe_blunder_rate": 0.0533,
+          "reached_winning": 32,
+          "won_from_winning": 17,
+          "conversion_rate": 0.5312,
+          "mate_in_one_offered": 28,
+          "mate_in_one_played": 17,
+          "mate_conversion_rate": 0.6071
+        }
+      },
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.985,
+        "greedy_format_ok_rate": 0.985,
+        "sampled_legal_rate": 0.995,
+        "mean_regret_cp": 729.4873096446701,
+        "median_regret_cp": 32,
+        "best_move_rate": 0.2436548223350254,
+        "top3_rate": 0.49238578680203043,
+        "blunder_rate": 0.19289340101522842,
+        "severe_blunder_rate": 0.16243654822335024,
+        "mate_found_rate": 0.5,
+        "mate_avoided_rate": 0.9130434782608695,
+        "avg_reason_chars": 168.41,
+        "grounded_claim_rate": 0.9256756756756757,
+        "grounded_claims": 148
+      }
+    }
+  },
+  "resolved_games": 150,
+  "noise_threshold": 0.08164965809277261,
+  "escalation": {
+    "arm": "frontload",
+    "games": 150,
+    "from_games": 50,
+    "from_threshold": 0.1414,
+    "margin": -0.09
+  },
+  "recommended_arm": "mixed",
+  "placement_matters": false,
+  "decision_notes": [
+    "mixed: CoT interface guard vs the parent FAILED ({'legal_rate_drop': 0.01, 'format_rate_drop': 0.01, 'cp_regret_worse': 63.967, 'grounded_rate_drop': -0.008091, 'paired': True, 'paired_positions': 182, 'changed_decisions': {'n': 105, 'better': 46, 'worse': 59, 'tied': 0, 'mean_delta_cp': 110.9, 'median_delta_cp': 5.0, 'warning': 'NEAR-EVEN SPLIT: 46 better / 59 worse (sign-test z = -1.27 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone.'}, 'split_warning': 'NEAR-EVEN SPLIT: 46 better / 59 worse (sign-test z = -1.27 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone.'}) -- reported, not disqualifying; it limits where this ordering may be applied",
+    "staged: CoT interface guard vs the parent FAILED ({'legal_rate_drop': 0.64, 'format_rate_drop': 0.96, 'cp_regret_worse': -132.574, 'grounded_rate_drop': None, 'paired': True, 'paired_positions': 61, 'changed_decisions': {'n': 37, 'better': 15, 'worse': 22, 'tied': 0, 'mean_delta_cp': -218.6, 'median_delta_cp': 12.0, 'warning': 'NEAR-EVEN SPLIT: 15 better / 22 worse (sign-test z = -1.15 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone.'}, 'split_warning': 'NEAR-EVEN SPLIT: 15 better / 22 worse (sign-test z = -1.15 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone.'}) -- reported, not disqualifying; it limits where this ordering may be applied",
+    "arm frontload does not beat control on the primary metric beyond noise (+0.027, need >= +0.082); not eligible",
+    "arm staged does not beat control on the primary metric beyond noise (-0.123, need >= +0.082); not eligible",
+    "no arm both beats control on the primary metric beyond noise and passes every guard; keep the current default",
+    "PLACEMENT IS NEUTRAL at this budget: neither a commentary-first stage nor a front-weighted decaying dose beats interleaving beyond noise, so the builder keeps interleaving and the placement axis is CLOSED -- the remaining commentary lever is supply, not position"
+  ]
+}

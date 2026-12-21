@@ -1,0 +1,215 @@
+{
+  "task": 427,
+  "question": "Do Claude Opus 5 reasoning traces match or beat human commentary as the ~8% CoT slice?",
+  "outcome": "LOSE",
+  "headline": "Prose grade passes (96.8% grounded claims, 5x longer than commentary, zero hedging) but move quality misses the cp<=15 gate: 32% first-attempt keep rate, +128.5cp paired regret vs the human move (tolerance 25cp). Stage 1 and stage 2 not run -- kill gate fired.",
+  "stages_run": [
+    "stage-0 probe (low effort)",
+    "stage-0 probe (high effort)"
+  ],
+  "stages_skipped": [
+    "stage-1 slice generation",
+    "stage-2 training A/B"
+  ],
+  "skip_reason": "pre-registered stage-0 kill gate failed on paired move quality and stage-1 affordability",
+  "baseline_key": "commentary_cot_cp15_v5",
+  "seed": 427,
+  "arms": {
+    "low_effort": {
+      "move_quality": {
+        "positions_probed": 174,
+        "legal_rate": 0.9885,
+        "starved_rate": 0.0115,
+        "legal_rate_of_answered": 1.0,
+        "opus_mean_cp_loss": 757.796511627907,
+        "opus_median_cp_loss": 84.0,
+        "opus_mean_cp_loss_capped": 132.71511627906978,
+        "human_mean_cp_loss": 4.166666666666667,
+        "human_median_cp_loss": 0.0,
+        "human_mean_cp_loss_capped": 4.166666666666667,
+        "cp_cap": 300,
+        "paired_positions": 172,
+        "paired_mean_regret_delta_cp": 753.5813953488372,
+        "paired_mean_regret_delta_cp_capped": 128.5,
+        "opus_within_gate_rate": 0.3161,
+        "keep_rate": 0.3966,
+        "keep_rate_first_round": 0.3161
+      },
+      "trace_quality": {
+        "opus_kept": {
+          "grounded_claim_rate": 0.967741935483871,
+          "grounded_claims": 93,
+          "avg_reason_chars": 770.8115942028985,
+          "hedging_rate": 0.0,
+          "traces": 69
+        },
+        "human_same_positions": {
+          "grounded_claim_rate": 1.0,
+          "grounded_claims": 9,
+          "avg_reason_chars": 153.56521739130434,
+          "hedging_rate": 0.014492753623188406,
+          "traces": 69
+        },
+        "human_all_probed": {
+          "grounded_claim_rate": 0.85,
+          "grounded_claims": 20,
+          "avg_reason_chars": 145.50574712643677,
+          "hedging_rate": 0.011494252873563218,
+          "traces": 174
+        }
+      },
+      "economics": {
+        "model": "anthropic/claude-opus-5",
+        "reasoning_effort": "low",
+        "calls": 298,
+        "input_tokens": 188266,
+        "output_tokens": 261488,
+        "reasoning_tokens": 40912,
+        "cost_usd": 7.4785,
+        "kept_traces": 69,
+        "usd_per_kept_trace": 0.10838,
+        "projected_usd": {
+          "32000": 3468.3,
+          "12273": 1330.2,
+          "3200": 346.83
+        }
+      },
+      "verdict": {
+        "gates": {
+          "grounded_tolerance": 0.1,
+          "regret_tolerance_cp": 25.0,
+          "min_legal_rate": 0.9,
+          "stage1_budget_usd": 250.0
+        },
+        "checks": [
+          {
+            "gate": "legality",
+            "detail": "first-attempt legal rate 98.9% (floor 90%)",
+            "pass": true
+          },
+          {
+            "gate": "paired move quality",
+            "detail": "Opus - human mean cp loss = +128.5cp capped at 300cp (+753.6cp raw) on 172 paired positions (tolerance +25cp)",
+            "pass": false
+          },
+          {
+            "gate": "grounded-claim rate",
+            "detail": "Opus 96.8% vs commentary 100.0% on the same positions (tolerance -10%)",
+            "pass": true
+          },
+          {
+            "gate": "stage-1 affordability",
+            "detail": "$0.1084/kept trace -> 32,000 rows $3,468, 12,273 rows $1,330, 3,200 rows $347 (cap $250)",
+            "pass": false
+          }
+        ],
+        "largest_affordable_scale": null,
+        "decision": "KILL"
+      },
+      "measured_at": "2026-08-03T19:59:14Z"
+    },
+    "high_effort": {
+      "move_quality": {
+        "positions_probed": 30,
+        "legal_rate": 0.7,
+        "starved_rate": 0.3,
+        "legal_rate_of_answered": 1.0,
+        "opus_mean_cp_loss": 80.66666666666667,
+        "opus_median_cp_loss": 18,
+        "opus_mean_cp_loss_capped": 67.33333333333333,
+        "human_mean_cp_loss": 2.7666666666666666,
+        "human_median_cp_loss": 0.0,
+        "human_mean_cp_loss_capped": 2.7666666666666666,
+        "cp_cap": 300,
+        "paired_positions": 21,
+        "paired_mean_regret_delta_cp": 78.47619047619048,
+        "paired_mean_regret_delta_cp_capped": 65.14285714285714,
+        "opus_within_gate_rate": 0.3333,
+        "keep_rate": 0.3333,
+        "keep_rate_first_round": 0.3333
+      },
+      "trace_quality": {
+        "opus_kept": {
+          "grounded_claim_rate": 1.0,
+          "grounded_claims": 17,
+          "avg_reason_chars": 943.6,
+          "hedging_rate": 0.0,
+          "traces": 10
+        },
+        "human_same_positions": {
+          "grounded_claim_rate": null,
+          "grounded_claims": 0,
+          "avg_reason_chars": 120.9,
+          "hedging_rate": 0.0,
+          "traces": 10
+        },
+        "human_all_probed": {
+          "grounded_claim_rate": 0.8,
+          "grounded_claims": 5,
+          "avg_reason_chars": 151.36666666666667,
+          "hedging_rate": 0.0,
+          "traces": 30
+        }
+      },
+      "economics": {
+        "model": "anthropic/claude-opus-5",
+        "reasoning_effort": "high",
+        "calls": 30,
+        "input_tokens": 18898,
+        "output_tokens": 105921,
+        "reasoning_tokens": 21661,
+        "cost_usd": 2.7425,
+        "kept_traces": 10,
+        "usd_per_kept_trace": 0.27425,
+        "projected_usd": {
+          "32000": 8776.05,
+          "12273": 3365.89,
+          "3200": 877.6
+        }
+      },
+      "verdict": {
+        "gates": {
+          "grounded_tolerance": 0.1,
+          "regret_tolerance_cp": 25.0,
+          "min_legal_rate": 0.9,
+          "stage1_budget_usd": 250.0
+        },
+        "checks": [
+          {
+            "gate": "legality",
+            "detail": "first-attempt legal rate 70.0% (floor 90%)",
+            "pass": false
+          },
+          {
+            "gate": "paired move quality",
+            "detail": "Opus - human mean cp loss = +65.1cp capped at 300cp (+78.5cp raw) on 21 paired positions (tolerance +25cp)",
+            "pass": false
+          },
+          {
+            "gate": "grounded-claim rate",
+            "detail": "not measurable",
+            "pass": false
+          },
+          {
+            "gate": "stage-1 affordability",
+            "detail": "$0.2742/kept trace -> 32,000 rows $8,776, 12,273 rows $3,366, 3,200 rows $878 (cap $250)",
+            "pass": false
+          }
+        ],
+        "largest_affordable_scale": null,
+        "decision": "KILL"
+      },
+      "measured_at": "2026-08-03T19:59:14Z"
+    }
+  },
+  "starved_arm_note": "A first high-effort arm (60 positions, 2000-token output budget, $5.53) returned 42/60 empty replies -- the whole budget went to hidden reasoning. Discarded as a harness artifact and re-run at 6000 tokens; the probe now reports starved_rate separately.",
+  "stage0_spend_usd": 15.76,
+  "commentary_supply": {
+    "unique_rows": 162687,
+    "latest_key": "commentary_cot_cp15_v7",
+    "latest_rows": 162883,
+    "terse_corpus_covered_at_8pct_no_repeat": 2033587,
+    "terse_corpus_covered_at_8pct_repeat4x": 8134350,
+    "marginal_cost_usd_per_row": 0.0
+  }
+}

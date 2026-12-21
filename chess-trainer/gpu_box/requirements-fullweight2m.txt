@@ -1,0 +1,10 @@
+# Exact user-space runtime for the fullweight2m smoke and training boxes.
+# Lambda Stack supplies torch/CUDA/cuDNN; those versions are fingerprinted and
+# must match across fresh boxes.  Do not loosen these pins between smoke and run.
+# Lambda Stack's distro Pillow is too old for transformers 5's Image.Resampling.
+Pillow==10.4.0
+transformers==5.13.1
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub==1.23.0
+sentencepiece==0.2.1

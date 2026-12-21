@@ -1,0 +1,112 @@
+{
+  "corpus_report": {
+    "total_rows": 400000,
+    "general_offset": 38920000,
+    "slice_key": "onpolicy_commscale5_sft_3e25da17_d12_g1200",
+    "slice_rows": 31056,
+    "slice_rows_used": 31056,
+    "slice_trimmed": 0,
+    "upweight": 1,
+    "onpolicy_fraction": 0.0776,
+    "cot_key": "commentary_cot_cp15_v5",
+    "cot_rows": 32000,
+    "cot_fraction": 0.08,
+    "realistic_counters": true,
+    "steps_per_arm": 3125,
+    "disjointness": "terse = cache tail rows [offset, offset+total) of the append-only dedup-by-FEN general cache, past every prior lineage's rows; the on-policy slice was FEN-key-deduped against cache rows [0, offset+total) and the CoT slice (drop count in the slice meta); the onp arm's terse+CoT rows are a prefix of ctl's"
+  },
+  "harvest": {
+    "raw_positions": 104523,
+    "source_counts": {
+      "selfplay": 104305,
+      "lichess": 218
+    },
+    "unique_rows": 31056,
+    "unique_before_disjoint": 33353,
+    "trained_overlap_dropped": 2297,
+    "disjoint_scan": "general cache rows [0, 39,320,000) + CoT slice commentary_cot_cp15_v5"
+  },
+  "arms": {
+    "ctl": {
+      "checkpoint_id": "opc_sft-c1897cbd",
+      "sampler_path": "tinker://sample-144d58a065b8:train:0/sampler_weights/chess-sft-sampler-5cb07871",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.74,
+          "match_score": 0.41,
+          "avg_game_plies": 116.2,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 66.0,
+          "scored_moves": 2904,
+          "blunder_rate": 0.1453,
+          "severe_blunder_rate": 0.0537
+        },
+        "sampled": {
+          "completion_rate": 0.98,
+          "match_score": 0.55,
+          "avg_game_plies": 124.2,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 146.0,
+          "scored_moves": 3107,
+          "blunder_rate": 0.1918,
+          "severe_blunder_rate": 0.0615
+        }
+      }
+    },
+    "onp": {
+      "checkpoint_id": "opo_sft-2f09e801",
+      "sampler_path": "tinker://sample-3ac7a9c9a161:train:0/sampler_weights/chess-sft-sampler-6b426100",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.7,
+          "match_score": 0.34,
+          "avg_game_plies": 118.5,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 80.0,
+          "scored_moves": 2959,
+          "blunder_rate": 0.1788,
+          "severe_blunder_rate": 0.0575
+        },
+        "sampled": {
+          "completion_rate": 0.86,
+          "match_score": 0.49,
+          "avg_game_plies": 104.0,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 109.0,
+          "scored_moves": 2600,
+          "blunder_rate": 0.1638,
+          "severe_blunder_rate": 0.0565
+        }
+      }
+    }
+  },
+  "deltas": {
+    "greedy": {
+      "completion_rate": -0.04,
+      "match_score": -0.07,
+      "blunder_rate": 0.0335,
+      "severe_blunder_rate": 0.0038,
+      "median_forfeit_ply": 14.0
+    },
+    "sampled": {
+      "completion_rate": -0.12,
+      "match_score": -0.06,
+      "blunder_rate": -0.028,
+      "severe_blunder_rate": -0.005,
+      "median_forfeit_ply": -37.0
+    }
+  },
+  "verdict": "NEUTRAL",
+  "recommendation": "No beyond-noise movement on match or completion under either policy at a 8% slice. Clean negative: on-policy re-weighting does not move game strength at this fraction; recommended on-policy fraction: 0% (not worth the harvest cost).",
+  "winner": null,
+  "elo_ladder": null,
+  "verdict_path": "chess-trainer/docs/research/ONPOLICY_SFT_VERDICT.md"
+}

@@ -1,0 +1,73 @@
+{
+  "corpus_report": {
+    "total_rows": 1000000,
+    "general_offset": 35760000,
+    "cot": {
+      "cot_key": "commentary_cot_cp15_all",
+      "cot_rows": 80000,
+      "cot_fraction": 0.08,
+      "total_rows": 1000000,
+      "opted_out": false
+    },
+    "steps": 7813,
+    "disjointness": "terse = cache tail rows [offset, offset+total) of the append-only dedup-by-FEN general cache; the offset must be past every prior lineage's consumption (highest prior high-water mark: blunder_sft's 24,160,000 + 11,600,000 = 35,760,000; cot_ab/mix_enriched/prodmix all ended below that)"
+  },
+  "checkpoint_id": "commscale_sft-bf6c5d9c",
+  "wide_bench": {
+    "games": 50,
+    "vs_stockfish_skill": 0,
+    "greedy": {
+      "completion_rate": 0.62,
+      "match_score": 0.34,
+      "avg_game_plies": 122.2,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 78.0,
+      "scored_moves": 3052,
+      "blunder_rate": 0.1579,
+      "severe_blunder_rate": 0.0498
+    },
+    "sampled": {
+      "completion_rate": 0.96,
+      "match_score": 0.52,
+      "avg_game_plies": 121.4,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 133.5,
+      "scored_moves": 3038,
+      "blunder_rate": 0.1827,
+      "severe_blunder_rate": 0.0658
+    }
+  },
+  "terse_equivalent": {
+    "checkpoint_id": "mix_sft-35d76d5f",
+    "wide_bench": {
+      "games": 50,
+      "vs_stockfish_skill": 0,
+      "greedy": {
+        "completion_rate": 0.54,
+        "match_score": 0.26,
+        "avg_game_plies": 98.2,
+        "games": 50,
+        "fallback_move_rate": 0,
+        "median_forfeit_ply": 62,
+        "scored_moves": 2450,
+        "blunder_rate": 0.1657,
+        "severe_blunder_rate": 0.0498
+      },
+      "sampled": {
+        "completion_rate": 0.96,
+        "match_score": 0.49,
+        "avg_game_plies": 129.2,
+        "games": 50,
+        "fallback_move_rate": 0,
+        "median_forfeit_ply": 109.5,
+        "scored_moves": 3231,
+        "blunder_rate": 0.1662,
+        "severe_blunder_rate": 0.052
+      }
+    }
+  },
+  "verdict": "PASS -- production blend checkpoint wide-benches sampled match 0.52 >= pure-terse equivalent 0.49; the ~8% CoT blend is baked into the production lineage.",
+  "verdict_path": "chess-trainer/docs/research/COMMSCALE_VERDICT.md"
+}

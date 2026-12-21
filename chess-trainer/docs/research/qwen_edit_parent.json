@@ -1,0 +1,17 @@
+{
+  "sampler_sha": "7f53a3fdd40b34b2ccdcd68a4b52454f1baa2f208e13d36945a5bb1ac5d212a7",
+  "checkpoint": "commscale5_sft-3e25da17",
+  "base": "Qwen/Qwen3-8B",
+  "rank": 128,
+  "alpha": 32,
+  "files": {
+    "adapter_config.json": {
+      "sha": "38d4a95151b851bbc1dbbedfdeb20fa8665d285e48689d9b6071d112a845400b",
+      "key": "chess-trainer/adapters/38d4a95151b851bbc1dbbedfdeb20fa8665d285e48689d9b6071d112a845400b/adapter_config.json"
+    },
+    "adapter_model.safetensors": {
+      "sha": "93a41acf3f1055f7b4e1b913525a4be4ab76f41ddacc313ca0fa9e026b84fcf2",
+      "key": "chess-trainer/adapters/93a41acf3f1055f7b4e1b913525a4be4ab76f41ddacc313ca0fa9e026b84fcf2/adapter_model.safetensors"
+    }
+  }
+}

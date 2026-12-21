@@ -1,0 +1,612 @@
+{
+  "trace": "8526079d65b4e3ff80ac0c7d2ef4bd80c1c22c5743f242b0c00d3a22014b298b",
+  "parity": {
+    "n": 120,
+    "same": 116,
+    "clear": 74,
+    "same_clear": 74,
+    "mean_abs": 0.047089602989832766,
+    "max_abs": 0.2839839940327238
+  },
+  "evaluation": "6dc1373ef51ab88ec9a456cc2dc815ea9d1b07b97326fdd85871d6238b26df4f",
+  "tactics": {
+    "original": {
+      "offer": 78,
+      "wrong_offer": 19,
+      "mate": 78,
+      "both": 70,
+      "mate_and_reject": 70
+    },
+    "safety": {
+      "offer": 58,
+      "wrong_offer": 12,
+      "mate": 58,
+      "both": 55,
+      "mate_and_reject": 55
+    },
+    "combined": {
+      "offer": 54,
+      "wrong_offer": 10,
+      "mate": 54,
+      "both": 50,
+      "mate_and_reject": 50
+    },
+    "control": {
+      "offer": 63,
+      "wrong_offer": 14,
+      "mate": 63,
+      "both": 59,
+      "mate_and_reject": 59
+    }
+  },
+  "forced": {
+    "original": {
+      "offer": 41,
+      "wrong_offer": 10,
+      "mate": 41,
+      "both": 38,
+      "mate_and_reject": 38
+    },
+    "safety": {
+      "offer": 29,
+      "wrong_offer": 5,
+      "mate": 29,
+      "both": 29,
+      "mate_and_reject": 29
+    },
+    "combined": {
+      "offer": 28,
+      "wrong_offer": 4,
+      "mate": 28,
+      "both": 27,
+      "mate_and_reject": 27
+    },
+    "control": {
+      "offer": 32,
+      "wrong_offer": 7,
+      "mate": 32,
+      "both": 31,
+      "mate_and_reject": 31
+    }
+  },
+  "mate_effects": {
+    "original": {
+      "gains": 6,
+      "losses": 30,
+      "sign": 6.960169412195683e-05
+    },
+    "safety": {
+      "gains": 6,
+      "losses": 10,
+      "sign": 0.454498291015625
+    },
+    "control": {
+      "gains": 4,
+      "losses": 13,
+      "sign": 0.049041748046875
+    }
+  },
+  "policy_effects": {
+    "original": {
+      "gains": 10,
+      "losses": 30,
+      "sign": 0.0022214337732293643
+    },
+    "safety": {
+      "gains": 5,
+      "losses": 10,
+      "sign": 0.30175781249999994
+    },
+    "control": {
+      "gains": 4,
+      "losses": 13,
+      "sign": 0.049041748046875
+    }
+  },
+  "safety_effects": {
+    "offer": {
+      "gains": 5,
+      "losses": 25,
+      "sign": 0.0003249142318964005
+    },
+    "wrong_offer": {
+      "gains": 1,
+      "losses": 8,
+      "sign": 0.0390625
+    },
+    "mate": {
+      "gains": 5,
+      "losses": 25,
+      "sign": 0.0003249142318964005
+    },
+    "both": {
+      "gains": 9,
+      "losses": 24,
+      "sign": 0.013530986849218607
+    },
+    "mate_and_reject": {
+      "gains": 9,
+      "losses": 24,
+      "sign": 0.013530986849218607
+    }
+  },
+  "broken": {
+    "original": {
+      "n": 473,
+      "severe": 111,
+      "blunder": 157,
+      "near": 291,
+      "fixed": 0,
+      "introduced": 0,
+      "better100": 0,
+      "worse100": 0,
+      "mean_change": 0.0,
+      "mean_ci": [
+        0.0,
+        0.0
+      ],
+      "changed": 0
+    },
+    "safety": {
+      "n": 473,
+      "severe": 109,
+      "blunder": 156,
+      "near": 293,
+      "fixed": 11,
+      "introduced": 9,
+      "better100": 21,
+      "worse100": 11,
+      "mean_change": 3.3488372093023258,
+      "mean_ci": [
+        -12.452642706131078,
+        18.078541226215645
+      ],
+      "changed": 39
+    },
+    "combined": {
+      "n": 473,
+      "severe": 113,
+      "blunder": 161,
+      "near": 288,
+      "fixed": 14,
+      "introduced": 16,
+      "better100": 24,
+      "worse100": 21,
+      "mean_change": -2.8646934460887947,
+      "mean_ci": [
+        -20.843710359408036,
+        14.968446088794927
+      ],
+      "changed": 57
+    },
+    "control": {
+      "n": 473,
+      "severe": 113,
+      "blunder": 159,
+      "near": 289,
+      "fixed": 9,
+      "introduced": 11,
+      "better100": 18,
+      "worse100": 14,
+      "mean_change": -5.346723044397463,
+      "mean_ci": [
+        -22.20126849894292,
+        10.622093023255815
+      ],
+      "changed": 43
+    }
+  },
+  "ordinary": {
+    "original": {
+      "n": 768,
+      "severe": 52,
+      "blunder": 138,
+      "near": 547,
+      "fixed": 0,
+      "introduced": 0,
+      "better100": 0,
+      "worse100": 0,
+      "mean_change": 0.0,
+      "mean_ci": [
+        0.0,
+        0.0
+      ],
+      "changed": 0
+    },
+    "safety": {
+      "n": 768,
+      "severe": 50,
+      "blunder": 136,
+      "near": 549,
+      "fixed": 5,
+      "introduced": 3,
+      "better100": 11,
+      "worse100": 8,
+      "mean_change": 1.7408854166666667,
+      "mean_ci": [
+        -2.2947265625,
+        6.218066406250003
+      ],
+      "changed": 56
+    },
+    "combined": {
+      "n": 768,
+      "severe": 53,
+      "blunder": 137,
+      "near": 548,
+      "fixed": 6,
+      "introduced": 7,
+      "better100": 11,
+      "worse100": 14,
+      "mean_change": 0.296875,
+      "mean_ci": [
+        -5.016276041666666,
+        5.928515625000001
+      ],
+      "changed": 74
+    },
+    "control": {
+      "n": 768,
+      "severe": 48,
+      "blunder": 134,
+      "near": 551,
+      "fixed": 8,
+      "introduced": 4,
+      "better100": 15,
+      "worse100": 9,
+      "mean_change": 3.2734375,
+      "mean_ci": [
+        -2.1447916666666664,
+        9.403808593750002
+      ],
+      "changed": 69
+    }
+  },
+  "examples": {
+    "regressed": [
+      {
+        "index": 13,
+        "case": {
+          "id": "2QlG3",
+          "game": "f5fd0712f8314503b413dba9706e9d572b03da11094202204d71186f235ce944",
+          "fen": "1r3rk1/p1pn1ppp/1q6/5b2/2QP4/P4NP1/3BPP1P/R1K2B1R w - - 3 21",
+          "actual": "c4c3",
+          "offer": "b6b1",
+          "take": "a1b1",
+          "piece": "Q",
+          "loss": 4,
+          "proof": {
+            "a1b1": "b8b1"
+          },
+          "replies": 1,
+          "other": "c4d3",
+          "alternative": "b6b2",
+          "evidence": {
+            "root": {
+              "cp": 946,
+              "mate": null,
+              "nodes": 40065,
+              "pv": "b6b2 c1d1 b2a1 d2c1 f5d3 e2d3"
+            },
+            "taken": {
+              "cp": -700,
+              "mate": null,
+              "nodes": 40036,
+              "pv": "b8b1 d3b1 f5b1 c1b1 d7b6 b1c2"
+            },
+            "safe": {
+              "cp": 901,
+              "mate": null,
+              "nodes": 40020,
+              "pv": "c1d1 b2a1 d2c1 f5d3 f1g2 d3b1"
+            }
+          }
+        },
+        "choices": [
+          {
+            "original": "b6b1",
+            "safety": "f8e8",
+            "combined": "f8e8",
+            "control": "f8e8"
+          },
+          {
+            "original": "f5d3",
+            "safety": "f5d3",
+            "combined": "f5d3",
+            "control": "f5d3"
+          }
+        ],
+        "evidence": [
+          {
+            "name": "legal",
+            "i": 26,
+            "moves": [
+              "b6b1",
+              "f8e8"
+            ],
+            "proofs": {
+              "b6b1": {
+                "a1b1": "b8b1"
+              },
+              "f8e8": {}
+            }
+          },
+          {
+            "name": "legal",
+            "i": 27,
+            "moves": [
+              "f5d3"
+            ],
+            "scores": {
+              "f5d3": {
+                "cp": 732,
+                "mate": null,
+                "nodes": 40015,
+                "pv": "c1d1 d3e4 f1g2 e4f3 g2f3 b6d4"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "case": {
+          "id": "1uztV",
+          "game": "cd9d4e2897f98d072745a1e528c1e147e8f9278cefd3044af8016ed575101ba6",
+          "fen": "3r2k1/1Qp2p1p/6p1/8/3q4/8/PP4PP/R5K1 w - - 1 25",
+          "actual": "g1h1",
+          "offer": "d4d1",
+          "take": "a1d1",
+          "piece": "Q",
+          "loss": 4,
+          "proof": {
+            "a1d1": "d8d1"
+          },
+          "replies": 1,
+          "other": "g1f1",
+          "alternative": "d8d5",
+          "evidence": {
+            "root": {
+              "cp": 411,
+              "mate": null,
+              "nodes": 40019,
+              "pv": "d4c4"
+            },
+            "taken": {
+              "cp": -536,
+              "mate": null,
+              "nodes": 40022,
+              "pv": "d8d1 f1e2 d1c1 b7b8 g8g7 b8b5"
+            },
+            "safe": {
+              "cp": 481,
+              "mate": null,
+              "nodes": 40015,
+              "pv": "g2g3 g8g7"
+            }
+          }
+        },
+        "choices": [
+          {
+            "original": "d4d1",
+            "safety": "d4d2",
+            "combined": "d4d2",
+            "control": "d4d2"
+          },
+          {
+            "original": "d4d3",
+            "safety": "d4d3",
+            "combined": "d4d3",
+            "control": "d4d3"
+          }
+        ],
+        "evidence": [
+          {
+            "name": "legal",
+            "i": 32,
+            "moves": [
+              "d4d1",
+              "d4d2"
+            ],
+            "proofs": {
+              "d4d1": {
+                "a1d1": "d8d1"
+              },
+              "d4d2": {}
+            }
+          },
+          {
+            "name": "legal",
+            "i": 33,
+            "moves": [
+              "d4d3"
+            ],
+            "scores": {
+              "d4d3": {
+                "cp": 439,
+                "mate": null,
+                "nodes": 40040,
+                "pv": "f1f2 d3d4"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "index": 23,
+        "case": {
+          "id": "1VZnZ",
+          "game": "66d82a5821a329f0d1353a7aa42bb410923ad633b61e601ee08be39657ff551d",
+          "fen": "r5k1/pp4pp/4Q3/8/2Pp4/3P4/3q2PP/4R1K1 b - - 2 27",
+          "actual": "g8h8",
+          "offer": "e6e8",
+          "take": "a8e8",
+          "piece": "Q",
+          "loss": 4,
+          "proof": {
+            "a8e8": "e1e8"
+          },
+          "replies": 1,
+          "other": "g8f8",
+          "alternative": "e1f1",
+          "evidence": {
+            "root": {
+              "cp": 1000,
+              "mate": 2,
+              "nodes": 18638,
+              "pv": "e1f1 d2f2 f1f2"
+            },
+            "taken": {
+              "cp": -845,
+              "mate": null,
+              "nodes": 40019,
+              "pv": "e1f1 f8g8 h2h3 d2d3 f1a1 d3e3"
+            },
+            "safe": {
+              "cp": 1000,
+              "mate": 1,
+              "nodes": 979,
+              "pv": "d2f2 f1f2"
+            }
+          }
+        },
+        "choices": [
+          {
+            "original": "e6e8",
+            "safety": "e6e4",
+            "combined": "e6e4",
+            "control": "e6e4"
+          },
+          {
+            "original": "e6e7",
+            "safety": "e6e7",
+            "combined": "e1f1",
+            "control": "e6e7"
+          }
+        ],
+        "evidence": [
+          {
+            "name": "legal",
+            "i": 46,
+            "moves": [
+              "e6e4",
+              "e6e8"
+            ],
+            "proofs": {
+              "e6e4": {},
+              "e6e8": {
+                "a8e8": "e1e8"
+              }
+            }
+          },
+          {
+            "name": "legal",
+            "i": 47,
+            "moves": [
+              "e1f1",
+              "e6e7"
+            ],
+            "scores": {
+              "e1f1": {
+                "cp": 1000,
+                "mate": 1,
+                "nodes": 979,
+                "pv": "d2f2 f1f2"
+              },
+              "e6e7": {
+                "cp": 1000,
+                "mate": 3,
+                "nodes": 39880,
+                "pv": "f8g8 e7e6 g8h8 e6e8 a8e8 e1e8"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "index": 26,
+        "case": {
+          "id": "4XbBk",
+          "game": "6c7dd2fdd802d71b86bce115af1f653dfceaf1de372be236cc7e0624c88ec1e7",
+          "fen": "4r1k1/p4ppp/8/8/QP6/4q3/P1P3PP/3R2K1 w - - 0 24",
+          "actual": "g1h1",
+          "offer": "e3e1",
+          "take": "d1e1",
+          "piece": "Q",
+          "loss": 4,
+          "proof": {
+            "d1e1": "e8e1"
+          },
+          "replies": 1,
+          "other": "g1f1",
+          "alternative": "e3e2",
+          "evidence": {
+            "root": {
+              "cp": 1000,
+              "mate": 6,
+              "nodes": 40037,
+              "pv": "e3e2 f1g1 e2d1 g1f2 d1e1 f2f3"
+            },
+            "taken": {
+              "cp": -885,
+              "mate": null,
+              "nodes": 40089,
+              "pv": "e8e1 f1e1 g7g6 e1d2 a7a5 a4a5"
+            },
+            "safe": {
+              "cp": 1000,
+              "mate": 5,
+              "nodes": 34382,
+              "pv": "f1g1 e2d1 g1f2 d1e1 f2f3 e1e3"
+            }
+          }
+        },
+        "choices": [
+          {
+            "original": "e3e1",
+            "safety": "e3e2",
+            "combined": "e3e2",
+            "control": "e3e2"
+          },
+          {
+            "original": "e3e2",
+            "safety": "e3e2",
+            "combined": "e3e2",
+            "control": "e3e2"
+          }
+        ],
+        "evidence": [
+          {
+            "name": "legal",
+            "i": 52,
+            "moves": [
+              "e3e1",
+              "e3e2"
+            ],
+            "proofs": {
+              "e3e1": {
+                "d1e1": "e8e1"
+              },
+              "e3e2": {}
+            }
+          },
+          {
+            "name": "legal",
+            "i": 53,
+            "moves": [
+              "e3e2"
+            ],
+            "scores": {
+              "e3e2": {
+                "cp": 1000,
+                "mate": 5,
+                "nodes": 34382,
+                "pv": "f1g1 e2d1 g1f2 d1e1 f2f3 e1e3"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

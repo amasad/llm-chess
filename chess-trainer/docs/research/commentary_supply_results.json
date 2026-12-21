@@ -1,0 +1,1067 @@
+{
+  "blend_fraction": 0.08,
+  "final_key": "commentary_cot_cp15_v9",
+  "final_rows": 163318,
+  "funnels": {
+    "archives": {
+      "counts": {
+        "candidates": 249547,
+        "comments_seen": 609780,
+        "dedup_within_run": 46447,
+        "games_annotated": 65282,
+        "games_illegal": 8,
+        "games_parsed": 86655,
+        "games_seen": 87913,
+        "games_variant": 1250,
+        "moves_seen": 4108107,
+        "reject_chatter": 1470,
+        "reject_length": 175640,
+        "reject_nag": 94442,
+        "reject_no_position_ref": 87541,
+        "reject_nonascii": 1140,
+        "unique_candidates": 203091
+      },
+      "elapsed_s": 0.0,
+      "meta": {
+        "chessclip_gameknot": {
+          "files": 12769,
+          "kind": "annotated",
+          "mb": 49.5,
+          "note": "gameknot.com annotated correspondence games (amateur prose)",
+          "url": "https://huggingface.co/datasets/Waterhorse/chess_data/resolve/main/chessclip_data/annotated_pgn/annotated_pgn_free.tar.gz"
+        },
+        "chessclip_lichess_studies": {
+          "files": 1,
+          "kind": "annotated",
+          "mb": 127.1,
+          "note": "2023 snapshot of public Lichess studies (one large PGN)",
+          "url": "https://huggingface.co/datasets/Waterhorse/chess_data/resolve/main/chessclip_data/annotated_pgn/annotated_pgn_free.tar.gz"
+        },
+        "chessclip_pathtochessmastery": {
+          "files": 2,
+          "kind": "annotated",
+          "mb": 2.1,
+          "note": "pathtochessmastery.blogspot.com annotated games",
+          "url": "https://huggingface.co/datasets/Waterhorse/chess_data/resolve/main/chessclip_data/annotated_pgn/annotated_pgn_free.tar.gz"
+        },
+        "chessclip_pgnlib": {
+          "files": 35,
+          "kind": "annotated",
+          "mb": 7.8,
+          "note": "pgnlib annotated tournament collections",
+          "url": "https://huggingface.co/datasets/Waterhorse/chess_data/resolve/main/chessclip_data/annotated_pgn/annotated_pgn_free.tar.gz"
+        }
+      },
+      "name": "annotated archives",
+      "sources": {
+        "chessclip_gameknot": {
+          "candidates": 173278,
+          "comments_seen": 349544,
+          "dedup_within_run": 17024,
+          "games_annotated": 12762,
+          "games_parsed": 12768,
+          "games_seen": 12768,
+          "moves_seen": 840195,
+          "reject_chatter": 650,
+          "reject_length": 116615,
+          "reject_no_position_ref": 58813,
+          "reject_nonascii": 188,
+          "unique_candidates": 156254
+        },
+        "chessclip_lichess_studies": {
+          "candidates": 58127,
+          "comments_seen": 225435,
+          "dedup_within_run": 23787,
+          "games_annotated": 49631,
+          "games_parsed": 70343,
+          "games_seen": 71593,
+          "games_variant": 1250,
+          "moves_seen": 2994103,
+          "reject_chatter": 820,
+          "reject_length": 52984,
+          "reject_nag": 91782,
+          "reject_no_position_ref": 20815,
+          "reject_nonascii": 907,
+          "unique_candidates": 34340
+        },
+        "chessclip_pathtochessmastery": {
+          "candidates": 5012,
+          "comments_seen": 9223,
+          "dedup_within_run": 317,
+          "games_annotated": 365,
+          "games_parsed": 365,
+          "games_seen": 365,
+          "moves_seen": 30361,
+          "reject_length": 1074,
+          "reject_nag": 1015,
+          "reject_no_position_ref": 2122,
+          "unique_candidates": 4695
+        },
+        "chessclip_pgnlib": {
+          "candidates": 13130,
+          "comments_seen": 25578,
+          "dedup_within_run": 5319,
+          "games_annotated": 2524,
+          "games_illegal": 8,
+          "games_parsed": 3179,
+          "games_seen": 3187,
+          "moves_seen": 243448,
+          "reject_length": 4967,
+          "reject_nag": 1645,
+          "reject_no_position_ref": 5791,
+          "reject_nonascii": 45,
+          "unique_candidates": 7802
+        }
+      }
+    },
+    "baseline": {
+      "counts": {
+        "candidates": 249397,
+        "comments_seen": 609238,
+        "dedup_within_run": 46391,
+        "docs_seen": 87912,
+        "games_annotated": 65201,
+        "games_illegal": 8,
+        "games_parsed": 86654,
+        "games_seen": 87912,
+        "games_variant": 1250,
+        "moves_seen": 4101945,
+        "reject_chatter": 1470,
+        "reject_length": 175500,
+        "reject_nag": 94402,
+        "reject_no_position_ref": 87491,
+        "reject_nonascii": 978,
+        "unique_candidates": 203006
+      },
+      "elapsed_s": 0.0,
+      "meta": {
+        "chessgpt_annotated": {
+          "files": 2,
+          "kind": "annotated",
+          "note": "the only structured source used through slice v8",
+          "url": "hf:Waterhorse/chess_data chessgpt_data/annotated_pgn"
+        }
+      },
+      "name": "baseline: chessgpt_data/annotated_pgn",
+      "sources": {
+        "chessgpt_annotated": {
+          "candidates": 249397,
+          "comments_seen": 609238,
+          "dedup_within_run": 46391,
+          "docs_seen": 87912,
+          "games_annotated": 65201,
+          "games_illegal": 8,
+          "games_parsed": 86654,
+          "games_seen": 87912,
+          "games_variant": 1250,
+          "moves_seen": 4101945,
+          "reject_chatter": 1470,
+          "reject_length": 175500,
+          "reject_nag": 94402,
+          "reject_no_position_ref": 87491,
+          "reject_nonascii": 978,
+          "unique_candidates": 203006
+        }
+      }
+    },
+    "merge": {
+      "counts": {
+        "dedup_vs_prior_versions": 102824,
+        "dedup_within_run": 203374,
+        "grade_cp_reject": 101951,
+        "grade_unscorable": 1,
+        "kept": 429,
+        "lane_candidates": 408579,
+        "unique_candidates": 102381
+      },
+      "elapsed_s": 0.0,
+      "meta": {},
+      "name": "merge -> v9",
+      "sources": {
+        "?": {
+          "grade_cp_reject": 101236,
+          "grade_unscorable": 1,
+          "kept": 2
+        },
+        "baseline": {
+          "dedup_vs_prior_versions": 101767,
+          "lane_candidates": 203006,
+          "unique_candidates": 101239
+        },
+        "chessclip_gameknot": {
+          "dedup_within_run": 156253,
+          "kept": 1,
+          "lane_candidates": 156254,
+          "unique_candidates": 1
+        },
+        "chessclip_lichess_studies": {
+          "dedup_vs_prior_versions": 26,
+          "dedup_within_run": 34224,
+          "grade_cp_reject": 25,
+          "kept": 65,
+          "lane_candidates": 34340,
+          "unique_candidates": 90
+        },
+        "chessclip_pathtochessmastery": {
+          "dedup_within_run": 4695,
+          "lane_candidates": 4695
+        },
+        "chessclip_pgnlib": {
+          "dedup_within_run": 7802,
+          "lane_candidates": 7802
+        },
+        "lichess_crawl": {
+          "dedup_vs_prior_versions": 670,
+          "dedup_within_run": 321,
+          "grade_cp_reject": 517,
+          "kept": 361,
+          "lane_candidates": 1869,
+          "unique_candidates": 878
+        },
+        "video:-0xtAj482qk": {
+          "dedup_vs_prior_versions": 2,
+          "dedup_within_run": 1,
+          "grade_cp_reject": 1,
+          "lane_candidates": 4,
+          "unique_candidates": 1
+        },
+        "video:1m8u_GjhjtU": {
+          "dedup_vs_prior_versions": 11,
+          "dedup_within_run": 1,
+          "grade_cp_reject": 7,
+          "lane_candidates": 19,
+          "unique_candidates": 7
+        },
+        "video:2b3V0mtp-cg": {
+          "dedup_vs_prior_versions": 11,
+          "grade_cp_reject": 7,
+          "lane_candidates": 18,
+          "unique_candidates": 7
+        },
+        "video:3pFwFhRTuzQ": {
+          "grade_cp_reject": 1,
+          "lane_candidates": 1,
+          "unique_candidates": 1
+        },
+        "video:55l376gwG68": {
+          "dedup_vs_prior_versions": 1,
+          "dedup_within_run": 1,
+          "lane_candidates": 2
+        },
+        "video:5c6LMV69qvs": {
+          "dedup_vs_prior_versions": 22,
+          "dedup_within_run": 6,
+          "grade_cp_reject": 9,
+          "lane_candidates": 37,
+          "unique_candidates": 9
+        },
+        "video:6j4e-TSzNHk": {
+          "dedup_vs_prior_versions": 1,
+          "grade_cp_reject": 3,
+          "lane_candidates": 4,
+          "unique_candidates": 3
+        },
+        "video:7YHsw0Bl9Ww": {
+          "dedup_within_run": 1,
+          "lane_candidates": 1
+        },
+        "video:7vO8MvOTkFM": {
+          "dedup_vs_prior_versions": 2,
+          "grade_cp_reject": 1,
+          "lane_candidates": 3,
+          "unique_candidates": 1
+        },
+        "video:9PwSa7hkiKc": {
+          "dedup_vs_prior_versions": 3,
+          "dedup_within_run": 13,
+          "lane_candidates": 16
+        },
+        "video:AFdfQxbhi0k": {
+          "dedup_within_run": 1,
+          "lane_candidates": 1
+        },
+        "video:AZ25It9oVUs": {
+          "dedup_vs_prior_versions": 12,
+          "dedup_within_run": 2,
+          "grade_cp_reject": 10,
+          "lane_candidates": 24,
+          "unique_candidates": 10
+        },
+        "video:B9GmjMgQKc4": {
+          "dedup_vs_prior_versions": 29,
+          "grade_cp_reject": 10,
+          "lane_candidates": 39,
+          "unique_candidates": 10
+        },
+        "video:Cf1FZvHwX1A": {
+          "dedup_vs_prior_versions": 4,
+          "lane_candidates": 4
+        },
+        "video:D3QFU_nZmeU": {
+          "dedup_vs_prior_versions": 4,
+          "grade_cp_reject": 2,
+          "lane_candidates": 6,
+          "unique_candidates": 2
+        },
+        "video:D96MflkXYEc": {
+          "grade_cp_reject": 2,
+          "lane_candidates": 2,
+          "unique_candidates": 2
+        },
+        "video:DV1t49YFHLY": {
+          "dedup_vs_prior_versions": 14,
+          "dedup_within_run": 1,
+          "grade_cp_reject": 5,
+          "lane_candidates": 20,
+          "unique_candidates": 5
+        },
+        "video:F0uY4rz5Rss": {
+          "dedup_vs_prior_versions": 8,
+          "grade_cp_reject": 6,
+          "lane_candidates": 14,
+          "unique_candidates": 6
+        },
+        "video:FjByjyOwCy8": {
+          "dedup_vs_prior_versions": 4,
+          "dedup_within_run": 4,
+          "grade_cp_reject": 4,
+          "lane_candidates": 12,
+          "unique_candidates": 4
+        },
+        "video:JWJHomR03_8": {
+          "dedup_vs_prior_versions": 4,
+          "dedup_within_run": 1,
+          "lane_candidates": 5
+        },
+        "video:Kjj6HrXPwdw": {
+          "dedup_within_run": 2,
+          "lane_candidates": 2
+        },
+        "video:MFkT3MVEkZc": {
+          "dedup_vs_prior_versions": 5,
+          "dedup_within_run": 2,
+          "grade_cp_reject": 2,
+          "lane_candidates": 9,
+          "unique_candidates": 2
+        },
+        "video:ML6BcKnrhzs": {
+          "dedup_vs_prior_versions": 12,
+          "grade_cp_reject": 5,
+          "lane_candidates": 17,
+          "unique_candidates": 5
+        },
+        "video:McV6zrFAdoY": {
+          "dedup_vs_prior_versions": 5,
+          "dedup_within_run": 2,
+          "lane_candidates": 7
+        },
+        "video:NFGvgHlCQFc": {
+          "dedup_vs_prior_versions": 21,
+          "grade_cp_reject": 7,
+          "lane_candidates": 28,
+          "unique_candidates": 7
+        },
+        "video:NL0rR1ORHoA": {
+          "dedup_vs_prior_versions": 13,
+          "grade_cp_reject": 8,
+          "lane_candidates": 21,
+          "unique_candidates": 8
+        },
+        "video:NxbW0cj3adM": {
+          "dedup_vs_prior_versions": 1,
+          "dedup_within_run": 1,
+          "grade_cp_reject": 1,
+          "lane_candidates": 3,
+          "unique_candidates": 1
+        },
+        "video:P7jP95U6o84": {
+          "dedup_vs_prior_versions": 3,
+          "lane_candidates": 3
+        },
+        "video:Pfq6Byi0UtY": {
+          "dedup_within_run": 2,
+          "grade_cp_reject": 2,
+          "lane_candidates": 4,
+          "unique_candidates": 2
+        },
+        "video:RWtoNkMZT3I": {
+          "dedup_vs_prior_versions": 11,
+          "grade_cp_reject": 4,
+          "lane_candidates": 15,
+          "unique_candidates": 4
+        },
+        "video:SZflHvrkcm0": {
+          "dedup_within_run": 3,
+          "lane_candidates": 3
+        },
+        "video:ViSAymeoGiU": {
+          "dedup_vs_prior_versions": 27,
+          "grade_cp_reject": 1,
+          "lane_candidates": 28,
+          "unique_candidates": 1
+        },
+        "video:WA8NjwLmLEM": {
+          "dedup_vs_prior_versions": 2,
+          "dedup_within_run": 1,
+          "lane_candidates": 3
+        },
+        "video:WdeyKNaGfNI": {
+          "dedup_vs_prior_versions": 10,
+          "dedup_within_run": 3,
+          "grade_cp_reject": 5,
+          "lane_candidates": 18,
+          "unique_candidates": 5
+        },
+        "video:YwM48j8CZ4s": {
+          "dedup_vs_prior_versions": 2,
+          "dedup_within_run": 1,
+          "lane_candidates": 3
+        },
+        "video:ZvUUb8k2INk": {
+          "dedup_vs_prior_versions": 4,
+          "grade_cp_reject": 1,
+          "lane_candidates": 5,
+          "unique_candidates": 1
+        },
+        "video:aquApviC61c": {
+          "dedup_vs_prior_versions": 1,
+          "grade_cp_reject": 3,
+          "lane_candidates": 4,
+          "unique_candidates": 3
+        },
+        "video:ctiw40M-Fo4": {
+          "dedup_within_run": 1,
+          "lane_candidates": 1
+        },
+        "video:d6lmr6YD67Y": {
+          "dedup_vs_prior_versions": 1,
+          "grade_cp_reject": 2,
+          "lane_candidates": 3,
+          "unique_candidates": 2
+        },
+        "video:dDHfu6emLjU": {
+          "dedup_vs_prior_versions": 11,
+          "dedup_within_run": 4,
+          "grade_cp_reject": 3,
+          "lane_candidates": 18,
+          "unique_candidates": 3
+        },
+        "video:dv52uwNfFZg": {
+          "dedup_within_run": 2,
+          "lane_candidates": 2
+        },
+        "video:f7q7yV_fFts": {
+          "dedup_vs_prior_versions": 2,
+          "grade_cp_reject": 3,
+          "lane_candidates": 5,
+          "unique_candidates": 3
+        },
+        "video:fyI_pqFsjmA": {
+          "dedup_vs_prior_versions": 6,
+          "grade_cp_reject": 3,
+          "lane_candidates": 9,
+          "unique_candidates": 3
+        },
+        "video:gQs5jPJrn7Y": {
+          "dedup_vs_prior_versions": 2,
+          "grade_cp_reject": 1,
+          "lane_candidates": 3,
+          "unique_candidates": 1
+        },
+        "video:hVNDIb92qXw": {
+          "dedup_within_run": 11,
+          "lane_candidates": 11
+        },
+        "video:iXXrnCAON-8": {
+          "dedup_within_run": 3,
+          "lane_candidates": 3
+        },
+        "video:joltnaYMivY": {
+          "dedup_vs_prior_versions": 2,
+          "grade_cp_reject": 8,
+          "lane_candidates": 10,
+          "unique_candidates": 8
+        },
+        "video:jwqk4kzlgcs": {
+          "dedup_vs_prior_versions": 4,
+          "grade_cp_reject": 2,
+          "lane_candidates": 6,
+          "unique_candidates": 2
+        },
+        "video:k_hJr_CMRaY": {
+          "dedup_vs_prior_versions": 2,
+          "grade_cp_reject": 3,
+          "lane_candidates": 5,
+          "unique_candidates": 3
+        },
+        "video:mB6DnuAbbbM": {
+          "dedup_vs_prior_versions": 3,
+          "lane_candidates": 3
+        },
+        "video:mbTaVJwMELo": {
+          "dedup_vs_prior_versions": 9,
+          "dedup_within_run": 4,
+          "grade_cp_reject": 6,
+          "lane_candidates": 19,
+          "unique_candidates": 6
+        },
+        "video:pvBePIElBFs": {
+          "dedup_vs_prior_versions": 14,
+          "dedup_within_run": 2,
+          "grade_cp_reject": 4,
+          "lane_candidates": 20,
+          "unique_candidates": 4
+        },
+        "video:q1YPug2Uq68": {
+          "dedup_vs_prior_versions": 2,
+          "dedup_within_run": 1,
+          "grade_cp_reject": 1,
+          "lane_candidates": 4,
+          "unique_candidates": 1
+        },
+        "video:uA0NDvLIfDM": {
+          "dedup_vs_prior_versions": 2,
+          "grade_cp_reject": 3,
+          "lane_candidates": 5,
+          "unique_candidates": 3
+        },
+        "video:vPykPZxIyr4": {
+          "dedup_vs_prior_versions": 4,
+          "dedup_within_run": 1,
+          "grade_cp_reject": 1,
+          "lane_candidates": 6,
+          "unique_candidates": 1
+        },
+        "video:w0IbRDdMiO4": {
+          "dedup_vs_prior_versions": 1,
+          "lane_candidates": 1
+        },
+        "video:wNgQ_8dED78": {
+          "dedup_vs_prior_versions": 10,
+          "grade_cp_reject": 1,
+          "lane_candidates": 11,
+          "unique_candidates": 1
+        },
+        "video:x8ZjETQBCYA": {
+          "dedup_vs_prior_versions": 20,
+          "grade_cp_reject": 15,
+          "lane_candidates": 35,
+          "unique_candidates": 15
+        },
+        "video:yZ1KR7HnFSw": {
+          "dedup_vs_prior_versions": 3,
+          "grade_cp_reject": 4,
+          "lane_candidates": 7,
+          "unique_candidates": 4
+        },
+        "video:zIRPD_M_fOA": {
+          "dedup_vs_prior_versions": 14,
+          "dedup_within_run": 1,
+          "grade_cp_reject": 6,
+          "lane_candidates": 21,
+          "unique_candidates": 6
+        }
+      }
+    }
+  },
+  "games_index": {
+    "games": 3193561,
+    "pairs": 2338459,
+    "sources": {
+      "chessclip_gameknot": 5657,
+      "chessclip_lichess_studies": 18320,
+      "chessclip_pathtochessmastery": 123,
+      "chessclip_pgnlib": 2714,
+      "chessgpt_annotated": 22433,
+      "lichess_broadcast": 230,
+      "lichess_crawl": 159,
+      "twic": 3196494
+    }
+  },
+  "generated_at": "2026-08-08",
+  "growth_rows": 429,
+  "merge": {
+    "candidates_new": 102381,
+    "graded": 102381,
+    "keep_rate": 0.0042,
+    "kept": 429,
+    "new_rows": 429,
+    "out_key": "commentary_cot_cp15_v9",
+    "prior_fens": 163084,
+    "total_rows": 163318
+  },
+  "per_source": {
+    "?": {
+      "grade_cp_reject": 101236,
+      "grade_unscorable": 1,
+      "kept": 2
+    },
+    "baseline": {
+      "dedup_vs_prior_versions": 101767,
+      "lane_candidates": 203006,
+      "unique_candidates": 101239
+    },
+    "chessclip_gameknot": {
+      "candidates": 173278,
+      "comments_seen": 349544,
+      "dedup_within_run": 173277,
+      "games_annotated": 12762,
+      "games_parsed": 12768,
+      "games_seen": 12768,
+      "kept": 1,
+      "lane_candidates": 156254,
+      "moves_seen": 840195,
+      "reject_chatter": 650,
+      "reject_length": 116615,
+      "reject_no_position_ref": 58813,
+      "reject_nonascii": 188,
+      "unique_candidates": 156255
+    },
+    "chessclip_lichess_studies": {
+      "candidates": 58127,
+      "comments_seen": 225435,
+      "dedup_vs_prior_versions": 26,
+      "dedup_within_run": 58011,
+      "games_annotated": 49631,
+      "games_parsed": 70343,
+      "games_seen": 71593,
+      "games_variant": 1250,
+      "grade_cp_reject": 25,
+      "kept": 65,
+      "lane_candidates": 34340,
+      "moves_seen": 2994103,
+      "reject_chatter": 820,
+      "reject_length": 52984,
+      "reject_nag": 91782,
+      "reject_no_position_ref": 20815,
+      "reject_nonascii": 907,
+      "unique_candidates": 34430
+    },
+    "chessclip_pathtochessmastery": {
+      "candidates": 5012,
+      "comments_seen": 9223,
+      "dedup_within_run": 5012,
+      "games_annotated": 365,
+      "games_parsed": 365,
+      "games_seen": 365,
+      "lane_candidates": 4695,
+      "moves_seen": 30361,
+      "reject_length": 1074,
+      "reject_nag": 1015,
+      "reject_no_position_ref": 2122,
+      "unique_candidates": 4695
+    },
+    "chessclip_pgnlib": {
+      "candidates": 13130,
+      "comments_seen": 25578,
+      "dedup_within_run": 13121,
+      "games_annotated": 2524,
+      "games_illegal": 8,
+      "games_parsed": 3179,
+      "games_seen": 3187,
+      "lane_candidates": 7802,
+      "moves_seen": 243448,
+      "reject_length": 4967,
+      "reject_nag": 1645,
+      "reject_no_position_ref": 5791,
+      "reject_nonascii": 45,
+      "unique_candidates": 7802
+    },
+    "chessgpt_annotated": {
+      "candidates": 249397,
+      "comments_seen": 609238,
+      "dedup_within_run": 46391,
+      "docs_seen": 87912,
+      "games_annotated": 65201,
+      "games_illegal": 8,
+      "games_parsed": 86654,
+      "games_seen": 87912,
+      "games_variant": 1250,
+      "moves_seen": 4101945,
+      "reject_chatter": 1470,
+      "reject_length": 175500,
+      "reject_nag": 94402,
+      "reject_no_position_ref": 87491,
+      "reject_nonascii": 978,
+      "unique_candidates": 203006
+    },
+    "lichess_crawl": {
+      "dedup_vs_prior_versions": 670,
+      "dedup_within_run": 321,
+      "grade_cp_reject": 517,
+      "kept": 361,
+      "lane_candidates": 1869,
+      "unique_candidates": 878
+    },
+    "video:-0xtAj482qk": {
+      "dedup_vs_prior_versions": 2,
+      "dedup_within_run": 1,
+      "grade_cp_reject": 1,
+      "lane_candidates": 4,
+      "unique_candidates": 1
+    },
+    "video:1m8u_GjhjtU": {
+      "dedup_vs_prior_versions": 11,
+      "dedup_within_run": 1,
+      "grade_cp_reject": 7,
+      "lane_candidates": 19,
+      "unique_candidates": 7
+    },
+    "video:2b3V0mtp-cg": {
+      "dedup_vs_prior_versions": 11,
+      "grade_cp_reject": 7,
+      "lane_candidates": 18,
+      "unique_candidates": 7
+    },
+    "video:3pFwFhRTuzQ": {
+      "grade_cp_reject": 1,
+      "lane_candidates": 1,
+      "unique_candidates": 1
+    },
+    "video:55l376gwG68": {
+      "dedup_vs_prior_versions": 1,
+      "dedup_within_run": 1,
+      "lane_candidates": 2
+    },
+    "video:5c6LMV69qvs": {
+      "dedup_vs_prior_versions": 22,
+      "dedup_within_run": 6,
+      "grade_cp_reject": 9,
+      "lane_candidates": 37,
+      "unique_candidates": 9
+    },
+    "video:6j4e-TSzNHk": {
+      "dedup_vs_prior_versions": 1,
+      "grade_cp_reject": 3,
+      "lane_candidates": 4,
+      "unique_candidates": 3
+    },
+    "video:7YHsw0Bl9Ww": {
+      "dedup_within_run": 1,
+      "lane_candidates": 1
+    },
+    "video:7vO8MvOTkFM": {
+      "dedup_vs_prior_versions": 2,
+      "grade_cp_reject": 1,
+      "lane_candidates": 3,
+      "unique_candidates": 1
+    },
+    "video:9PwSa7hkiKc": {
+      "dedup_vs_prior_versions": 3,
+      "dedup_within_run": 13,
+      "lane_candidates": 16
+    },
+    "video:AFdfQxbhi0k": {
+      "dedup_within_run": 1,
+      "lane_candidates": 1
+    },
+    "video:AZ25It9oVUs": {
+      "dedup_vs_prior_versions": 12,
+      "dedup_within_run": 2,
+      "grade_cp_reject": 10,
+      "lane_candidates": 24,
+      "unique_candidates": 10
+    },
+    "video:B9GmjMgQKc4": {
+      "dedup_vs_prior_versions": 29,
+      "grade_cp_reject": 10,
+      "lane_candidates": 39,
+      "unique_candidates": 10
+    },
+    "video:Cf1FZvHwX1A": {
+      "dedup_vs_prior_versions": 4,
+      "lane_candidates": 4
+    },
+    "video:D3QFU_nZmeU": {
+      "dedup_vs_prior_versions": 4,
+      "grade_cp_reject": 2,
+      "lane_candidates": 6,
+      "unique_candidates": 2
+    },
+    "video:D96MflkXYEc": {
+      "grade_cp_reject": 2,
+      "lane_candidates": 2,
+      "unique_candidates": 2
+    },
+    "video:DV1t49YFHLY": {
+      "dedup_vs_prior_versions": 14,
+      "dedup_within_run": 1,
+      "grade_cp_reject": 5,
+      "lane_candidates": 20,
+      "unique_candidates": 5
+    },
+    "video:F0uY4rz5Rss": {
+      "dedup_vs_prior_versions": 8,
+      "grade_cp_reject": 6,
+      "lane_candidates": 14,
+      "unique_candidates": 6
+    },
+    "video:FjByjyOwCy8": {
+      "dedup_vs_prior_versions": 4,
+      "dedup_within_run": 4,
+      "grade_cp_reject": 4,
+      "lane_candidates": 12,
+      "unique_candidates": 4
+    },
+    "video:JWJHomR03_8": {
+      "dedup_vs_prior_versions": 4,
+      "dedup_within_run": 1,
+      "lane_candidates": 5
+    },
+    "video:Kjj6HrXPwdw": {
+      "dedup_within_run": 2,
+      "lane_candidates": 2
+    },
+    "video:MFkT3MVEkZc": {
+      "dedup_vs_prior_versions": 5,
+      "dedup_within_run": 2,
+      "grade_cp_reject": 2,
+      "lane_candidates": 9,
+      "unique_candidates": 2
+    },
+    "video:ML6BcKnrhzs": {
+      "dedup_vs_prior_versions": 12,
+      "grade_cp_reject": 5,
+      "lane_candidates": 17,
+      "unique_candidates": 5
+    },
+    "video:McV6zrFAdoY": {
+      "dedup_vs_prior_versions": 5,
+      "dedup_within_run": 2,
+      "lane_candidates": 7
+    },
+    "video:NFGvgHlCQFc": {
+      "dedup_vs_prior_versions": 21,
+      "grade_cp_reject": 7,
+      "lane_candidates": 28,
+      "unique_candidates": 7
+    },
+    "video:NL0rR1ORHoA": {
+      "dedup_vs_prior_versions": 13,
+      "grade_cp_reject": 8,
+      "lane_candidates": 21,
+      "unique_candidates": 8
+    },
+    "video:NxbW0cj3adM": {
+      "dedup_vs_prior_versions": 1,
+      "dedup_within_run": 1,
+      "grade_cp_reject": 1,
+      "lane_candidates": 3,
+      "unique_candidates": 1
+    },
+    "video:P7jP95U6o84": {
+      "dedup_vs_prior_versions": 3,
+      "lane_candidates": 3
+    },
+    "video:Pfq6Byi0UtY": {
+      "dedup_within_run": 2,
+      "grade_cp_reject": 2,
+      "lane_candidates": 4,
+      "unique_candidates": 2
+    },
+    "video:RWtoNkMZT3I": {
+      "dedup_vs_prior_versions": 11,
+      "grade_cp_reject": 4,
+      "lane_candidates": 15,
+      "unique_candidates": 4
+    },
+    "video:SZflHvrkcm0": {
+      "dedup_within_run": 3,
+      "lane_candidates": 3
+    },
+    "video:ViSAymeoGiU": {
+      "dedup_vs_prior_versions": 27,
+      "grade_cp_reject": 1,
+      "lane_candidates": 28,
+      "unique_candidates": 1
+    },
+    "video:WA8NjwLmLEM": {
+      "dedup_vs_prior_versions": 2,
+      "dedup_within_run": 1,
+      "lane_candidates": 3
+    },
+    "video:WdeyKNaGfNI": {
+      "dedup_vs_prior_versions": 10,
+      "dedup_within_run": 3,
+      "grade_cp_reject": 5,
+      "lane_candidates": 18,
+      "unique_candidates": 5
+    },
+    "video:YwM48j8CZ4s": {
+      "dedup_vs_prior_versions": 2,
+      "dedup_within_run": 1,
+      "lane_candidates": 3
+    },
+    "video:ZvUUb8k2INk": {
+      "dedup_vs_prior_versions": 4,
+      "grade_cp_reject": 1,
+      "lane_candidates": 5,
+      "unique_candidates": 1
+    },
+    "video:aquApviC61c": {
+      "dedup_vs_prior_versions": 1,
+      "grade_cp_reject": 3,
+      "lane_candidates": 4,
+      "unique_candidates": 3
+    },
+    "video:ctiw40M-Fo4": {
+      "dedup_within_run": 1,
+      "lane_candidates": 1
+    },
+    "video:d6lmr6YD67Y": {
+      "dedup_vs_prior_versions": 1,
+      "grade_cp_reject": 2,
+      "lane_candidates": 3,
+      "unique_candidates": 2
+    },
+    "video:dDHfu6emLjU": {
+      "dedup_vs_prior_versions": 11,
+      "dedup_within_run": 4,
+      "grade_cp_reject": 3,
+      "lane_candidates": 18,
+      "unique_candidates": 3
+    },
+    "video:dv52uwNfFZg": {
+      "dedup_within_run": 2,
+      "lane_candidates": 2
+    },
+    "video:f7q7yV_fFts": {
+      "dedup_vs_prior_versions": 2,
+      "grade_cp_reject": 3,
+      "lane_candidates": 5,
+      "unique_candidates": 3
+    },
+    "video:fyI_pqFsjmA": {
+      "dedup_vs_prior_versions": 6,
+      "grade_cp_reject": 3,
+      "lane_candidates": 9,
+      "unique_candidates": 3
+    },
+    "video:gQs5jPJrn7Y": {
+      "dedup_vs_prior_versions": 2,
+      "grade_cp_reject": 1,
+      "lane_candidates": 3,
+      "unique_candidates": 1
+    },
+    "video:hVNDIb92qXw": {
+      "dedup_within_run": 11,
+      "lane_candidates": 11
+    },
+    "video:iXXrnCAON-8": {
+      "dedup_within_run": 3,
+      "lane_candidates": 3
+    },
+    "video:joltnaYMivY": {
+      "dedup_vs_prior_versions": 2,
+      "grade_cp_reject": 8,
+      "lane_candidates": 10,
+      "unique_candidates": 8
+    },
+    "video:jwqk4kzlgcs": {
+      "dedup_vs_prior_versions": 4,
+      "grade_cp_reject": 2,
+      "lane_candidates": 6,
+      "unique_candidates": 2
+    },
+    "video:k_hJr_CMRaY": {
+      "dedup_vs_prior_versions": 2,
+      "grade_cp_reject": 3,
+      "lane_candidates": 5,
+      "unique_candidates": 3
+    },
+    "video:mB6DnuAbbbM": {
+      "dedup_vs_prior_versions": 3,
+      "lane_candidates": 3
+    },
+    "video:mbTaVJwMELo": {
+      "dedup_vs_prior_versions": 9,
+      "dedup_within_run": 4,
+      "grade_cp_reject": 6,
+      "lane_candidates": 19,
+      "unique_candidates": 6
+    },
+    "video:pvBePIElBFs": {
+      "dedup_vs_prior_versions": 14,
+      "dedup_within_run": 2,
+      "grade_cp_reject": 4,
+      "lane_candidates": 20,
+      "unique_candidates": 4
+    },
+    "video:q1YPug2Uq68": {
+      "dedup_vs_prior_versions": 2,
+      "dedup_within_run": 1,
+      "grade_cp_reject": 1,
+      "lane_candidates": 4,
+      "unique_candidates": 1
+    },
+    "video:uA0NDvLIfDM": {
+      "dedup_vs_prior_versions": 2,
+      "grade_cp_reject": 3,
+      "lane_candidates": 5,
+      "unique_candidates": 3
+    },
+    "video:vPykPZxIyr4": {
+      "dedup_vs_prior_versions": 4,
+      "dedup_within_run": 1,
+      "grade_cp_reject": 1,
+      "lane_candidates": 6,
+      "unique_candidates": 1
+    },
+    "video:w0IbRDdMiO4": {
+      "dedup_vs_prior_versions": 1,
+      "lane_candidates": 1
+    },
+    "video:wNgQ_8dED78": {
+      "dedup_vs_prior_versions": 10,
+      "grade_cp_reject": 1,
+      "lane_candidates": 11,
+      "unique_candidates": 1
+    },
+    "video:x8ZjETQBCYA": {
+      "dedup_vs_prior_versions": 20,
+      "grade_cp_reject": 15,
+      "lane_candidates": 35,
+      "unique_candidates": 15
+    },
+    "video:yZ1KR7HnFSw": {
+      "dedup_vs_prior_versions": 3,
+      "grade_cp_reject": 4,
+      "lane_candidates": 7,
+      "unique_candidates": 4
+    },
+    "video:zIRPD_M_fOA": {
+      "dedup_vs_prior_versions": 14,
+      "dedup_within_run": 1,
+      "grade_cp_reject": 6,
+      "lane_candidates": 21,
+      "unique_candidates": 6
+    }
+  },
+  "prior_rows": 162889,
+  "repeat_free_corpus_rows": 2041475,
+  "stretch_rows": 1600000,
+  "target_met": false,
+  "target_rows": 800000,
+  "twic": {
+    "issues": 737,
+    "mb": 3103.9
+  },
+  "video": {
+    "candidate_rows": 921,
+    "candidates_new": 613,
+    "index_games": 3193561,
+    "no_game_match_rate": 0.5639,
+    "status_counts": {
+      "align_failed": 140,
+      "aligned": 66,
+      "no_game_match": 383,
+      "no_transcript": 131,
+      "transcript_blocked": 1,
+      "transcript_only": 54
+    },
+    "transcripts_kept": 754,
+    "unique_fens": 861,
+    "videos_aligned": 66,
+    "videos_processed": 775
+  }
+}

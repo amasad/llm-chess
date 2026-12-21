@@ -1,0 +1,416 @@
+{
+  "parent_id": "commscale5_sft-3e25da17",
+  "corpus_report": {
+    "general_offset": 60600000,
+    "general_rows": 160000,
+    "arms": [
+      "agree",
+      "comm"
+    ],
+    "generation_stats": {
+      "chunks": 130,
+      "positions": 27815,
+      "recorded_positions": 4000,
+      "rollout_positions": 23815,
+      "unscored": 0,
+      "argmax_none": 0,
+      "stackless_positions": 0,
+      "argmax_scored": 27815,
+      "argmax_is_sf_best": 11333,
+      "argmax_cp_loss_sum": 2584873,
+      "gate_pass": 17549,
+      "gate_fail": 10266,
+      "agreement_kept": 16307,
+      "agreement_miss": 1242,
+      "salvage_kept": 7337,
+      "salvage_overlap": 6530,
+      "cand_illegal": 1290,
+      "cand_no_reason": 0,
+      "cand_too_long": 580,
+      "cand_offgate": 27450,
+      "cand_agree": 36099,
+      "cand_salvage": 17169,
+      "prompts_sent": 20647,
+      "samples_drawn": 82588,
+      "grounded_ok": 2674,
+      "grounded_total": 3148,
+      "salvage_grounded_ok": 1000,
+      "salvage_grounded_total": 1250,
+      "kept_completion_tokens": 565755,
+      "salvage_completion_tokens": 315711,
+      "gate_pass_rate": 0.6309185691173828,
+      "keep_rate_given_gate": 0.9292267365661862,
+      "yield_rows_per_position": 0.5862664030199533,
+      "grounded_claim_rate": 0.849428208386277,
+      "mean_tokens_per_kept_row": 34.69399644324523,
+      "samples_per_kept_row": 5.064573496044644,
+      "argmax_mean_cp_loss": 92.93090059320511,
+      "argmax_best_rate": 0.4074420276829049,
+      "salvage_grounded_rate": 0.8
+    },
+    "ply_coverage": {
+      "min_ply": 0,
+      "median_ply": 16.0,
+      "max_ply": 235,
+      "frac_ply_ge_20": 0.4246,
+      "frac_ply_ge_30": 0.2452
+    },
+    "built": "2026-08-09T11:51:36Z"
+  },
+  "arms": {
+    "agree": {
+      "checkpoint_id": "agr_sft-ec8c6a57",
+      "sampler_path": "tinker://sample-cbb7c16fcc06:train:0/sampler_weights/chess-sft-sampler-0e7bb238",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.66,
+          "match_score": 0.35,
+          "avg_game_plies": 120.9,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 96.0,
+          "scored_moves": 3021,
+          "blunder_rate": 0.145,
+          "severe_blunder_rate": 0.049,
+          "reached_winning": 29,
+          "won_from_winning": 13,
+          "conversion_rate": 0.4483,
+          "mate_in_one_offered": 21,
+          "mate_in_one_played": 14,
+          "mate_conversion_rate": 0.6667
+        },
+        "sampled": {
+          "completion_rate": 0.9,
+          "match_score": 0.47,
+          "avg_game_plies": 109.5,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 76.0,
+          "scored_moves": 2737,
+          "blunder_rate": 0.1677,
+          "severe_blunder_rate": 0.0647,
+          "reached_winning": 32,
+          "won_from_winning": 17,
+          "conversion_rate": 0.5312,
+          "mate_in_one_offered": 22,
+          "mate_in_one_played": 17,
+          "mate_conversion_rate": 0.7727
+        },
+        "policy": {
+          "label": "greedy + sampled vote half",
+          "always_score": false,
+          "opening_variance": false,
+          "opening_plies": 12,
+          "opening_margin": 1.0,
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false,
+          "search": false,
+          "ensemble": false,
+          "shipped": false,
+          "divergence": [
+            "always_score: off (shipped: on)",
+            "opening_variance: off (shipped: on)",
+            "sampled half: best-of-N vote (retired serving policy, kept for the sampled axis)",
+            "greedy half plays plain greedy -- no constrained rescue, unlike the serving fallback path"
+          ]
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.69,
+          "avg_game_plies": 128.5,
+          "games": 50,
+          "fallback_move_rate": 0.0093,
+          "max_game_fallback_share": 0.0417,
+          "scored_moves": 3218,
+          "blunder_rate": 0.1588,
+          "severe_blunder_rate": 0.051,
+          "reached_winning": 31,
+          "won_from_winning": 22,
+          "conversion_rate": 0.7097,
+          "mate_in_one_offered": 24,
+          "mate_in_one_played": 24,
+          "mate_conversion_rate": 1.0
+        },
+        "policy": {
+          "label": "argmax-legal on every move (always-score)",
+          "always_score": true,
+          "opening_variance": false,
+          "opening_plies": 12,
+          "opening_margin": 1.0,
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false,
+          "search": false,
+          "ensemble": false,
+          "shipped": false,
+          "divergence": [
+            "opening_variance: off (shipped: on)"
+          ]
+        },
+        "argmax_stats": {
+          "plies": 3218,
+          "greedy_legal": 3188,
+          "diverged": 820,
+          "greedy_illegal": 30,
+          "divergence_rate": 0.2572,
+          "score_calls": 73744,
+          "calls_per_move": 22.9
+        },
+        "guard_fires": {
+          "draw-guard": 3,
+          "mate-guard": 123
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": -0.02,
+        "format_rate_drop": -0.02,
+        "cp_regret_worse": -80.413,
+        "grounded_rate_drop": -0.138108,
+        "paired": true,
+        "paired_positions": 189,
+        "changed_decisions": {
+          "n": 85,
+          "better": 35,
+          "worse": 50,
+          "tied": 0,
+          "mean_delta_cp": -178.8,
+          "median_delta_cp": 12.0,
+          "warning": "NEAR-EVEN SPLIT: 35 better / 50 worse (sign-test z = -1.63 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+        },
+        "split_warning": "NEAR-EVEN SPLIT: 35 better / 50 worse (sign-test z = -1.63 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+      },
+      "cot_guard_ok": true,
+      "explain_quality": {
+        "grounded_claim_rate": 0.9069767441860465,
+        "grounded_claims": 43,
+        "avg_reason_chars": 96.9,
+        "hedging_rate": 0.0,
+        "traces": 120,
+        "positions": 40,
+        "samples_per_position": 3,
+        "temperature": 0.5,
+        "pack": "r1z2_evalpack_v1",
+        "measured_at": "2026-08-09T18:50:20+00:00"
+      },
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.98,
+        "greedy_format_ok_rate": 0.985,
+        "sampled_legal_rate": 1.0,
+        "mean_regret_cp": 632.9387755102041,
+        "median_regret_cp": 21.5,
+        "best_move_rate": 0.3163265306122449,
+        "top3_rate": 0.5204081632653061,
+        "blunder_rate": 0.1683673469387755,
+        "severe_blunder_rate": 0.14285714285714285,
+        "mate_found_rate": 0.3,
+        "mate_avoided_rate": 0.9565217391304348,
+        "avg_reason_chars": 97.055,
+        "grounded_claim_rate": 0.9633507853403142,
+        "grounded_claims": 191
+      }
+    },
+    "comm": {
+      "checkpoint_id": "agcm_sft-119aa646",
+      "sampler_path": "tinker://sample-13434ea8751d:train:0/sampler_weights/chess-sft-sampler-6b4f0c9e",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.66,
+          "match_score": 0.36,
+          "avg_game_plies": 115.8,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 123.0,
+          "scored_moves": 2891,
+          "blunder_rate": 0.1563,
+          "severe_blunder_rate": 0.0488,
+          "reached_winning": 33,
+          "won_from_winning": 15,
+          "conversion_rate": 0.4545,
+          "mate_in_one_offered": 20,
+          "mate_in_one_played": 15,
+          "mate_conversion_rate": 0.75
+        },
+        "sampled": {
+          "completion_rate": 1.0,
+          "match_score": 0.46,
+          "avg_game_plies": 128.0,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "scored_moves": 3198,
+          "blunder_rate": 0.1626,
+          "severe_blunder_rate": 0.051,
+          "reached_winning": 25,
+          "won_from_winning": 12,
+          "conversion_rate": 0.48,
+          "mate_in_one_offered": 27,
+          "mate_in_one_played": 13,
+          "mate_conversion_rate": 0.4815
+        },
+        "policy": {
+          "label": "greedy + sampled vote half",
+          "always_score": false,
+          "opening_variance": false,
+          "opening_plies": 12,
+          "opening_margin": 1.0,
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false,
+          "search": false,
+          "ensemble": false,
+          "shipped": false,
+          "divergence": [
+            "always_score: off (shipped: on)",
+            "opening_variance: off (shipped: on)",
+            "sampled half: best-of-N vote (retired serving policy, kept for the sampled axis)",
+            "greedy half plays plain greedy -- no constrained rescue, unlike the serving fallback path"
+          ]
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.73,
+          "avg_game_plies": 116.4,
+          "games": 50,
+          "fallback_move_rate": 0.0086,
+          "max_game_fallback_share": 0.0465,
+          "scored_moves": 2914,
+          "blunder_rate": 0.1527,
+          "severe_blunder_rate": 0.0491,
+          "reached_winning": 39,
+          "won_from_winning": 28,
+          "conversion_rate": 0.7179,
+          "mate_in_one_offered": 29,
+          "mate_in_one_played": 29,
+          "mate_conversion_rate": 1.0
+        },
+        "policy": {
+          "label": "argmax-legal on every move (always-score)",
+          "always_score": true,
+          "opening_variance": false,
+          "opening_plies": 12,
+          "opening_margin": 1.0,
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false,
+          "search": false,
+          "ensemble": false,
+          "shipped": false,
+          "divergence": [
+            "opening_variance: off (shipped: on)"
+          ]
+        },
+        "argmax_stats": {
+          "plies": 2914,
+          "greedy_legal": 2889,
+          "diverged": 675,
+          "greedy_illegal": 25,
+          "divergence_rate": 0.2336,
+          "score_calls": 69815,
+          "calls_per_move": 24.0
+        },
+        "guard_fires": {
+          "draw-guard": 10,
+          "mate-guard": 106
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": 0.095,
+        "format_rate_drop": 0.1,
+        "cp_regret_worse": -158.248,
+        "grounded_rate_drop": -0.074757,
+        "paired": true,
+        "paired_positions": 165,
+        "changed_decisions": {
+          "n": 90,
+          "better": 39,
+          "worse": 51,
+          "tied": 0,
+          "mean_delta_cp": -290.1,
+          "median_delta_cp": 8.5,
+          "warning": "NEAR-EVEN SPLIT: 39 better / 51 worse (sign-test z = -1.26 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+        },
+        "split_warning": "NEAR-EVEN SPLIT: 39 better / 51 worse (sign-test z = -1.26 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+      },
+      "cot_guard_ok": false,
+      "explain_quality": {
+        "grounded_claim_rate": 0.7272727272727273,
+        "grounded_claims": 11,
+        "avg_reason_chars": 107.63333333333334,
+        "hedging_rate": 0.0,
+        "traces": 120,
+        "positions": 40,
+        "samples_per_position": 3,
+        "temperature": 0.5,
+        "pack": "r1z2_evalpack_v1",
+        "measured_at": "2026-08-09T18:50:52+00:00"
+      },
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.865,
+        "greedy_format_ok_rate": 0.865,
+        "sampled_legal_rate": 0.99,
+        "mean_regret_cp": 649.0520231213873,
+        "median_regret_cp": 25,
+        "best_move_rate": 0.3179190751445087,
+        "top3_rate": 0.5086705202312138,
+        "blunder_rate": 0.17341040462427745,
+        "severe_blunder_rate": 0.16184971098265896,
+        "mate_found_rate": 0.5,
+        "mate_avoided_rate": 0.8695652173913043,
+        "avg_reason_chars": 663.8,
+        "grounded_claim_rate": 0.9,
+        "grounded_claims": 10
+      }
+    }
+  },
+  "ratings": {
+    "agree": {
+      "display": "1436 (95% CI 1370-1500)",
+      "elo": 1436,
+      "ci_low": 1370,
+      "ci_high": 1500
+    },
+    "comm": {
+      "display": "1386 (95% CI 1317-1452)",
+      "elo": 1386,
+      "ci_low": 1317,
+      "ci_high": 1452
+    }
+  },
+  "noise_threshold": 0.2,
+  "decision": "adopt_agree",
+  "decision_notes": [
+    "sampled match: agree 0.470 vs comm 0.460 (band \u00b10.200) -> OK",
+    "shipped-argmax match: agree 0.690 vs comm 0.730 (band \u00b10.200) -> OK",
+    "explain grounded @ serving temp: agree 0.9069767441860465 vs floor 0.677 (control 0.7272727272727273, routing min 0.60) -> OK",
+    "ladder: agree 1436 (95% CI 1370-1500) vs comm 1386 (95% CI 1317-1452) (tie band 60) -> OK"
+  ],
+  "guards": {
+    "cot_guard": true,
+    "sampled_match": true,
+    "argmax_match": true,
+    "explain_grounded": true,
+    "elo_ladder": true
+  }
+}

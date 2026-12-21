@@ -1,0 +1,3128 @@
+{
+  "sources": {
+    "registry": "chess-trainer/artifacts/checkpoints.json",
+    "runs": "chess-trainer/artifacts/runs"
+  },
+  "policy_families": [
+    "vote",
+    "rescue",
+    "argmax"
+  ],
+  "pairs": [
+    {
+      "checkpoint_id": "commscale5_sft-3e25da17",
+      "grade": "exact",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench_argmax",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1433.0,
+      "elo_ci": [
+        1381,
+        1485
+      ],
+      "elo_se": 26.53061224489796,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.72,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.1593,
+        "severe_blunder_rate": 0.0535,
+        "fallback_move_rate": 0.0087,
+        "scored_moves": 2862,
+        "avg_game_plies": 114.3
+      },
+      "provenance": {
+        "bench": "runs/widebench_argmax_commscale5_sft-3e25da17.bench.jsonl@2026-08-02T09:12:33Z",
+        "rating": "runs/elo_commscale5_sft-3e25da17.bench.jsonl@2026-08-01T01:27:52Z"
+      },
+      "flags": []
+    },
+    {
+      "checkpoint_id": "commscale5_sft-3e25da17",
+      "grade": "exact",
+      "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw)",
+      "bench_key": "wide_bench_argmax_guards",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1523.0,
+      "elo_ci": [
+        1470,
+        1576
+      ],
+      "elo_se": 27.040816326530614,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.75,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.1575,
+        "severe_blunder_rate": 0.0494,
+        "fallback_move_rate": 0.0106,
+        "scored_moves": 3016,
+        "avg_game_plies": 120.4
+      },
+      "provenance": {
+        "bench": "runs/widebench_argmax_guards_commscale5_sft-3e25da17.bench.jsonl@2026-08-02T20:23:15Z",
+        "rating": "runs/elo_commscale5_sft-3e25da17.bench.jsonl@2026-08-02T20:13:52Z"
+      },
+      "flags": []
+    },
+    {
+      "checkpoint_id": "commscale5_sft-3e25da17",
+      "grade": "exact",
+      "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw, hang)",
+      "bench_key": "wide_bench_argmax_hang",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1445.0,
+      "elo_ci": [
+        1393,
+        1498
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.78,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.1715,
+        "severe_blunder_rate": 0.0452,
+        "fallback_move_rate": 0.0152,
+        "scored_moves": 2566,
+        "avg_game_plies": 102.4
+      },
+      "provenance": {
+        "bench": "runs/widebench_argmax_hang_commscale5_sft-3e25da17.bench.jsonl@2026-08-02T22:22:58Z",
+        "rating": "runs/elo_commscale5_sft-3e25da17_hang.bench.jsonl@2026-08-03T01:07:49Z"
+      },
+      "flags": []
+    },
+    {
+      "checkpoint_id": "commscale_sft-bf6c5d9c",
+      "grade": "exact",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench_argmax",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1375.0,
+      "elo_ci": [
+        1323,
+        1427
+      ],
+      "elo_se": 26.53061224489796,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.64,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.1728,
+        "severe_blunder_rate": 0.0589,
+        "fallback_move_rate": 0.0142,
+        "scored_moves": 2819,
+        "avg_game_plies": 112.6
+      },
+      "provenance": {
+        "bench": "runs/widebench_argmax_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-29T01:08:42Z",
+        "rating": "runs/elo_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-29T00:54:48Z"
+      },
+      "flags": []
+    },
+    {
+      "checkpoint_id": "convrl_rl-ad076a14",
+      "grade": "exact",
+      "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw)",
+      "bench_key": "wide_bench_argmax_guards",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1327.0,
+      "elo_ci": [
+        1213,
+        1431
+      ],
+      "elo_se": 55.61224489795919,
+      "elo_games": 50,
+      "below_floor": true,
+      "metrics": {
+        "match_score": 0.74,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.1686,
+        "severe_blunder_rate": 0.0518,
+        "fallback_move_rate": 0.0107,
+        "scored_moves": 3262,
+        "avg_game_plies": 130.3
+      },
+      "provenance": {
+        "bench": "runs/widebench_argmax_guards_convrl_rl-ad076a14.bench.jsonl@2026-08-03T12:05:48Z",
+        "rating": "runs/elo_convrl_rl-ad076a14_guards.bench.jsonl@2026-08-03T12:32:54Z"
+      },
+      "flags": [
+        "rating is below the calibration floor (1 rung(s) played) -- treat the point estimate as indicative only",
+        "only 1 ladder rung(s)"
+      ]
+    },
+    {
+      "checkpoint_id": "mixf_sft-b6b6e54f",
+      "grade": "approx",
+      "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1217.0,
+      "elo_ci": [
+        1164,
+        1270
+      ],
+      "elo_se": 27.040816326530614,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.47,
+        "completion_rate": 0.92,
+        "blunder_rate": 0.1753,
+        "severe_blunder_rate": 0.0554,
+        "fallback_move_rate": 0.0,
+        "scored_moves": 2886,
+        "median_forfeit_ply": 92.0,
+        "avg_game_plies": 115.5
+      },
+      "provenance": {
+        "bench": "runs/widebench_mixf_sft-b6b6e54f.bench.jsonl@2026-07-26T18:41:45Z",
+        "rating": "runs/elo_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T03:06:51Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+      ]
+    },
+    {
+      "checkpoint_id": "mixf_sft-b6b6e54f",
+      "grade": "exact",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench_argmax",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1296.0,
+      "elo_ci": [
+        1243,
+        1348
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.5,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.1702,
+        "severe_blunder_rate": 0.0483,
+        "fallback_move_rate": 0.0297,
+        "scored_moves": 3397,
+        "avg_game_plies": 135.8
+      },
+      "provenance": {
+        "bench": "runs/widebench_argmax_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T09:41:34Z",
+        "rating": "runs/elo_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T11:42:25Z"
+      },
+      "flags": []
+    },
+    {
+      "checkpoint_id": "rl-03569907",
+      "grade": "approx",
+      "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1105.0,
+      "elo_ci": [
+        1050,
+        1159
+      ],
+      "elo_se": 27.806122448979593,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.11,
+        "completion_rate": 0.78,
+        "median_forfeit_ply": 93,
+        "avg_game_plies": 89.8
+      },
+      "provenance": {
+        "bench": "registry:rl-03569907.metrics.wide_bench",
+        "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-27T23:00:11Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+      ]
+    },
+    {
+      "checkpoint_id": "rl-03569907",
+      "grade": "exact",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench_argmax",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1234.0,
+      "elo_ci": [
+        1181,
+        1287
+      ],
+      "elo_se": 27.040816326530614,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.41,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.1679,
+        "severe_blunder_rate": 0.0579,
+        "fallback_move_rate": 0.1331,
+        "scored_moves": 3508,
+        "avg_game_plies": 140.4
+      },
+      "provenance": {
+        "bench": "runs/widebench_argmax_rl-03569907.bench.jsonl@2026-07-28T04:00:15Z",
+        "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-28T08:59:34Z"
+      },
+      "flags": []
+    },
+    {
+      "checkpoint_id": "rl-03569907",
+      "grade": "exact",
+      "policy": "shipped greedy (1 sample @ T=0) + constrained argmax-legal rescue fallback",
+      "bench_key": "wide_bench_h2h",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1061.0,
+      "elo_ci": [
+        1004,
+        1116
+      ],
+      "elo_se": 28.571428571428573,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.31,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.21,
+        "severe_blunder_rate": 0.0701,
+        "fallback_move_rate": 0.1479,
+        "scored_moves": 2881,
+        "avg_game_plies": 115.4
+      },
+      "provenance": {
+        "bench": "runs/widebench_h2h_rl-03569907.bench.jsonl@2026-07-27T23:51:54Z",
+        "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-28T01:16:52Z"
+      },
+      "flags": []
+    },
+    {
+      "checkpoint_id": "rl-03569907",
+      "grade": "approx",
+      "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+      "bench_key": "wide_bench_h2h",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1105.0,
+      "elo_ci": [
+        1050,
+        1159
+      ],
+      "elo_se": 27.806122448979593,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.26,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.2141,
+        "severe_blunder_rate": 0.0716,
+        "fallback_move_rate": 0.0295,
+        "scored_moves": 3087,
+        "avg_game_plies": 123.8
+      },
+      "provenance": {
+        "bench": "runs/widebench_h2h_rl-03569907.bench.jsonl@2026-07-27T23:51:54Z",
+        "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-27T23:00:11Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+      ]
+    },
+    {
+      "checkpoint_id": "scale10m_sft-2e7157aa",
+      "grade": "approx",
+      "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 988.0,
+      "elo_ci": [
+        864,
+        1092
+      ],
+      "elo_se": 58.16326530612245,
+      "elo_games": 200,
+      "below_floor": true,
+      "metrics": {
+        "match_score": 0.04,
+        "completion_rate": 0.66,
+        "median_forfeit_ply": 73,
+        "avg_game_plies": 84.9
+      },
+      "provenance": {
+        "bench": "registry:scale10m_sft-2e7157aa.metrics.wide_bench",
+        "rating": "registry:scale10m_sft-2e7157aa.metrics.elo_ladder"
+      },
+      "flags": [
+        "rating is below the calibration floor (4 rung(s) played) -- treat the point estimate as indicative only",
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+      ]
+    },
+    {
+      "checkpoint_id": "scale30m_sft-1a6511f0",
+      "grade": "approx",
+      "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1100.0,
+      "elo_ci": [
+        1045,
+        1155
+      ],
+      "elo_se": 28.06122448979592,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.05,
+        "completion_rate": 0.56,
+        "median_forfeit_ply": 101.0,
+        "avg_game_plies": 87.2
+      },
+      "provenance": {
+        "bench": "runs/widebench_scale30m_sft-1a6511f0.bench.jsonl@2026-07-24T18:15:28Z",
+        "rating": "runs/elo_scale30m_sft-1a6511f0.bench.jsonl@2026-07-24T23:31:07Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+      ]
+    },
+    {
+      "checkpoint_id": "scale30m_sft-9af9e813",
+      "grade": "approx",
+      "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1105.0,
+      "elo_ci": [
+        1050,
+        1159
+      ],
+      "elo_se": 27.806122448979593,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.16,
+        "completion_rate": 0.68,
+        "median_forfeit_ply": 93.0,
+        "avg_game_plies": 88.3
+      },
+      "provenance": {
+        "bench": "runs/widebench_scale30m_candidate_147712-ac8570fd.bench.jsonl@2026-07-24T08:52:27Z",
+        "rating": "runs/elo_scale30m_sft-9af9e813.bench.jsonl@2026-07-25T00:50:35Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+      ]
+    },
+    {
+      "checkpoint_id": "vote11_rl-da33bc09",
+      "grade": "approx",
+      "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1139.0,
+      "elo_ci": [
+        1084,
+        1192
+      ],
+      "elo_se": 27.551020408163264,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.21,
+        "completion_rate": 0.68,
+        "blunder_rate": 0.2186,
+        "severe_blunder_rate": 0.0717,
+        "scored_moves": 2525,
+        "median_forfeit_ply": 111.0,
+        "avg_game_plies": 101.4
+      },
+      "provenance": {
+        "bench": "runs/widebench_vote11_rl-da33bc09.bench.jsonl@2026-07-25T19:36:17Z",
+        "rating": "runs/elo_vote11_rl-da33bc09.bench.jsonl@2026-07-25T04:57:27Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+      ]
+    },
+    {
+      "checkpoint_id": "vote13_rl-70d59c16",
+      "grade": "approx",
+      "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1251.0,
+      "elo_ci": [
+        1198,
+        1304
+      ],
+      "elo_se": 27.040816326530614,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.35,
+        "completion_rate": 0.86,
+        "blunder_rate": 0.1814,
+        "severe_blunder_rate": 0.064,
+        "fallback_move_rate": 0,
+        "scored_moves": 2812,
+        "median_forfeit_ply": 91,
+        "avg_game_plies": 112.6
+      },
+      "provenance": {
+        "bench": "registry:vote13_rl-70d59c16.metrics.wide_bench",
+        "rating": "runs/elo_vote13_rl-70d59c16.bench.jsonl@2026-07-28T06:35:31Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+      ]
+    },
+    {
+      "checkpoint_id": "vote13_rl-70d59c16",
+      "grade": "exact",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench_argmax",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1291.0,
+      "elo_ci": [
+        1239,
+        1344
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.5,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.1907,
+        "severe_blunder_rate": 0.0567,
+        "fallback_move_rate": 0.018,
+        "scored_moves": 3172,
+        "avg_game_plies": 126.9
+      },
+      "provenance": {
+        "bench": "runs/widebench_argmax_vote13_rl-70d59c16.bench.jsonl@2026-07-28T14:40:42Z",
+        "rating": "runs/elo_vote13_rl-70d59c16.bench.jsonl@2026-07-28T16:30:12Z"
+      },
+      "flags": []
+    },
+    {
+      "checkpoint_id": "vote14_rl-fbf46f59",
+      "grade": "exact",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench_argmax",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1346.0,
+      "elo_ci": [
+        1293,
+        1398
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.51,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.1751,
+        "severe_blunder_rate": 0.0507,
+        "fallback_move_rate": 0.0149,
+        "scored_moves": 3016,
+        "avg_game_plies": 120.6
+      },
+      "provenance": {
+        "bench": "runs/widebench_argmax_vote14_rl-fbf46f59.bench.jsonl@2026-07-29T06:50:10Z",
+        "rating": "runs/elo_vote14_rl-fbf46f59.bench.jsonl@2026-07-29T08:39:25Z"
+      },
+      "flags": []
+    },
+    {
+      "checkpoint_id": "vote8_rl-c2055fdf",
+      "grade": "approx",
+      "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1068.0,
+      "elo_ci": [
+        966,
+        1156
+      ],
+      "elo_se": 48.46938775510204,
+      "elo_games": 200,
+      "below_floor": true,
+      "metrics": {
+        "match_score": 0.08,
+        "completion_rate": 0.76,
+        "median_forfeit_ply": 93.0,
+        "avg_game_plies": 97.0
+      },
+      "provenance": {
+        "bench": "runs/widebench_vote8_rl-c2055fdf.bench.jsonl@2026-07-20T10:12:03Z",
+        "rating": "runs/elo_vote8_rl-c2055fdf.bench.jsonl@2026-07-23T22:21:25Z"
+      },
+      "flags": [
+        "rating is below the calibration floor (4 rung(s) played) -- treat the point estimate as indicative only",
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+      ]
+    },
+    {
+      "checkpoint_id": "commscale5_sft-3e25da17",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1433.0,
+      "elo_ci": [
+        1381,
+        1485
+      ],
+      "elo_se": 26.53061224489796,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.34,
+        "completion_rate": 0.7,
+        "blunder_rate": 0.1496,
+        "severe_blunder_rate": 0.0512,
+        "fallback_move_rate": 0.0,
+        "scored_moves": 3069,
+        "median_forfeit_ply": 100.0,
+        "avg_game_plies": 122.9
+      },
+      "provenance": {
+        "bench": "runs/widebench_commscale5_sft-3e25da17.bench.jsonl@2026-07-31T22:12:17Z",
+        "rating": "runs/elo_commscale5_sft-3e25da17.bench.jsonl@2026-08-01T01:27:52Z"
+      },
+      "flags": [
+        "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "commscale5_sft-3e25da17",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1433.0,
+      "elo_ci": [
+        1381,
+        1485
+      ],
+      "elo_se": 26.53061224489796,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.62,
+        "completion_rate": 1.0,
+        "blunder_rate": 0.167,
+        "severe_blunder_rate": 0.0537,
+        "fallback_move_rate": 0.0,
+        "scored_moves": 3185,
+        "avg_game_plies": 127.2
+      },
+      "provenance": {
+        "bench": "runs/widebench_commscale5_sft-3e25da17.bench.jsonl@2026-07-31T22:12:17Z",
+        "rating": "runs/elo_commscale5_sft-3e25da17.bench.jsonl@2026-08-01T01:27:52Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+        "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "commscale_sft-bf6c5d9c",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1375.0,
+      "elo_ci": [
+        1323,
+        1427
+      ],
+      "elo_se": 26.53061224489796,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.34,
+        "completion_rate": 0.62,
+        "blunder_rate": 0.1579,
+        "severe_blunder_rate": 0.0498,
+        "fallback_move_rate": 0.0,
+        "scored_moves": 3052,
+        "median_forfeit_ply": 78.0,
+        "avg_game_plies": 122.2
+      },
+      "provenance": {
+        "bench": "runs/widebench_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-28T22:58:18Z",
+        "rating": "runs/elo_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-29T00:54:48Z"
+      },
+      "flags": [
+        "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "commscale_sft-bf6c5d9c",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1375.0,
+      "elo_ci": [
+        1323,
+        1427
+      ],
+      "elo_se": 26.53061224489796,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.52,
+        "completion_rate": 0.96,
+        "blunder_rate": 0.1827,
+        "severe_blunder_rate": 0.0658,
+        "fallback_move_rate": 0.0,
+        "scored_moves": 3038,
+        "median_forfeit_ply": 133.5,
+        "avg_game_plies": 121.4
+      },
+      "provenance": {
+        "bench": "runs/widebench_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-28T22:58:18Z",
+        "rating": "runs/elo_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-29T00:54:48Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+        "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "eg30_sft-ccbf713a",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1383.0,
+      "elo_ci": [
+        1331,
+        1435
+      ],
+      "elo_se": 26.53061224489796,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.49,
+        "completion_rate": 0.88,
+        "blunder_rate": 0.1575,
+        "severe_blunder_rate": 0.0492,
+        "fallback_move_rate": 0.0,
+        "scored_moves": 2559,
+        "median_forfeit_ply": 102.0,
+        "avg_game_plies": 102.4
+      },
+      "provenance": {
+        "bench": "runs/widebench_eg30_sft-ccbf713a.bench.jsonl@2026-08-02T17:22:32Z",
+        "rating": "runs/elo_eg30_sft-ccbf713a.bench.jsonl@2026-08-03T00:16:42Z"
+      },
+      "flags": [
+        "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "eg30_sft-ccbf713a",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1383.0,
+      "elo_ci": [
+        1331,
+        1435
+      ],
+      "elo_se": 26.53061224489796,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.41,
+        "completion_rate": 0.92,
+        "blunder_rate": 0.1935,
+        "severe_blunder_rate": 0.0634,
+        "fallback_move_rate": 0.0,
+        "scored_moves": 2790,
+        "median_forfeit_ply": 99.5,
+        "avg_game_plies": 111.7
+      },
+      "provenance": {
+        "bench": "runs/widebench_eg30_sft-ccbf713a.bench.jsonl@2026-08-02T17:22:32Z",
+        "rating": "runs/elo_eg30_sft-ccbf713a.bench.jsonl@2026-08-03T00:16:42Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+        "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "mixf_sft-b6b6e54f",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1296.0,
+      "elo_ci": [
+        1243,
+        1348
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.12,
+        "completion_rate": 0.42,
+        "blunder_rate": 0.1624,
+        "severe_blunder_rate": 0.049,
+        "fallback_move_rate": 0.0,
+        "scored_moves": 2450,
+        "median_forfeit_ply": 54.0,
+        "avg_game_plies": 98.4
+      },
+      "provenance": {
+        "bench": "runs/widebench_mixf_sft-b6b6e54f.bench.jsonl@2026-07-26T18:41:45Z",
+        "rating": "runs/elo_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T11:42:25Z"
+      },
+      "flags": [
+        "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "mixf_sft-b6b6e54f",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1296.0,
+      "elo_ci": [
+        1243,
+        1348
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.47,
+        "completion_rate": 0.92,
+        "blunder_rate": 0.1753,
+        "severe_blunder_rate": 0.0554,
+        "fallback_move_rate": 0.0,
+        "scored_moves": 2886,
+        "median_forfeit_ply": 92.0,
+        "avg_game_plies": 115.5
+      },
+      "provenance": {
+        "bench": "runs/widebench_mixf_sft-b6b6e54f.bench.jsonl@2026-07-26T18:41:45Z",
+        "rating": "runs/elo_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T11:42:25Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+        "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "rl-03569907",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1234.0,
+      "elo_ci": [
+        1181,
+        1287
+      ],
+      "elo_se": 27.040816326530614,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.11,
+        "completion_rate": 0.48,
+        "median_forfeit_ply": 74.5,
+        "avg_game_plies": 73.7
+      },
+      "provenance": {
+        "bench": "registry:rl-03569907.metrics.wide_bench",
+        "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-28T08:59:34Z"
+      },
+      "flags": [
+        "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "rl-03569907",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1234.0,
+      "elo_ci": [
+        1181,
+        1287
+      ],
+      "elo_se": 27.040816326530614,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.11,
+        "completion_rate": 0.78,
+        "median_forfeit_ply": 93,
+        "avg_game_plies": 89.8
+      },
+      "provenance": {
+        "bench": "registry:rl-03569907.metrics.wide_bench",
+        "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-28T08:59:34Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+        "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "vote13_rl-70d59c16",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1291.0,
+      "elo_ci": [
+        1239,
+        1344
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.18,
+        "completion_rate": 0.46,
+        "blunder_rate": 0.1807,
+        "severe_blunder_rate": 0.0555,
+        "fallback_move_rate": 0,
+        "scored_moves": 2324,
+        "median_forfeit_ply": 84,
+        "avg_game_plies": 93.2
+      },
+      "provenance": {
+        "bench": "registry:vote13_rl-70d59c16.metrics.wide_bench",
+        "rating": "runs/elo_vote13_rl-70d59c16.bench.jsonl@2026-07-28T16:30:12Z"
+      },
+      "flags": [
+        "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "vote13_rl-70d59c16",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1291.0,
+      "elo_ci": [
+        1239,
+        1344
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.35,
+        "completion_rate": 0.86,
+        "blunder_rate": 0.1814,
+        "severe_blunder_rate": 0.064,
+        "fallback_move_rate": 0,
+        "scored_moves": 2812,
+        "median_forfeit_ply": 91,
+        "avg_game_plies": 112.6
+      },
+      "provenance": {
+        "bench": "registry:vote13_rl-70d59c16.metrics.wide_bench",
+        "rating": "runs/elo_vote13_rl-70d59c16.bench.jsonl@2026-07-28T16:30:12Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+        "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "vote14_rl-fbf46f59",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "greedy",
+      "bench_games": 50,
+      "elo": 1346.0,
+      "elo_ci": [
+        1293,
+        1398
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.34,
+        "completion_rate": 0.64,
+        "blunder_rate": 0.1525,
+        "severe_blunder_rate": 0.0563,
+        "fallback_move_rate": 0,
+        "scored_moves": 2308,
+        "median_forfeit_ply": 85.5,
+        "avg_game_plies": 92.5
+      },
+      "provenance": {
+        "bench": "registry:vote14_rl-fbf46f59.metrics.wide_bench",
+        "rating": "runs/elo_vote14_rl-fbf46f59.bench.jsonl@2026-07-29T08:39:25Z"
+      },
+      "flags": [
+        "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+      ]
+    },
+    {
+      "checkpoint_id": "vote14_rl-fbf46f59",
+      "grade": "proxy",
+      "policy": "shipped argmax-legal on every move (always-score)",
+      "bench_key": "wide_bench",
+      "bench_half": "sampled",
+      "bench_games": 50,
+      "elo": 1346.0,
+      "elo_ci": [
+        1293,
+        1398
+      ],
+      "elo_se": 26.785714285714285,
+      "elo_games": 300,
+      "below_floor": false,
+      "metrics": {
+        "match_score": 0.51,
+        "completion_rate": 0.98,
+        "blunder_rate": 0.1664,
+        "severe_blunder_rate": 0.0589,
+        "fallback_move_rate": 0,
+        "scored_moves": 2903,
+        "median_forfeit_ply": 105,
+        "avg_game_plies": 116.1
+      },
+      "provenance": {
+        "bench": "registry:vote14_rl-fbf46f59.metrics.wide_bench",
+        "rating": "runs/elo_vote14_rl-fbf46f59.bench.jsonl@2026-07-29T08:39:25Z"
+      },
+      "flags": [
+        "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+        "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+      ]
+    }
+  ],
+  "panels": {
+    "argmax_exact": {
+      "title": "Always-score argmax (exact policy match)",
+      "n": 6,
+      "correlate": true,
+      "metrics": {
+        "match_score": {
+          "n": 6,
+          "direction": 1,
+          "pearson_r": 0.9605890034902541,
+          "pearson_p": 0.0032998350082495873,
+          "spearman_rho": 0.9856107606091623,
+          "spearman_p": 0.0055997200139993,
+          "fit": {
+            "slope": 601.7951425554382,
+            "intercept": 1000.1853220696939,
+            "n": 6,
+            "resid_sd": 21.878241953158195,
+            "slope_se": 87.07291040206434,
+            "slope_ci": [
+              360.0807432793076,
+              843.5095418315689
+            ]
+          },
+          "r2": 0.9227312336263994,
+          "pairs_compared": 14,
+          "inversions": 0,
+          "inversion_rate": 0.0,
+          "significant_disagreements": [],
+          "bench_se_median": 0.07012613380882568,
+          "elo_se_median": 26.785714285714285
+        },
+        "completion_rate": {
+          "n": 6,
+          "note": "no variance"
+        },
+        "blunder_rate": {
+          "n": 6,
+          "direction": -1,
+          "pearson_r": -0.4088600824222946,
+          "pearson_p": 0.43932803359832007,
+          "spearman_rho": -0.2571428571428571,
+          "spearman_p": 0.6541672916354182,
+          "fit": {
+            "slope": -2773.170610951575,
+            "intercept": 1808.0007921576387,
+            "n": 6,
+            "resid_sd": 71.82729430859716,
+            "slope_se": 3094.9309000993335,
+            "slope_ci": [
+              -11364.698789627324,
+              5818.357567724175
+            ]
+          },
+          "r2": 0.16716656699836555,
+          "pairs_compared": 15,
+          "inversions": 6,
+          "inversion_rate": 0.4,
+          "significant_disagreements": [
+            {
+              "better_on_bench": "rl-03569907",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.0049000000000000155,
+              "elo_delta": 141.0,
+              "elo_delta_z": 3.7220412999345243
+            },
+            {
+              "better_on_bench": "rl-03569907",
+              "better_on_ladder": "vote14_rl-fbf46f59",
+              "bench_delta": 0.007200000000000012,
+              "elo_delta": 112.0,
+              "elo_delta_z": 2.9426035519869185
+            },
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.002600000000000019,
+              "elo_delta": 79.0,
+              "elo_delta_z": 2.095448052587427
+            }
+          ],
+          "bench_se_median": 0.0068804702540742405,
+          "elo_se_median": 26.785714285714285
+        },
+        "severe_blunder_rate": {
+          "n": 6,
+          "direction": -1,
+          "pearson_r": -0.11285172627294342,
+          "pearson_p": 0.8301084945752712,
+          "spearman_rho": -0.08571428571428572,
+          "spearman_p": 0.9165041747912605,
+          "fit": {
+            "slope": -1878.0269726547974,
+            "intercept": 1431.2061321809108,
+            "n": 6,
+            "resid_sd": 78.20367990227224,
+            "slope_se": 8267.617593567322,
+            "slope_ci": [
+              -24828.93341239768,
+              21072.87946708809
+            ]
+          },
+          "r2": 0.012735512122783347,
+          "pairs_compared": 15,
+          "inversions": 7,
+          "inversion_rate": 0.4666666666666667,
+          "significant_disagreements": [
+            {
+              "better_on_bench": "rl-03569907",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.0010000000000000009,
+              "elo_delta": 141.0,
+              "elo_delta_z": 3.7220412999345243
+            },
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "commscale5_sft-3e25da17",
+              "bench_delta": 0.005199999999999996,
+              "elo_delta": 137.0,
+              "elo_delta_z": 3.6338782684111077
+            },
+            {
+              "better_on_bench": "vote14_rl-fbf46f59",
+              "better_on_ladder": "commscale5_sft-3e25da17",
+              "bench_delta": 0.002799999999999997,
+              "elo_delta": 87.0,
+              "elo_delta_z": 2.307645323735521
+            },
+            {
+              "better_on_bench": "vote13_rl-70d59c16",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.0022000000000000006,
+              "elo_delta": 84.0,
+              "elo_delta_z": 2.228071347054986
+            },
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.010599999999999998,
+              "elo_delta": 79.0,
+              "elo_delta_z": 2.095448052587427
+            }
+          ],
+          "bench_se_median": 0.004050523185674837,
+          "elo_se_median": 26.785714285714285
+        },
+        "fallback_move_rate": {
+          "n": 6,
+          "direction": -1,
+          "pearson_r": -0.7438921913879217,
+          "pearson_p": 0.05944702764861757,
+          "spearman_rho": -0.9428571428571428,
+          "spearman_p": 0.017899105044747763,
+          "fit": {
+            "slope": -1094.0077637158302,
+            "intercept": 1369.0250161913802,
+            "n": 6,
+            "resid_sd": 52.599505126766125,
+            "slope_se": 491.4186505143682,
+            "slope_ci": [
+              -2458.185937543716,
+              270.17041011205583
+            ]
+          },
+          "r2": 0.5533755924079243,
+          "pairs_compared": 15,
+          "inversions": 1,
+          "inversion_rate": 0.06666666666666667,
+          "significant_disagreements": [],
+          "bench_se_median": 0.01796785721872213,
+          "elo_se_median": 26.785714285714285
+        }
+      },
+      "rows": [
+        {
+          "checkpoint_id": "rl-03569907",
+          "grade": "exact",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench_argmax",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1234.0,
+          "elo_ci": [
+            1181,
+            1287
+          ],
+          "elo_se": 27.040816326530614,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.41,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.1679,
+            "severe_blunder_rate": 0.0579,
+            "fallback_move_rate": 0.1331,
+            "scored_moves": 3508,
+            "avg_game_plies": 140.4
+          },
+          "provenance": {
+            "bench": "runs/widebench_argmax_rl-03569907.bench.jsonl@2026-07-28T04:00:15Z",
+            "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-28T08:59:34Z"
+          },
+          "flags": []
+        },
+        {
+          "checkpoint_id": "vote13_rl-70d59c16",
+          "grade": "exact",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench_argmax",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1291.0,
+          "elo_ci": [
+            1239,
+            1344
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.5,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.1907,
+            "severe_blunder_rate": 0.0567,
+            "fallback_move_rate": 0.018,
+            "scored_moves": 3172,
+            "avg_game_plies": 126.9
+          },
+          "provenance": {
+            "bench": "runs/widebench_argmax_vote13_rl-70d59c16.bench.jsonl@2026-07-28T14:40:42Z",
+            "rating": "runs/elo_vote13_rl-70d59c16.bench.jsonl@2026-07-28T16:30:12Z"
+          },
+          "flags": []
+        },
+        {
+          "checkpoint_id": "mixf_sft-b6b6e54f",
+          "grade": "exact",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench_argmax",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1296.0,
+          "elo_ci": [
+            1243,
+            1348
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.5,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.1702,
+            "severe_blunder_rate": 0.0483,
+            "fallback_move_rate": 0.0297,
+            "scored_moves": 3397,
+            "avg_game_plies": 135.8
+          },
+          "provenance": {
+            "bench": "runs/widebench_argmax_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T09:41:34Z",
+            "rating": "runs/elo_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T11:42:25Z"
+          },
+          "flags": []
+        },
+        {
+          "checkpoint_id": "vote14_rl-fbf46f59",
+          "grade": "exact",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench_argmax",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1346.0,
+          "elo_ci": [
+            1293,
+            1398
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.51,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.1751,
+            "severe_blunder_rate": 0.0507,
+            "fallback_move_rate": 0.0149,
+            "scored_moves": 3016,
+            "avg_game_plies": 120.6
+          },
+          "provenance": {
+            "bench": "runs/widebench_argmax_vote14_rl-fbf46f59.bench.jsonl@2026-07-29T06:50:10Z",
+            "rating": "runs/elo_vote14_rl-fbf46f59.bench.jsonl@2026-07-29T08:39:25Z"
+          },
+          "flags": []
+        },
+        {
+          "checkpoint_id": "commscale_sft-bf6c5d9c",
+          "grade": "exact",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench_argmax",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1375.0,
+          "elo_ci": [
+            1323,
+            1427
+          ],
+          "elo_se": 26.53061224489796,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.64,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.1728,
+            "severe_blunder_rate": 0.0589,
+            "fallback_move_rate": 0.0142,
+            "scored_moves": 2819,
+            "avg_game_plies": 112.6
+          },
+          "provenance": {
+            "bench": "runs/widebench_argmax_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-29T01:08:42Z",
+            "rating": "runs/elo_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-29T00:54:48Z"
+          },
+          "flags": []
+        },
+        {
+          "checkpoint_id": "commscale5_sft-3e25da17",
+          "grade": "exact",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench_argmax",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1433.0,
+          "elo_ci": [
+            1381,
+            1485
+          ],
+          "elo_se": 26.53061224489796,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.72,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.1593,
+            "severe_blunder_rate": 0.0535,
+            "fallback_move_rate": 0.0087,
+            "scored_moves": 2862,
+            "avg_game_plies": 114.3
+          },
+          "provenance": {
+            "bench": "runs/widebench_argmax_commscale5_sft-3e25da17.bench.jsonl@2026-08-02T09:12:33Z",
+            "rating": "runs/elo_commscale5_sft-3e25da17.bench.jsonl@2026-08-01T01:27:52Z"
+          },
+          "flags": []
+        }
+      ]
+    },
+    "guard_arms": {
+      "title": "Guard arms (exact pairs, mixed guard sets -- contrasts only)",
+      "n": 3,
+      "correlate": false,
+      "metrics": {},
+      "rows": [
+        {
+          "checkpoint_id": "convrl_rl-ad076a14",
+          "grade": "exact",
+          "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw)",
+          "bench_key": "wide_bench_argmax_guards",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1327.0,
+          "elo_ci": [
+            1213,
+            1431
+          ],
+          "elo_se": 55.61224489795919,
+          "elo_games": 50,
+          "below_floor": true,
+          "metrics": {
+            "match_score": 0.74,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.1686,
+            "severe_blunder_rate": 0.0518,
+            "fallback_move_rate": 0.0107,
+            "scored_moves": 3262,
+            "avg_game_plies": 130.3
+          },
+          "provenance": {
+            "bench": "runs/widebench_argmax_guards_convrl_rl-ad076a14.bench.jsonl@2026-08-03T12:05:48Z",
+            "rating": "runs/elo_convrl_rl-ad076a14_guards.bench.jsonl@2026-08-03T12:32:54Z"
+          },
+          "flags": [
+            "rating is below the calibration floor (1 rung(s) played) -- treat the point estimate as indicative only",
+            "only 1 ladder rung(s)"
+          ]
+        },
+        {
+          "checkpoint_id": "commscale5_sft-3e25da17",
+          "grade": "exact",
+          "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw, hang)",
+          "bench_key": "wide_bench_argmax_hang",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1445.0,
+          "elo_ci": [
+            1393,
+            1498
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.78,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.1715,
+            "severe_blunder_rate": 0.0452,
+            "fallback_move_rate": 0.0152,
+            "scored_moves": 2566,
+            "avg_game_plies": 102.4
+          },
+          "provenance": {
+            "bench": "runs/widebench_argmax_hang_commscale5_sft-3e25da17.bench.jsonl@2026-08-02T22:22:58Z",
+            "rating": "runs/elo_commscale5_sft-3e25da17_hang.bench.jsonl@2026-08-03T01:07:49Z"
+          },
+          "flags": []
+        },
+        {
+          "checkpoint_id": "commscale5_sft-3e25da17",
+          "grade": "exact",
+          "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw)",
+          "bench_key": "wide_bench_argmax_guards",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1523.0,
+          "elo_ci": [
+            1470,
+            1576
+          ],
+          "elo_se": 27.040816326530614,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.75,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.1575,
+            "severe_blunder_rate": 0.0494,
+            "fallback_move_rate": 0.0106,
+            "scored_moves": 3016,
+            "avg_game_plies": 120.4
+          },
+          "provenance": {
+            "bench": "runs/widebench_argmax_guards_commscale5_sft-3e25da17.bench.jsonl@2026-08-02T20:23:15Z",
+            "rating": "runs/elo_commscale5_sft-3e25da17.bench.jsonl@2026-08-02T20:13:52Z"
+          },
+          "flags": []
+        }
+      ],
+      "contrasts": [
+        {
+          "a": "convrl_rl-ad076a14 [wide_bench_argmax_guards]",
+          "b": "commscale5_sft-3e25da17 [wide_bench_argmax_hang]",
+          "same_checkpoint": false,
+          "kind": "different weights *and* different guard arms \u2014 not a clean contrast",
+          "match_a": 0.74,
+          "match_b": 0.78,
+          "elo_a": 1327.0,
+          "elo_b": 1445.0,
+          "elo_delta_z": 1.9116497898299183,
+          "agree": true
+        },
+        {
+          "a": "convrl_rl-ad076a14 [wide_bench_argmax_guards]",
+          "b": "commscale5_sft-3e25da17 [wide_bench_argmax_guards]",
+          "same_checkpoint": false,
+          "kind": "same guard arm, different weights",
+          "match_a": 0.74,
+          "match_b": 0.75,
+          "elo_a": 1327.0,
+          "elo_b": 1523.0,
+          "elo_delta_z": 3.1695765479844487,
+          "agree": true
+        },
+        {
+          "a": "commscale5_sft-3e25da17 [wide_bench_argmax_hang]",
+          "b": "commscale5_sft-3e25da17 [wide_bench_argmax_guards]",
+          "same_checkpoint": true,
+          "kind": "same weights, different guard arm",
+          "match_a": 0.78,
+          "match_b": 0.75,
+          "elo_a": 1445.0,
+          "elo_b": 1523.0,
+          "elo_delta_z": 2.0493131879908897,
+          "agree": false
+        }
+      ]
+    },
+    "vote_approx": {
+      "title": "Vote policy (approximate: fallback differs)",
+      "n": 8,
+      "correlate": true,
+      "metrics": {
+        "match_score": {
+          "n": 8,
+          "direction": 1,
+          "pearson_r": 0.8821177130045954,
+          "pearson_p": 0.003649817509124544,
+          "spearman_rho": 0.9461247469114746,
+          "spearman_p": 0.00119994000299985,
+          "fit": {
+            "slope": 474.37910470295157,
+            "intercept": 1034.4578395108326,
+            "n": 8,
+            "resid_sd": 42.08088115304913,
+            "slope_se": 103.4120269022018,
+            "slope_ci": [
+              221.32987487326375,
+              727.4283345326394
+            ]
+          },
+          "r2": 0.7781316595964577,
+          "pairs_compared": 27,
+          "inversions": 2,
+          "inversion_rate": 0.07407407407407407,
+          "significant_disagreements": [],
+          "bench_se_median": 0.04804760968346902,
+          "elo_se_median": 27.806122448979593
+        },
+        "completion_rate": {
+          "n": 8,
+          "direction": 1,
+          "pearson_r": 0.675363229408447,
+          "pearson_p": 0.06289685515724214,
+          "spearman_rho": 0.6927710843373494,
+          "spearman_p": 0.0623968801559922,
+          "fit": {
+            "slope": 480.1319261213721,
+            "intercept": 767.5277044854881,
+            "n": 8,
+            "resid_sd": 65.88559952792347,
+            "slope_se": 214.04293271789956,
+            "slope_ci": [
+              -43.63113023932817,
+              1003.8949824820724
+            ]
+          },
+          "r2": 0.45611549163700654,
+          "pairs_compared": 26,
+          "inversions": 6,
+          "inversion_rate": 0.23076923076923078,
+          "significant_disagreements": [],
+          "bench_se_median": 0.06318418274602428,
+          "elo_se_median": 27.806122448979593
+        },
+        "blunder_rate": {
+          "n": 3,
+          "direction": -1,
+          "pearson_r": -0.9085237858698596,
+          "pearson_p": 0.3346332683365832,
+          "spearman_rho": -0.5,
+          "spearman_p": 1.0,
+          "fit": {
+            "slope": -2225.890034405967,
+            "intercept": 1629.1848455979175,
+            "n": 3,
+            "resid_sd": 33.931206637273554,
+            "slope_se": 1023.6942945393954,
+            "slope_ci": [
+              -15232.949740823526,
+              10781.16967201159
+            ]
+          },
+          "r2": 0.8254154694913025,
+          "pairs_compared": 3,
+          "inversions": 1,
+          "inversion_rate": 0.3333333333333333,
+          "significant_disagreements": [],
+          "bench_se_median": 0.007266861003748122,
+          "elo_se_median": 27.040816326530614
+        },
+        "severe_blunder_rate": {
+          "n": 3,
+          "direction": -1,
+          "pearson_r": -0.6554465705439683,
+          "pearson_p": 0.6660166991650418,
+          "spearman_rho": -0.5,
+          "spearman_p": 1.0,
+          "fit": {
+            "slope": -4615.731688975784,
+            "intercept": 1496.3554419210907,
+            "n": 3,
+            "resid_sd": 61.33131790507474,
+            "slope_se": 5318.499622178468,
+            "slope_ci": [
+              -72192.58788837539,
+              62961.124510423826
+            ]
+          },
+          "r2": 0.4296102068378492,
+          "pairs_compared": 3,
+          "inversions": 1,
+          "inversion_rate": 0.3333333333333333,
+          "significant_disagreements": [],
+          "bench_se_median": 0.004615515918911345,
+          "elo_se_median": 27.040816326530614
+        },
+        "fallback_move_rate": {
+          "n": 2,
+          "note": "no variance"
+        }
+      },
+      "rows": [
+        {
+          "checkpoint_id": "scale10m_sft-2e7157aa",
+          "grade": "approx",
+          "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 988.0,
+          "elo_ci": [
+            864,
+            1092
+          ],
+          "elo_se": 58.16326530612245,
+          "elo_games": 200,
+          "below_floor": true,
+          "metrics": {
+            "match_score": 0.04,
+            "completion_rate": 0.66,
+            "median_forfeit_ply": 73,
+            "avg_game_plies": 84.9
+          },
+          "provenance": {
+            "bench": "registry:scale10m_sft-2e7157aa.metrics.wide_bench",
+            "rating": "registry:scale10m_sft-2e7157aa.metrics.elo_ladder"
+          },
+          "flags": [
+            "rating is below the calibration floor (4 rung(s) played) -- treat the point estimate as indicative only",
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+          ]
+        },
+        {
+          "checkpoint_id": "vote8_rl-c2055fdf",
+          "grade": "approx",
+          "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1068.0,
+          "elo_ci": [
+            966,
+            1156
+          ],
+          "elo_se": 48.46938775510204,
+          "elo_games": 200,
+          "below_floor": true,
+          "metrics": {
+            "match_score": 0.08,
+            "completion_rate": 0.76,
+            "median_forfeit_ply": 93.0,
+            "avg_game_plies": 97.0
+          },
+          "provenance": {
+            "bench": "runs/widebench_vote8_rl-c2055fdf.bench.jsonl@2026-07-20T10:12:03Z",
+            "rating": "runs/elo_vote8_rl-c2055fdf.bench.jsonl@2026-07-23T22:21:25Z"
+          },
+          "flags": [
+            "rating is below the calibration floor (4 rung(s) played) -- treat the point estimate as indicative only",
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+          ]
+        },
+        {
+          "checkpoint_id": "scale30m_sft-1a6511f0",
+          "grade": "approx",
+          "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1100.0,
+          "elo_ci": [
+            1045,
+            1155
+          ],
+          "elo_se": 28.06122448979592,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.05,
+            "completion_rate": 0.56,
+            "median_forfeit_ply": 101.0,
+            "avg_game_plies": 87.2
+          },
+          "provenance": {
+            "bench": "runs/widebench_scale30m_sft-1a6511f0.bench.jsonl@2026-07-24T18:15:28Z",
+            "rating": "runs/elo_scale30m_sft-1a6511f0.bench.jsonl@2026-07-24T23:31:07Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+          ]
+        },
+        {
+          "checkpoint_id": "rl-03569907",
+          "grade": "approx",
+          "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1105.0,
+          "elo_ci": [
+            1050,
+            1159
+          ],
+          "elo_se": 27.806122448979593,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.11,
+            "completion_rate": 0.78,
+            "median_forfeit_ply": 93,
+            "avg_game_plies": 89.8
+          },
+          "provenance": {
+            "bench": "registry:rl-03569907.metrics.wide_bench",
+            "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-27T23:00:11Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+          ]
+        },
+        {
+          "checkpoint_id": "scale30m_sft-9af9e813",
+          "grade": "approx",
+          "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1105.0,
+          "elo_ci": [
+            1050,
+            1159
+          ],
+          "elo_se": 27.806122448979593,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.16,
+            "completion_rate": 0.68,
+            "median_forfeit_ply": 93.0,
+            "avg_game_plies": 88.3
+          },
+          "provenance": {
+            "bench": "runs/widebench_scale30m_candidate_147712-ac8570fd.bench.jsonl@2026-07-24T08:52:27Z",
+            "rating": "runs/elo_scale30m_sft-9af9e813.bench.jsonl@2026-07-25T00:50:35Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+          ]
+        },
+        {
+          "checkpoint_id": "vote11_rl-da33bc09",
+          "grade": "approx",
+          "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1139.0,
+          "elo_ci": [
+            1084,
+            1192
+          ],
+          "elo_se": 27.551020408163264,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.21,
+            "completion_rate": 0.68,
+            "blunder_rate": 0.2186,
+            "severe_blunder_rate": 0.0717,
+            "scored_moves": 2525,
+            "median_forfeit_ply": 111.0,
+            "avg_game_plies": 101.4
+          },
+          "provenance": {
+            "bench": "runs/widebench_vote11_rl-da33bc09.bench.jsonl@2026-07-25T19:36:17Z",
+            "rating": "runs/elo_vote11_rl-da33bc09.bench.jsonl@2026-07-25T04:57:27Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+          ]
+        },
+        {
+          "checkpoint_id": "mixf_sft-b6b6e54f",
+          "grade": "approx",
+          "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1217.0,
+          "elo_ci": [
+            1164,
+            1270
+          ],
+          "elo_se": 27.040816326530614,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.47,
+            "completion_rate": 0.92,
+            "blunder_rate": 0.1753,
+            "severe_blunder_rate": 0.0554,
+            "fallback_move_rate": 0.0,
+            "scored_moves": 2886,
+            "median_forfeit_ply": 92.0,
+            "avg_game_plies": 115.5
+          },
+          "provenance": {
+            "bench": "runs/widebench_mixf_sft-b6b6e54f.bench.jsonl@2026-07-26T18:41:45Z",
+            "rating": "runs/elo_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T03:06:51Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+          ]
+        },
+        {
+          "checkpoint_id": "vote13_rl-70d59c16",
+          "grade": "approx",
+          "policy": "shipped vote (best-of-8 legal @ T=0.5) + random-legal fallback",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1251.0,
+          "elo_ci": [
+            1198,
+            1304
+          ],
+          "elo_se": 27.040816326530614,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.35,
+            "completion_rate": 0.86,
+            "blunder_rate": 0.1814,
+            "severe_blunder_rate": 0.064,
+            "fallback_move_rate": 0,
+            "scored_moves": 2812,
+            "median_forfeit_ply": 91,
+            "avg_game_plies": 112.6
+          },
+          "provenance": {
+            "bench": "registry:vote13_rl-70d59c16.metrics.wide_bench",
+            "rating": "runs/elo_vote13_rl-70d59c16.bench.jsonl@2026-07-28T06:35:31Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead"
+          ]
+        }
+      ]
+    },
+    "proxy_greedy": {
+      "title": "Plain-bench GREEDY half vs always-score rating (POLICY MISMATCH)",
+      "n": 7,
+      "correlate": true,
+      "metrics": {
+        "match_score": {
+          "n": 7,
+          "direction": 1,
+          "pearson_r": 0.8228880773625236,
+          "pearson_p": 0.021398930053497325,
+          "spearman_rho": 0.8524367141602663,
+          "spearman_p": 0.02199890005499725,
+          "fit": {
+            "slope": 393.58666986334214,
+            "intercept": 1228.9019419803406,
+            "n": 7,
+            "resid_sd": 41.95701497068803,
+            "slope_se": 121.53979794585977,
+            "slope_ci": [
+              81.10784934453665,
+              706.0654903821476
+            ]
+          },
+          "r2": 0.6771447878653906,
+          "pairs_compared": 18,
+          "inversions": 2,
+          "inversion_rate": 0.1111111111111111,
+          "significant_disagreements": [],
+          "bench_se_median": 0.0669925368977769,
+          "elo_se_median": 26.785714285714285
+        },
+        "completion_rate": {
+          "n": 7,
+          "direction": 1,
+          "pearson_r": 0.7613707340358083,
+          "pearson_p": 0.03949802509874506,
+          "spearman_rho": 0.7857142857142857,
+          "spearman_p": 0.048047597620118995,
+          "fit": {
+            "slope": 317.4744897959184,
+            "intercept": 1146.3724489795918,
+            "n": 7,
+            "resid_sd": 47.872700030009405,
+            "slope_se": 120.89682437474674,
+            "slope_ci": [
+              6.648754328444454,
+              628.3002252633923
+            ]
+          },
+          "r2": 0.5796853946462256,
+          "pairs_compared": 21,
+          "inversions": 5,
+          "inversion_rate": 0.23809523809523808,
+          "significant_disagreements": [],
+          "bench_se_median": 0.06864400920692205,
+          "elo_se_median": 26.785714285714285
+        },
+        "blunder_rate": {
+          "n": 6,
+          "direction": -1,
+          "pearson_r": -0.7699862030468904,
+          "pearson_p": 0.048747562621868905,
+          "spearman_rho": -0.8285714285714286,
+          "spearman_p": 0.05584720763961802,
+          "fit": {
+            "slope": -3810.360108984669,
+            "intercept": 1964.0386534484455,
+            "n": 6,
+            "resid_sd": 38.96873428465478,
+            "slope_se": 1578.7558286294486,
+            "slope_ci": [
+              -8192.986289260018,
+              572.26607129068
+            ]
+          },
+          "r2": 0.5928787528825671,
+          "pairs_compared": 15,
+          "inversions": 2,
+          "inversion_rate": 0.13333333333333333,
+          "significant_disagreements": [],
+          "bench_se_median": 0.007326095327583307,
+          "elo_se_median": 26.658163265306122
+        },
+        "severe_blunder_rate": {
+          "n": 6,
+          "direction": -1,
+          "pearson_r": -0.3056222395338431,
+          "pearson_p": 0.5309234538273087,
+          "spearman_rho": -0.14285714285714285,
+          "spearman_p": 0.8038598070096495,
+          "fit": {
+            "slope": -5132.972019158053,
+            "intercept": 1620.0590496596924,
+            "n": 6,
+            "resid_sd": 58.1515221142117,
+            "slope_se": 7995.775988383419,
+            "slope_ci": [
+              -27329.246162910422,
+              17063.302124594316
+            ]
+          },
+          "r2": 0.09340495329768177,
+          "pairs_compared": 15,
+          "inversions": 7,
+          "inversion_rate": 0.4666666666666667,
+          "significant_disagreements": [
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "commscale5_sft-3e25da17",
+              "bench_delta": 0.0022000000000000006,
+              "elo_delta": 137.0,
+              "elo_delta_z": 3.6338782684111077
+            },
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "eg30_sft-ccbf713a",
+              "bench_delta": 0.0001999999999999988,
+              "elo_delta": 87.0,
+              "elo_delta_z": 2.307645323735521
+            },
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.0007999999999999952,
+              "elo_delta": 79.0,
+              "elo_delta_z": 2.095448052587427
+            }
+          ],
+          "bench_se_median": 0.004318371275090386,
+          "elo_se_median": 26.658163265306122
+        },
+        "fallback_move_rate": {
+          "n": 6,
+          "note": "no variance"
+        }
+      },
+      "rows": [
+        {
+          "checkpoint_id": "rl-03569907",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1234.0,
+          "elo_ci": [
+            1181,
+            1287
+          ],
+          "elo_se": 27.040816326530614,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.11,
+            "completion_rate": 0.48,
+            "median_forfeit_ply": 74.5,
+            "avg_game_plies": 73.7
+          },
+          "provenance": {
+            "bench": "registry:rl-03569907.metrics.wide_bench",
+            "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-28T08:59:34Z"
+          },
+          "flags": [
+            "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "vote13_rl-70d59c16",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1291.0,
+          "elo_ci": [
+            1239,
+            1344
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.18,
+            "completion_rate": 0.46,
+            "blunder_rate": 0.1807,
+            "severe_blunder_rate": 0.0555,
+            "fallback_move_rate": 0,
+            "scored_moves": 2324,
+            "median_forfeit_ply": 84,
+            "avg_game_plies": 93.2
+          },
+          "provenance": {
+            "bench": "registry:vote13_rl-70d59c16.metrics.wide_bench",
+            "rating": "runs/elo_vote13_rl-70d59c16.bench.jsonl@2026-07-28T16:30:12Z"
+          },
+          "flags": [
+            "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "mixf_sft-b6b6e54f",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1296.0,
+          "elo_ci": [
+            1243,
+            1348
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.12,
+            "completion_rate": 0.42,
+            "blunder_rate": 0.1624,
+            "severe_blunder_rate": 0.049,
+            "fallback_move_rate": 0.0,
+            "scored_moves": 2450,
+            "median_forfeit_ply": 54.0,
+            "avg_game_plies": 98.4
+          },
+          "provenance": {
+            "bench": "runs/widebench_mixf_sft-b6b6e54f.bench.jsonl@2026-07-26T18:41:45Z",
+            "rating": "runs/elo_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T11:42:25Z"
+          },
+          "flags": [
+            "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "vote14_rl-fbf46f59",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1346.0,
+          "elo_ci": [
+            1293,
+            1398
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.34,
+            "completion_rate": 0.64,
+            "blunder_rate": 0.1525,
+            "severe_blunder_rate": 0.0563,
+            "fallback_move_rate": 0,
+            "scored_moves": 2308,
+            "median_forfeit_ply": 85.5,
+            "avg_game_plies": 92.5
+          },
+          "provenance": {
+            "bench": "registry:vote14_rl-fbf46f59.metrics.wide_bench",
+            "rating": "runs/elo_vote14_rl-fbf46f59.bench.jsonl@2026-07-29T08:39:25Z"
+          },
+          "flags": [
+            "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "commscale_sft-bf6c5d9c",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1375.0,
+          "elo_ci": [
+            1323,
+            1427
+          ],
+          "elo_se": 26.53061224489796,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.34,
+            "completion_rate": 0.62,
+            "blunder_rate": 0.1579,
+            "severe_blunder_rate": 0.0498,
+            "fallback_move_rate": 0.0,
+            "scored_moves": 3052,
+            "median_forfeit_ply": 78.0,
+            "avg_game_plies": 122.2
+          },
+          "provenance": {
+            "bench": "runs/widebench_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-28T22:58:18Z",
+            "rating": "runs/elo_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-29T00:54:48Z"
+          },
+          "flags": [
+            "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "eg30_sft-ccbf713a",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1383.0,
+          "elo_ci": [
+            1331,
+            1435
+          ],
+          "elo_se": 26.53061224489796,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.49,
+            "completion_rate": 0.88,
+            "blunder_rate": 0.1575,
+            "severe_blunder_rate": 0.0492,
+            "fallback_move_rate": 0.0,
+            "scored_moves": 2559,
+            "median_forfeit_ply": 102.0,
+            "avg_game_plies": 102.4
+          },
+          "provenance": {
+            "bench": "runs/widebench_eg30_sft-ccbf713a.bench.jsonl@2026-08-02T17:22:32Z",
+            "rating": "runs/elo_eg30_sft-ccbf713a.bench.jsonl@2026-08-03T00:16:42Z"
+          },
+          "flags": [
+            "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "commscale5_sft-3e25da17",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "greedy",
+          "bench_games": 50,
+          "elo": 1433.0,
+          "elo_ci": [
+            1381,
+            1485
+          ],
+          "elo_se": 26.53061224489796,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.34,
+            "completion_rate": 0.7,
+            "blunder_rate": 0.1496,
+            "severe_blunder_rate": 0.0512,
+            "fallback_move_rate": 0.0,
+            "scored_moves": 3069,
+            "median_forfeit_ply": 100.0,
+            "avg_game_plies": 122.9
+          },
+          "provenance": {
+            "bench": "runs/widebench_commscale5_sft-3e25da17.bench.jsonl@2026-07-31T22:12:17Z",
+            "rating": "runs/elo_commscale5_sft-3e25da17.bench.jsonl@2026-08-01T01:27:52Z"
+          },
+          "flags": [
+            "POLICY MISMATCH: bench half is greedy under the plain wide bench; the rating is the always-score policy"
+          ]
+        }
+      ]
+    },
+    "proxy_sampled": {
+      "title": "Plain-bench SAMPLED half vs always-score rating (POLICY MISMATCH)",
+      "n": 7,
+      "correlate": true,
+      "metrics": {
+        "match_score": {
+          "n": 7,
+          "direction": 1,
+          "pearson_r": 0.8512523821828798,
+          "pearson_p": 0.010299485025748713,
+          "spearman_rho": 0.7857142857142857,
+          "spearman_p": 0.047997600119994,
+          "fit": {
+            "slope": 349.92031166991325,
+            "intercept": 1187.391181158137,
+            "n": 7,
+            "resid_sd": 38.748822222857,
+            "slope_se": 96.4680800061667,
+            "slope_ci": [
+              101.90087797405863,
+              597.9397453657679
+            ]
+          },
+          "r2": 0.7246306181720277,
+          "pairs_compared": 21,
+          "inversions": 3,
+          "inversion_rate": 0.14285714285714285,
+          "significant_disagreements": [
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "eg30_sft-ccbf713a",
+              "bench_delta": 0.06,
+              "elo_delta": 87.0,
+              "elo_delta_z": 2.307645323735521
+            }
+          ],
+          "bench_se_median": 0.0695557330491168,
+          "elo_se_median": 26.785714285714285
+        },
+        "completion_rate": {
+          "n": 7,
+          "direction": 1,
+          "pearson_r": 0.8746020887693373,
+          "pearson_p": 0.009099545022748862,
+          "spearman_rho": 0.8108437164260031,
+          "spearman_p": 0.03464826758662067,
+          "fit": {
+            "slope": 774.7532894736844,
+            "intercept": 626.2976973684209,
+            "n": 7,
+            "resid_sd": 35.801430616813704,
+            "slope_se": 192.0735733088374,
+            "slope_ci": [
+              280.93213249666337,
+              1268.5744464507054
+            ]
+          },
+          "r2": 0.7649288136796878,
+          "pairs_compared": 20,
+          "inversions": 3,
+          "inversion_rate": 0.15,
+          "significant_disagreements": [],
+          "bench_se_median": 0.038366652186501746,
+          "elo_se_median": 26.785714285714285
+        },
+        "blunder_rate": {
+          "n": 6,
+          "direction": -1,
+          "pearson_r": -0.10096775856220971,
+          "pearson_p": 0.8273586320683965,
+          "spearman_rho": 0.08571428571428572,
+          "spearman_p": 0.920253987300635,
+          "fit": {
+            "slope": -532.5692050932212,
+            "intercept": 1448.6464238984836,
+            "n": 6,
+            "resid_sd": 60.761620771308834,
+            "slope_se": 2623.8455884833065,
+            "slope_ci": [
+              -7816.364558722879,
+              6751.226148536437
+            ]
+          },
+          "r2": 0.010194488269076672,
+          "pairs_compared": 15,
+          "inversions": 8,
+          "inversion_rate": 0.5333333333333333,
+          "significant_disagreements": [
+            {
+              "better_on_bench": "vote13_rl-70d59c16",
+              "better_on_ladder": "eg30_sft-ccbf713a",
+              "bench_delta": 0.0121,
+              "elo_delta": 92.0,
+              "elo_delta_z": 2.4402686182030795
+            },
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "eg30_sft-ccbf713a",
+              "bench_delta": 0.018199999999999994,
+              "elo_delta": 87.0,
+              "elo_delta_z": 2.307645323735521
+            },
+            {
+              "better_on_bench": "vote14_rl-fbf46f59",
+              "better_on_ladder": "commscale5_sft-3e25da17",
+              "bench_delta": 0.0006000000000000172,
+              "elo_delta": 87.0,
+              "elo_delta_z": 2.307645323735521
+            },
+            {
+              "better_on_bench": "vote13_rl-70d59c16",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.0012999999999999956,
+              "elo_delta": 84.0,
+              "elo_delta_z": 2.228071347054986
+            },
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.00739999999999999,
+              "elo_delta": 79.0,
+              "elo_delta_z": 2.095448052587427
+            }
+          ],
+          "bench_se_median": 0.007044227310829725,
+          "elo_se_median": 26.658163265306122
+        },
+        "severe_blunder_rate": {
+          "n": 6,
+          "direction": -1,
+          "pearson_r": -0.1872613691204745,
+          "pearson_p": 0.7160141992900355,
+          "spearman_rho": -0.3142857142857143,
+          "spearman_p": 0.5694215289235538,
+          "fit": {
+            "slope": -2062.2662981629023,
+            "intercept": 1478.1484311494066,
+            "n": 6,
+            "resid_sd": 59.993339297283846,
+            "slope_se": 5408.97749627287,
+            "slope_ci": [
+              -17077.587827816387,
+              12953.055231490584
+            ]
+          },
+          "r2": 0.0350668203648746,
+          "pairs_compared": 15,
+          "inversions": 6,
+          "inversion_rate": 0.4,
+          "significant_disagreements": [
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "eg30_sft-ccbf713a",
+              "bench_delta": 0.008,
+              "elo_delta": 87.0,
+              "elo_delta_z": 2.307645323735521
+            },
+            {
+              "better_on_bench": "vote13_rl-70d59c16",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.001799999999999996,
+              "elo_delta": 84.0,
+              "elo_delta_z": 2.228071347054986
+            },
+            {
+              "better_on_bench": "mixf_sft-b6b6e54f",
+              "better_on_ladder": "commscale_sft-bf6c5d9c",
+              "bench_delta": 0.0104,
+              "elo_delta": 79.0,
+              "elo_delta_z": 2.095448052587427
+            }
+          ],
+          "bench_se_median": 0.004433953187651768,
+          "elo_se_median": 26.658163265306122
+        },
+        "fallback_move_rate": {
+          "n": 6,
+          "note": "no variance"
+        }
+      },
+      "rows": [
+        {
+          "checkpoint_id": "rl-03569907",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1234.0,
+          "elo_ci": [
+            1181,
+            1287
+          ],
+          "elo_se": 27.040816326530614,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.11,
+            "completion_rate": 0.78,
+            "median_forfeit_ply": 93,
+            "avg_game_plies": 89.8
+          },
+          "provenance": {
+            "bench": "registry:rl-03569907.metrics.wide_bench",
+            "rating": "runs/elo_rl-03569907.bench.jsonl@2026-07-28T08:59:34Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+            "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "vote13_rl-70d59c16",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1291.0,
+          "elo_ci": [
+            1239,
+            1344
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.35,
+            "completion_rate": 0.86,
+            "blunder_rate": 0.1814,
+            "severe_blunder_rate": 0.064,
+            "fallback_move_rate": 0,
+            "scored_moves": 2812,
+            "median_forfeit_ply": 91,
+            "avg_game_plies": 112.6
+          },
+          "provenance": {
+            "bench": "registry:vote13_rl-70d59c16.metrics.wide_bench",
+            "rating": "runs/elo_vote13_rl-70d59c16.bench.jsonl@2026-07-28T16:30:12Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+            "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "mixf_sft-b6b6e54f",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1296.0,
+          "elo_ci": [
+            1243,
+            1348
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.47,
+            "completion_rate": 0.92,
+            "blunder_rate": 0.1753,
+            "severe_blunder_rate": 0.0554,
+            "fallback_move_rate": 0.0,
+            "scored_moves": 2886,
+            "median_forfeit_ply": 92.0,
+            "avg_game_plies": 115.5
+          },
+          "provenance": {
+            "bench": "runs/widebench_mixf_sft-b6b6e54f.bench.jsonl@2026-07-26T18:41:45Z",
+            "rating": "runs/elo_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T11:42:25Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+            "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "vote14_rl-fbf46f59",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1346.0,
+          "elo_ci": [
+            1293,
+            1398
+          ],
+          "elo_se": 26.785714285714285,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.51,
+            "completion_rate": 0.98,
+            "blunder_rate": 0.1664,
+            "severe_blunder_rate": 0.0589,
+            "fallback_move_rate": 0,
+            "scored_moves": 2903,
+            "median_forfeit_ply": 105,
+            "avg_game_plies": 116.1
+          },
+          "provenance": {
+            "bench": "registry:vote14_rl-fbf46f59.metrics.wide_bench",
+            "rating": "runs/elo_vote14_rl-fbf46f59.bench.jsonl@2026-07-29T08:39:25Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+            "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "commscale_sft-bf6c5d9c",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1375.0,
+          "elo_ci": [
+            1323,
+            1427
+          ],
+          "elo_se": 26.53061224489796,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.52,
+            "completion_rate": 0.96,
+            "blunder_rate": 0.1827,
+            "severe_blunder_rate": 0.0658,
+            "fallback_move_rate": 0.0,
+            "scored_moves": 3038,
+            "median_forfeit_ply": 133.5,
+            "avg_game_plies": 121.4
+          },
+          "provenance": {
+            "bench": "runs/widebench_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-28T22:58:18Z",
+            "rating": "runs/elo_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-29T00:54:48Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+            "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "eg30_sft-ccbf713a",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1383.0,
+          "elo_ci": [
+            1331,
+            1435
+          ],
+          "elo_se": 26.53061224489796,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.41,
+            "completion_rate": 0.92,
+            "blunder_rate": 0.1935,
+            "severe_blunder_rate": 0.0634,
+            "fallback_move_rate": 0.0,
+            "scored_moves": 2790,
+            "median_forfeit_ply": 99.5,
+            "avg_game_plies": 111.7
+          },
+          "provenance": {
+            "bench": "runs/widebench_eg30_sft-ccbf713a.bench.jsonl@2026-08-02T17:22:32Z",
+            "rating": "runs/elo_eg30_sft-ccbf713a.bench.jsonl@2026-08-03T00:16:42Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+            "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+          ]
+        },
+        {
+          "checkpoint_id": "commscale5_sft-3e25da17",
+          "grade": "proxy",
+          "policy": "shipped argmax-legal on every move (always-score)",
+          "bench_key": "wide_bench",
+          "bench_half": "sampled",
+          "bench_games": 50,
+          "elo": 1433.0,
+          "elo_ci": [
+            1381,
+            1485
+          ],
+          "elo_se": 26.53061224489796,
+          "elo_games": 300,
+          "below_floor": false,
+          "metrics": {
+            "match_score": 0.62,
+            "completion_rate": 1.0,
+            "blunder_rate": 0.167,
+            "severe_blunder_rate": 0.0537,
+            "fallback_move_rate": 0.0,
+            "scored_moves": 3185,
+            "avg_game_plies": 127.2
+          },
+          "provenance": {
+            "bench": "runs/widebench_commscale5_sft-3e25da17.bench.jsonl@2026-07-31T22:12:17Z",
+            "rating": "runs/elo_commscale5_sft-3e25da17.bench.jsonl@2026-08-01T01:27:52Z"
+          },
+          "flags": [
+            "APPROXIMATE: the bench half forfeits when every sample is illegal; the rated policy plays a random legal move instead",
+            "POLICY MISMATCH: bench half is sampled under the plain wide bench; the rating is the always-score policy"
+          ]
+        }
+      ]
+    }
+  },
+  "conversion": {
+    "metric": "match_score",
+    "elo_per_bench_point": 601.7951425554382,
+    "elo_per_bench_point_ci": [
+      360.0807432793076,
+      843.5095418315689
+    ],
+    "bench_points_per_elo": 0.001661695034216529,
+    "elo_per_001_bench": 6.017951425554383,
+    "rating_se_median": 26.785714285714285,
+    "bench_se_median": 0.07012613380882568,
+    "bench_games_median": 50.0,
+    "ladder_resolvable_elo": 106.06601717798213,
+    "min_delta_ladder_side": 0.176249374043778,
+    "min_delta_bench_side": 0.2776853226258488,
+    "min_delta_worth_a_ladder_run": 0.2776853226258488,
+    "unexplained_elo_sd": 21.878241953158195,
+    "bench_games_needed": {
+      "0.05": 1543,
+      "0.10": 386,
+      "0.15": 172,
+      "0.20": 97,
+      "0.30": 43
+    }
+  },
+  "gaps": {
+    "needs_bench": [
+      {
+        "checkpoint": "eg30_sft-ccbf713a",
+        "have": "rating 1383 (argmax)",
+        "missing": "a same-policy wide bench (wide_bench_argmax)",
+        "cost": "one 50-game bench arm"
+      },
+      {
+        "checkpoint": "rl-fc3dca2a",
+        "have": "rating 933 (vote)",
+        "missing": "a same-policy wide bench (the retired vote arm)",
+        "cost": "one 50-game bench arm"
+      },
+      {
+        "checkpoint": "scale_sft-07822463",
+        "have": "rating 643 (vote)",
+        "missing": "a same-policy wide bench (the retired vote arm)",
+        "cost": "one 50-game bench arm"
+      }
+    ],
+    "needs_rating": [
+      {
+        "checkpoint": "prodv3_sft-c803d175",
+        "have": "argmax bench match 0.63",
+        "missing": "a ladder rating",
+        "cost": "one ladder run (~40-60 min)"
+      }
+    ],
+    "needs_both": [
+      {
+        "checkpoint": "egc_sft-bdb46f4e",
+        "have": "plain sampled bench match 0.56",
+        "missing": "an always-score bench and a rating",
+        "cost": "one bench arm + one ladder run (~40-60 min)"
+      },
+      {
+        "checkpoint": "opc_sft-c1897cbd",
+        "have": "plain sampled bench match 0.55",
+        "missing": "an always-score bench and a rating",
+        "cost": "one bench arm + one ladder run (~40-60 min)"
+      },
+      {
+        "checkpoint": "abc_sft-e6c79e15",
+        "have": "plain sampled bench match 0.54",
+        "missing": "an always-score bench and a rating",
+        "cost": "one bench arm + one ladder run (~40-60 min)"
+      },
+      {
+        "checkpoint": "cmsh_sft-3a2c36f1",
+        "have": "plain sampled bench match 0.52",
+        "missing": "an always-score bench and a rating",
+        "cost": "one bench arm + one ladder run (~40-60 min)"
+      },
+      {
+        "checkpoint": "abd24_sft-3743ecdf",
+        "have": "plain sampled bench match 0.52",
+        "missing": "an always-score bench and a rating",
+        "cost": "one bench arm + one ladder run (~40-60 min)"
+      },
+      {
+        "checkpoint": "egmix_sft-56cb1ed1",
+        "have": "plain sampled bench match 0.50",
+        "missing": "an always-score bench and a rating",
+        "cost": "one bench arm + one ladder run (~40-60 min)"
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "checkpoint": "commscale5_sft-3e25da17",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:commscale5_sft-3e25da17.metrics.elo_ladder replaced by 6-rung runs/elo_commscale5_sft-3e25da17.bench.jsonl@2026-08-02T20:13:52Z"
+    },
+    {
+      "checkpoint": "commscale5_sft-3e25da17",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:commscale5_sft-3e25da17.metrics.elo_ladder_hang replaced by 6-rung runs/elo_commscale5_sft-3e25da17_hang.bench.jsonl@2026-08-03T01:07:49Z"
+    },
+    {
+      "checkpoint": "commscale_sft-bf6c5d9c",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:commscale_sft-bf6c5d9c.metrics.elo_ladder replaced by 6-rung runs/elo_commscale_sft-bf6c5d9c.bench.jsonl@2026-07-29T00:54:48Z"
+    },
+    {
+      "checkpoint": "convrl_rl-ad076a14",
+      "kind": "rating superseded",
+      "reason": "1-rung registry:convrl_rl-ad076a14.metrics.elo_ladder replaced by 1-rung runs/elo_convrl_rl-ad076a14_guards.bench.jsonl@2026-08-03T12:32:54Z"
+    },
+    {
+      "checkpoint": "eg30_sft-ccbf713a",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:eg30_sft-ccbf713a.metrics.elo_ladder replaced by 6-rung runs/elo_eg30_sft-ccbf713a.bench.jsonl@2026-08-03T00:16:42Z"
+    },
+    {
+      "checkpoint": "mixf_sft-b6b6e54f",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:mixf_sft-b6b6e54f.metrics.elo_ladder replaced by 6-rung runs/elo_mixf_sft-b6b6e54f.bench.jsonl@2026-07-28T11:42:25Z"
+    },
+    {
+      "checkpoint": "rl-03569907",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:rl-03569907.metrics.elo_ladder replaced by 6-rung runs/elo_rl-03569907.bench.jsonl@2026-07-28T08:59:34Z"
+    },
+    {
+      "checkpoint": "scale30m_sft-1a6511f0",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:scale30m_sft-1a6511f0.metrics.elo_ladder replaced by 6-rung runs/elo_scale30m_sft-1a6511f0.bench.jsonl@2026-07-24T23:31:07Z"
+    },
+    {
+      "checkpoint": "scale30m_sft-1a6511f0",
+      "kind": "rating superseded",
+      "reason": "4-rung runs/elo_scale30m_sft-1a6511f0.bench.jsonl@2026-07-24T20:26:23Z kept out; 6-rung runs/elo_scale30m_sft-1a6511f0.bench.jsonl@2026-07-24T23:31:07Z is more complete"
+    },
+    {
+      "checkpoint": "scale30m_sft-9af9e813",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:scale30m_sft-9af9e813.metrics.elo_ladder replaced by 6-rung runs/elo_scale30m_sft-9af9e813.bench.jsonl@2026-07-25T00:50:35Z"
+    },
+    {
+      "checkpoint": "scale30m_sft-9af9e813",
+      "kind": "rating superseded",
+      "reason": "4-rung runs/elo_scale30m_sft-9af9e813.bench.jsonl@2026-07-24T19:16:47Z kept out; 6-rung runs/elo_scale30m_sft-9af9e813.bench.jsonl@2026-07-25T00:50:35Z is more complete"
+    },
+    {
+      "checkpoint": "scale_sft-07822463",
+      "kind": "rating superseded",
+      "reason": "4-rung registry:scale_sft-07822463.metrics.elo_ladder replaced by 4-rung runs/elo_scale_sft-07822463.bench.jsonl@2026-07-23T20:33:25Z"
+    },
+    {
+      "checkpoint": "vote11_rl-da33bc09",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:vote11_rl-da33bc09.metrics.elo_ladder replaced by 6-rung runs/elo_vote11_rl-da33bc09.bench.jsonl@2026-07-25T04:57:27Z"
+    },
+    {
+      "checkpoint": "vote13_rl-70d59c16",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:vote13_rl-70d59c16.metrics.elo_ladder replaced by 6-rung runs/elo_vote13_rl-70d59c16.bench.jsonl@2026-07-28T16:30:12Z"
+    },
+    {
+      "checkpoint": "vote14_rl-fbf46f59",
+      "kind": "rating superseded",
+      "reason": "6-rung registry:vote14_rl-fbf46f59.metrics.elo_ladder replaced by 6-rung runs/elo_vote14_rl-fbf46f59.bench.jsonl@2026-07-29T08:39:25Z"
+    },
+    {
+      "checkpoint": "vote8_rl-c2055fdf",
+      "kind": "rating superseded",
+      "reason": "4-rung registry:vote8_rl-c2055fdf.metrics.elo_ladder replaced by 4-rung runs/elo_vote8_rl-c2055fdf.bench.jsonl@2026-07-23T22:21:25Z"
+    },
+    {
+      "checkpoint": "rl-fc3dca2a",
+      "kind": "bench excluded",
+      "reason": "wide_bench/greedy: byte-identical to `vote8_rl-c2055fdf`'s bench (runs/widebench_vote8_rl-c2055fdf.bench.jsonl@2026-07-20T10:12:03Z) and has no run artifact of its own -- a copied annotation, not a measurement of these weights"
+    },
+    {
+      "checkpoint": "rl-fc3dca2a",
+      "kind": "bench excluded",
+      "reason": "wide_bench/sampled: byte-identical to `vote8_rl-c2055fdf`'s bench (runs/widebench_vote8_rl-c2055fdf.bench.jsonl@2026-07-20T10:12:03Z) and has no run artifact of its own -- a copied annotation, not a measurement of these weights"
+    },
+    {
+      "checkpoint": "ab3_sft-1c2e98f3",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "abc_sft-e6c79e15",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "abd16_sft-a2715bc9",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "abd24_sft-3743ecdf",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "abm_sft-2f132e5f",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "abo_sft-391afed1",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "abs_sft-a95710fe",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "abt_sft-e7053704",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "abv_sft-f060a9ce",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "blun_sft-73e72512",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "cmfr_sft-e0fe465d",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "cmr4_sft-47a902e6",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "cmsh_sft-3a2c36f1",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "commscale5_sft-3e25da17",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (rated: argmax)"
+    },
+    {
+      "checkpoint": "commscale_sft-bf6c5d9c",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (rated: argmax)"
+    },
+    {
+      "checkpoint": "eg30_sft-ccbf713a",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (rated: argmax)"
+    },
+    {
+      "checkpoint": "eg45_sft-d4f52aea",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "eg60_sft-997a269b",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "egc_sft-bdb46f4e",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "egmix_sft-56cb1ed1",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "fw4b_sft-50f28e87",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "fw4b_sft-e781c4fc",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "mix_sft-35d76d5f",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "mixe_sft-9f150c7a",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "mixf2_sft-ac642915",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "mixf3_sft-7f114281",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "mixf_fw-381e94c3",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "msc_sft-95282575",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "msm_sft-47abc7eb",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "opc_sft-c1897cbd",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "opo_sft-2f09e801",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "prodmix_sft-20e2c055",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "prodv3_sft-c803d175",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "prodv3_sft-c803d175",
+      "kind": "unpaired bench",
+      "reason": "wide_bench_argmax/greedy plays argmax but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "r1z2_rl-02c52e9b",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "r1z2_rl-5afefd2b",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "r1z_rl-096a92c5",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "r1z_rl-5db6530b",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "r1z_rl-8911a9c2",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "r1z_rl-975a6c7f",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "r1z_rl-f2ccf372",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "vote10_rl-f91f5d8d",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "vote11_rl-da33bc09",
+      "kind": "unpaired bench",
+      "reason": "wide_bench_rescue/greedy plays rescue but no ladder rated that policy (rated: vote)"
+    },
+    {
+      "checkpoint": "vote12_rl-aa1d5136",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "vote14_rl-fbf46f59",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (rated: argmax)"
+    },
+    {
+      "checkpoint": "vote7_rl-e2802b77",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "vote9_rl-f39c7cdd",
+      "kind": "unpaired bench",
+      "reason": "wide_bench/sampled plays vote but no ladder rated that policy (never rated)"
+    },
+    {
+      "checkpoint": "eg30_sft-ccbf713a",
+      "kind": "unpaired rating",
+      "reason": "rated 1383 under argmax but no same-policy wide bench exists"
+    },
+    {
+      "checkpoint": "rl-fc3dca2a",
+      "kind": "unpaired rating",
+      "reason": "rated 933 under vote but no same-policy wide bench exists"
+    },
+    {
+      "checkpoint": "scale_sft-07822463",
+      "kind": "unpaired rating",
+      "reason": "rated 643 under vote but no same-policy wide bench exists"
+    }
+  ]
+}

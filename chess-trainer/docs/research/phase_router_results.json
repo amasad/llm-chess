@@ -1,0 +1,1457 @@
+{
+  "pool_report": {
+    "rows_per_pool": 250000,
+    "general_offset": 41320000,
+    "scanned_rows": 7274377,
+    "scan_end_row": 48594377,
+    "natural_phase_shares": {
+      "opening": 0.0344,
+      "middlegame": 0.6725,
+      "endgame": 0.2931
+    },
+    "phase_boundaries": {
+      "opening_max_ply": 20,
+      "opening_min_non_pawn_material": 52,
+      "opening_min_men": 28,
+      "endgame_max_non_pawn_material": 20,
+      "endgame_max_men": 12
+    },
+    "realistic_counters": true,
+    "scan_minutes": 6.4,
+    "note": "All three pools come from ONE source (the general Lichess-eval cache tail), filtered by game_phase.phase_of_fen on the resampled counters -- not Syzygy for the endgame arm -- so the arms differ only in phase, not in provenance. New high-water mark for future lineages: 48,594,377."
+  },
+  "corpus_report": {
+    "rows_per_specialist": 250000,
+    "rows_generalist": 750000,
+    "arms": {
+      "op": {
+        "arm": "op",
+        "phase": "opening",
+        "rows": 250000,
+        "pool_rows_per_phase": 250000,
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v5",
+          "cot_rows": 20000,
+          "cot_fraction": 0.08,
+          "total_rows": 250000,
+          "opted_out": false,
+          "budget_rows": 20000,
+          "budget_fraction": 0.08,
+          "unique_supply_rows": 162687,
+          "requested_fill": "repeat",
+          "max_repeats": 4,
+          "fill_strategy": "unique",
+          "unique_cot_rows": 20000,
+          "repeats": 1,
+          "repeat_capped": false,
+          "pad_key": null,
+          "pad_rows": 0,
+          "shortfall_rows": 0,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "general_offset": 41320000,
+        "shuffle_seed": 441,
+        "source_pools": [
+          "opening"
+        ]
+      },
+      "mg": {
+        "arm": "mg",
+        "phase": "middlegame",
+        "rows": 250000,
+        "pool_rows_per_phase": 250000,
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v5",
+          "cot_rows": 20000,
+          "cot_fraction": 0.08,
+          "total_rows": 250000,
+          "opted_out": false,
+          "budget_rows": 20000,
+          "budget_fraction": 0.08,
+          "unique_supply_rows": 162687,
+          "requested_fill": "repeat",
+          "max_repeats": 4,
+          "fill_strategy": "unique",
+          "unique_cot_rows": 20000,
+          "repeats": 1,
+          "repeat_capped": false,
+          "pad_key": null,
+          "pad_rows": 0,
+          "shortfall_rows": 0,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "general_offset": 41320000,
+        "shuffle_seed": 441,
+        "source_pools": [
+          "middlegame"
+        ]
+      },
+      "eg": {
+        "arm": "eg",
+        "phase": "endgame",
+        "rows": 250000,
+        "pool_rows_per_phase": 250000,
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v5",
+          "cot_rows": 20000,
+          "cot_fraction": 0.08,
+          "total_rows": 250000,
+          "opted_out": false,
+          "budget_rows": 20000,
+          "budget_fraction": 0.08,
+          "unique_supply_rows": 162687,
+          "requested_fill": "repeat",
+          "max_repeats": 4,
+          "fill_strategy": "unique",
+          "unique_cot_rows": 20000,
+          "repeats": 1,
+          "repeat_capped": false,
+          "pad_key": null,
+          "pad_rows": 0,
+          "shortfall_rows": 0,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "general_offset": 41320000,
+        "shuffle_seed": 441,
+        "source_pools": [
+          "endgame"
+        ]
+      },
+      "gen": {
+        "arm": "gen",
+        "phase": "general",
+        "rows": 750000,
+        "pool_rows_per_phase": 250000,
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v5",
+          "cot_rows": 60000,
+          "cot_fraction": 0.08,
+          "total_rows": 750000,
+          "opted_out": false,
+          "budget_rows": 60000,
+          "budget_fraction": 0.08,
+          "unique_supply_rows": 162687,
+          "requested_fill": "repeat",
+          "max_repeats": 4,
+          "fill_strategy": "unique",
+          "unique_cot_rows": 60000,
+          "repeats": 1,
+          "repeat_capped": false,
+          "pad_key": null,
+          "pad_rows": 0,
+          "shortfall_rows": 0,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "general_offset": 41320000,
+        "shuffle_seed": 441,
+        "source_pools": [
+          "opening",
+          "middlegame",
+          "endgame"
+        ]
+      }
+    },
+    "steps": {
+      "op": 1954,
+      "mg": 1954,
+      "eg": 1954,
+      "gen": 5860
+    },
+    "control": "gen trains on the union of the three specialist pools (3x a specialist's budget), so specialists and generalist see exactly the same rows in total -- the comparison isolates capacity allocation, not data volume"
+  },
+  "parent_id": "commscale5_sft-3e25da17",
+  "arms": {
+    "op": {
+      "checkpoint_id": "phop_sft-0935aef9",
+      "sampler_path": "tinker://sample-3d3e97c6a49b:train:0/sampler_weights/chess-sft-sampler-681e1347",
+      "phase": "opening",
+      "rows": 250000,
+      "wide_bench": {
+        "games": 40,
+        "vs_stockfish_skill": 0,
+        "sampler_path": "tinker://sample-3d3e97c6a49b:train:0/sampler_weights/chess-sft-sampler-681e1347",
+        "checkpoint_id": "phop_sft-0935aef9",
+        "source": "wide_bench",
+        "greedy": {
+          "completion_rate": 0.725,
+          "match_score": 0.375,
+          "avg_game_plies": 114.7,
+          "games": 40,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 87.0,
+          "scored_moves": 2293,
+          "blunder_rate": 0.1557,
+          "severe_blunder_rate": 0.0532,
+          "reached_winning": 25,
+          "won_from_winning": 11,
+          "conversion_rate": 0.44,
+          "mate_in_one_offered": 21,
+          "mate_in_one_played": 11,
+          "mate_conversion_rate": 0.5238
+        },
+        "sampled": {
+          "completion_rate": 0.975,
+          "match_score": 0.6375,
+          "avg_game_plies": 125.4,
+          "games": 40,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 94.0,
+          "scored_moves": 2511,
+          "blunder_rate": 0.188,
+          "severe_blunder_rate": 0.0581,
+          "reached_winning": 30,
+          "won_from_winning": 18,
+          "conversion_rate": 0.6,
+          "mate_in_one_offered": 34,
+          "mate_in_one_played": 20,
+          "mate_conversion_rate": 0.5882
+        },
+        "greedy_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_phop_sft-0935aef9.greedy.json.games.archive.jsonl",
+        "sampled_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_phop_sft-0935aef9.greedy.json.sampled.games.archive.jsonl"
+      },
+      "phase_splits": {
+        "greedy": {
+          "opening": {
+            "scored_moves": 381,
+            "blunders": 17,
+            "severe_blunders": 3,
+            "blunder_rate": 0.0446,
+            "severe_blunder_rate": 0.0079,
+            "mean_cp_loss": 21.1
+          },
+          "middlegame": {
+            "scored_moves": 851,
+            "blunders": 202,
+            "severe_blunders": 75,
+            "blunder_rate": 0.2374,
+            "severe_blunder_rate": 0.0881,
+            "mean_cp_loss": 284.9
+          },
+          "endgame": {
+            "scored_moves": 1061,
+            "blunders": 138,
+            "severe_blunders": 44,
+            "blunder_rate": 0.1301,
+            "severe_blunder_rate": 0.0415,
+            "mean_cp_loss": 293.2
+          },
+          "_meta": {
+            "games_with_records": 40,
+            "games_without_records": 0,
+            "boundaries": {
+              "opening_max_ply": 20,
+              "opening_min_non_pawn_material": 52,
+              "opening_min_men": 28,
+              "endgame_max_non_pawn_material": 20,
+              "endgame_max_men": 12
+            }
+          }
+        },
+        "sampled": {
+          "opening": {
+            "scored_moves": 389,
+            "blunders": 14,
+            "severe_blunders": 1,
+            "blunder_rate": 0.036,
+            "severe_blunder_rate": 0.0026,
+            "mean_cp_loss": 19.7
+          },
+          "middlegame": {
+            "scored_moves": 1082,
+            "blunders": 286,
+            "severe_blunders": 84,
+            "blunder_rate": 0.2643,
+            "severe_blunder_rate": 0.0776,
+            "mean_cp_loss": 261.7
+          },
+          "endgame": {
+            "scored_moves": 1040,
+            "blunders": 172,
+            "severe_blunders": 61,
+            "blunder_rate": 0.1654,
+            "severe_blunder_rate": 0.0587,
+            "mean_cp_loss": 412.9
+          },
+          "_meta": {
+            "games_with_records": 40,
+            "games_without_records": 0,
+            "boundaries": {
+              "opening_max_ply": 20,
+              "opening_min_non_pawn_material": 52,
+              "opening_min_men": 28,
+              "endgame_max_non_pawn_material": 20,
+              "endgame_max_men": 12
+            }
+          }
+        }
+      },
+      "handoff": {
+        "window_plies": 2,
+        "games_with_handoff": 39,
+        "handoffs": 73,
+        "near": {
+          "scored_moves": 180,
+          "blunders": 35,
+          "severe_blunders": 12,
+          "blunder_rate": 0.1944,
+          "severe_blunder_rate": 0.0667,
+          "mean_cp_loss": 314.9
+        },
+        "far": {
+          "scored_moves": 2103,
+          "blunders": 321,
+          "severe_blunders": 109,
+          "blunder_rate": 0.1526,
+          "severe_blunder_rate": 0.0518,
+          "mean_cp_loss": 239.7
+        },
+        "no_handoff_games": {
+          "scored_moves": 10,
+          "blunders": 1,
+          "severe_blunders": 1,
+          "blunder_rate": 0.1,
+          "severe_blunder_rate": 0.1,
+          "mean_cp_loss": 70.1
+        },
+        "by_distance": {
+          "-2": {
+            "scored_moves": 35,
+            "blunders": 10,
+            "severe_blunders": 4,
+            "blunder_rate": 0.2857,
+            "severe_blunder_rate": 0.1143,
+            "mean_cp_loss": 338.2
+          },
+          "-1": {
+            "scored_moves": 35,
+            "blunders": 6,
+            "severe_blunders": 1,
+            "blunder_rate": 0.1714,
+            "severe_blunder_rate": 0.0286,
+            "mean_cp_loss": 46.9
+          },
+          "0": {
+            "scored_moves": 37,
+            "blunders": 6,
+            "severe_blunders": 2,
+            "blunder_rate": 0.1622,
+            "severe_blunder_rate": 0.0541,
+            "mean_cp_loss": 306.2
+          },
+          "1": {
+            "scored_moves": 36,
+            "blunders": 8,
+            "severe_blunders": 4,
+            "blunder_rate": 0.2222,
+            "severe_blunder_rate": 0.1111,
+            "mean_cp_loss": 826.5
+          },
+          "2": {
+            "scored_moves": 37,
+            "blunders": 5,
+            "severe_blunders": 1,
+            "blunder_rate": 0.1351,
+            "severe_blunder_rate": 0.027,
+            "mean_cp_loss": 57.5
+          }
+        },
+        "near_minus_far": 0.0418,
+        "noise_band": 0.0563,
+        "clusters_at_handoff": false
+      }
+    },
+    "mg": {
+      "checkpoint_id": "phmg_sft-f277df7d",
+      "sampler_path": "tinker://sample-c6bdecc0670d:train:0/sampler_weights/chess-sft-sampler-eef68d26",
+      "phase": "middlegame",
+      "rows": 250000,
+      "wide_bench": {
+        "games": 40,
+        "vs_stockfish_skill": 0,
+        "sampler_path": "tinker://sample-c6bdecc0670d:train:0/sampler_weights/chess-sft-sampler-eef68d26",
+        "checkpoint_id": "phmg_sft-f277df7d",
+        "source": "wide_bench",
+        "greedy": {
+          "completion_rate": 0.7,
+          "match_score": 0.4,
+          "avg_game_plies": 111.0,
+          "games": 40,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 91.0,
+          "scored_moves": 2220,
+          "blunder_rate": 0.1721,
+          "severe_blunder_rate": 0.0532,
+          "reached_winning": 20,
+          "won_from_winning": 13,
+          "conversion_rate": 0.65,
+          "mate_in_one_offered": 21,
+          "mate_in_one_played": 14,
+          "mate_conversion_rate": 0.6667
+        },
+        "sampled": {
+          "completion_rate": 0.975,
+          "match_score": 0.6,
+          "avg_game_plies": 115.6,
+          "games": 40,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 148.0,
+          "scored_moves": 2315,
+          "blunder_rate": 0.1637,
+          "severe_blunder_rate": 0.0505,
+          "reached_winning": 23,
+          "won_from_winning": 19,
+          "conversion_rate": 0.8261,
+          "mate_in_one_offered": 33,
+          "mate_in_one_played": 19,
+          "mate_conversion_rate": 0.5758
+        },
+        "greedy_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_phmg_sft-f277df7d.greedy.json.games.archive.jsonl",
+        "sampled_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_phmg_sft-f277df7d.greedy.json.sampled.games.archive.jsonl"
+      },
+      "phase_splits": {
+        "greedy": {
+          "opening": {
+            "scored_moves": 389,
+            "blunders": 21,
+            "severe_blunders": 4,
+            "blunder_rate": 0.054,
+            "severe_blunder_rate": 0.0103,
+            "mean_cp_loss": 23.8
+          },
+          "middlegame": {
+            "scored_moves": 905,
+            "blunders": 218,
+            "severe_blunders": 68,
+            "blunder_rate": 0.2409,
+            "severe_blunder_rate": 0.0751,
+            "mean_cp_loss": 187.4
+          },
+          "endgame": {
+            "scored_moves": 926,
+            "blunders": 143,
+            "severe_blunders": 46,
+            "blunder_rate": 0.1544,
+            "severe_blunder_rate": 0.0497,
+            "mean_cp_loss": 320.3
+          },
+          "_meta": {
+            "games_with_records": 40,
+            "games_without_records": 0,
+            "boundaries": {
+              "opening_max_ply": 20,
+              "opening_min_non_pawn_material": 52,
+              "opening_min_men": 28,
+              "endgame_max_non_pawn_material": 20,
+              "endgame_max_men": 12
+            }
+          }
+        },
+        "sampled": {
+          "opening": {
+            "scored_moves": 389,
+            "blunders": 24,
+            "severe_blunders": 3,
+            "blunder_rate": 0.0617,
+            "severe_blunder_rate": 0.0077,
+            "mean_cp_loss": 23.8
+          },
+          "middlegame": {
+            "scored_moves": 964,
+            "blunders": 246,
+            "severe_blunders": 84,
+            "blunder_rate": 0.2552,
+            "severe_blunder_rate": 0.0871,
+            "mean_cp_loss": 237.7
+          },
+          "endgame": {
+            "scored_moves": 962,
+            "blunders": 109,
+            "severe_blunders": 30,
+            "blunder_rate": 0.1133,
+            "severe_blunder_rate": 0.0312,
+            "mean_cp_loss": 219.9
+          },
+          "_meta": {
+            "games_with_records": 40,
+            "games_without_records": 0,
+            "boundaries": {
+              "opening_max_ply": 20,
+              "opening_min_non_pawn_material": 52,
+              "opening_min_men": 28,
+              "endgame_max_non_pawn_material": 20,
+              "endgame_max_men": 12
+            }
+          }
+        }
+      },
+      "handoff": {
+        "window_plies": 2,
+        "games_with_handoff": 40,
+        "handoffs": 70,
+        "near": {
+          "scored_moves": 164,
+          "blunders": 23,
+          "severe_blunders": 7,
+          "blunder_rate": 0.1402,
+          "severe_blunder_rate": 0.0427,
+          "mean_cp_loss": 51.2
+        },
+        "far": {
+          "scored_moves": 2056,
+          "blunders": 359,
+          "severe_blunders": 111,
+          "blunder_rate": 0.1746,
+          "severe_blunder_rate": 0.054,
+          "mean_cp_loss": 227.2
+        },
+        "no_handoff_games": {
+          "scored_moves": 0,
+          "blunders": 0,
+          "severe_blunders": 0,
+          "blunder_rate": null,
+          "severe_blunder_rate": null,
+          "mean_cp_loss": null
+        },
+        "by_distance": {
+          "-2": {
+            "scored_moves": 28,
+            "blunders": 9,
+            "severe_blunders": 2,
+            "blunder_rate": 0.3214,
+            "severe_blunder_rate": 0.0714,
+            "mean_cp_loss": 93.1
+          },
+          "-1": {
+            "scored_moves": 39,
+            "blunders": 5,
+            "severe_blunders": 2,
+            "blunder_rate": 0.1282,
+            "severe_blunder_rate": 0.0513,
+            "mean_cp_loss": 48.2
+          },
+          "0": {
+            "scored_moves": 30,
+            "blunders": 2,
+            "severe_blunders": 0,
+            "blunder_rate": 0.0667,
+            "severe_blunder_rate": 0.0,
+            "mean_cp_loss": 32.2
+          },
+          "1": {
+            "scored_moves": 38,
+            "blunders": 4,
+            "severe_blunders": 2,
+            "blunder_rate": 0.1053,
+            "severe_blunder_rate": 0.0526,
+            "mean_cp_loss": 46.3
+          },
+          "2": {
+            "scored_moves": 29,
+            "blunders": 3,
+            "severe_blunders": 1,
+            "blunder_rate": 0.1034,
+            "severe_blunder_rate": 0.0345,
+            "mean_cp_loss": 40.9
+          }
+        },
+        "near_minus_far": -0.0344,
+        "noise_band": 0.0613,
+        "clusters_at_handoff": false
+      }
+    },
+    "eg": {
+      "checkpoint_id": "pheg_sft-4cffc259",
+      "sampler_path": "tinker://sample-7659661b84ea:train:0/sampler_weights/chess-sft-sampler-4818d083",
+      "phase": "endgame",
+      "rows": 250000,
+      "wide_bench": {
+        "games": 40,
+        "vs_stockfish_skill": 0,
+        "sampler_path": "tinker://sample-7659661b84ea:train:0/sampler_weights/chess-sft-sampler-4818d083",
+        "checkpoint_id": "pheg_sft-4cffc259",
+        "source": "wide_bench",
+        "greedy": {
+          "completion_rate": 0.75,
+          "match_score": 0.325,
+          "avg_game_plies": 112.7,
+          "games": 40,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 72.0,
+          "scored_moves": 2252,
+          "blunder_rate": 0.1532,
+          "severe_blunder_rate": 0.0524,
+          "reached_winning": 22,
+          "won_from_winning": 7,
+          "conversion_rate": 0.3182,
+          "mate_in_one_offered": 21,
+          "mate_in_one_played": 10,
+          "mate_conversion_rate": 0.4762
+        },
+        "sampled": {
+          "completion_rate": 1.0,
+          "match_score": 0.55,
+          "avg_game_plies": 118.2,
+          "games": 40,
+          "fallback_move_rate": 0.0,
+          "scored_moves": 2367,
+          "blunder_rate": 0.1669,
+          "severe_blunder_rate": 0.0553,
+          "reached_winning": 22,
+          "won_from_winning": 15,
+          "conversion_rate": 0.6818,
+          "mate_in_one_offered": 25,
+          "mate_in_one_played": 16,
+          "mate_conversion_rate": 0.64
+        },
+        "greedy_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_pheg_sft-4cffc259.greedy.json.games.archive.jsonl",
+        "sampled_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_pheg_sft-4cffc259.greedy.json.sampled.games.archive.jsonl"
+      },
+      "phase_splits": {
+        "greedy": {
+          "opening": {
+            "scored_moves": 378,
+            "blunders": 16,
+            "severe_blunders": 8,
+            "blunder_rate": 0.0423,
+            "severe_blunder_rate": 0.0212,
+            "mean_cp_loss": 24.2
+          },
+          "middlegame": {
+            "scored_moves": 833,
+            "blunders": 214,
+            "severe_blunders": 74,
+            "blunder_rate": 0.2569,
+            "severe_blunder_rate": 0.0888,
+            "mean_cp_loss": 284.9
+          },
+          "endgame": {
+            "scored_moves": 1041,
+            "blunders": 115,
+            "severe_blunders": 36,
+            "blunder_rate": 0.1105,
+            "severe_blunder_rate": 0.0346,
+            "mean_cp_loss": 214.4
+          },
+          "_meta": {
+            "games_with_records": 40,
+            "games_without_records": 0,
+            "boundaries": {
+              "opening_max_ply": 20,
+              "opening_min_non_pawn_material": 52,
+              "opening_min_men": 28,
+              "endgame_max_non_pawn_material": 20,
+              "endgame_max_men": 12
+            }
+          }
+        },
+        "sampled": {
+          "opening": {
+            "scored_moves": 390,
+            "blunders": 27,
+            "severe_blunders": 4,
+            "blunder_rate": 0.0692,
+            "severe_blunder_rate": 0.0103,
+            "mean_cp_loss": 27.7
+          },
+          "middlegame": {
+            "scored_moves": 895,
+            "blunders": 230,
+            "severe_blunders": 72,
+            "blunder_rate": 0.257,
+            "severe_blunder_rate": 0.0804,
+            "mean_cp_loss": 252.9
+          },
+          "endgame": {
+            "scored_moves": 1082,
+            "blunders": 138,
+            "severe_blunders": 55,
+            "blunder_rate": 0.1275,
+            "severe_blunder_rate": 0.0508,
+            "mean_cp_loss": 280.6
+          },
+          "_meta": {
+            "games_with_records": 40,
+            "games_without_records": 0,
+            "boundaries": {
+              "opening_max_ply": 20,
+              "opening_min_non_pawn_material": 52,
+              "opening_min_men": 28,
+              "endgame_max_non_pawn_material": 20,
+              "endgame_max_men": 12
+            }
+          }
+        }
+      },
+      "handoff": {
+        "window_plies": 2,
+        "games_with_handoff": 40,
+        "handoffs": 68,
+        "near": {
+          "scored_moves": 175,
+          "blunders": 29,
+          "severe_blunders": 10,
+          "blunder_rate": 0.1657,
+          "severe_blunder_rate": 0.0571,
+          "mean_cp_loss": 171.1
+        },
+        "far": {
+          "scored_moves": 2077,
+          "blunders": 316,
+          "severe_blunders": 108,
+          "blunder_rate": 0.1521,
+          "severe_blunder_rate": 0.052,
+          "mean_cp_loss": 211.7
+        },
+        "no_handoff_games": {
+          "scored_moves": 0,
+          "blunders": 0,
+          "severe_blunders": 0,
+          "blunder_rate": null,
+          "severe_blunder_rate": null,
+          "mean_cp_loss": null
+        },
+        "by_distance": {
+          "-2": {
+            "scored_moves": 39,
+            "blunders": 10,
+            "severe_blunders": 5,
+            "blunder_rate": 0.2564,
+            "severe_blunder_rate": 0.1282,
+            "mean_cp_loss": 590.6
+          },
+          "-1": {
+            "scored_moves": 29,
+            "blunders": 1,
+            "severe_blunders": 1,
+            "blunder_rate": 0.0345,
+            "severe_blunder_rate": 0.0345,
+            "mean_cp_loss": 46.5
+          },
+          "0": {
+            "scored_moves": 39,
+            "blunders": 2,
+            "severe_blunders": 1,
+            "blunder_rate": 0.0513,
+            "severe_blunder_rate": 0.0256,
+            "mean_cp_loss": 25.2
+          },
+          "1": {
+            "scored_moves": 29,
+            "blunders": 7,
+            "severe_blunders": 0,
+            "blunder_rate": 0.2414,
+            "severe_blunder_rate": 0.0,
+            "mean_cp_loss": 59.4
+          },
+          "2": {
+            "scored_moves": 39,
+            "blunders": 9,
+            "severe_blunders": 3,
+            "blunder_rate": 0.2308,
+            "severe_blunder_rate": 0.0769,
+            "mean_cp_loss": 73.3
+          }
+        },
+        "near_minus_far": 0.0136,
+        "noise_band": 0.0567,
+        "clusters_at_handoff": false
+      }
+    },
+    "gen": {
+      "checkpoint_id": "phgn_sft-cb4e839a",
+      "sampler_path": "tinker://sample-a3e1e0f3b6b0:train:0/sampler_weights/chess-sft-sampler-552bdb9b",
+      "phase": "general",
+      "rows": 750000,
+      "wide_bench": {
+        "games": 40,
+        "vs_stockfish_skill": 0,
+        "sampler_path": "tinker://sample-a3e1e0f3b6b0:train:0/sampler_weights/chess-sft-sampler-552bdb9b",
+        "checkpoint_id": "phgn_sft-cb4e839a",
+        "source": "wide_bench",
+        "greedy": {
+          "completion_rate": 0.675,
+          "match_score": 0.275,
+          "avg_game_plies": 121.8,
+          "games": 40,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 70.0,
+          "scored_moves": 2432,
+          "blunder_rate": 0.1525,
+          "severe_blunder_rate": 0.0563,
+          "reached_winning": 23,
+          "won_from_winning": 6,
+          "conversion_rate": 0.2609,
+          "mate_in_one_offered": 24,
+          "mate_in_one_played": 7,
+          "mate_conversion_rate": 0.2917
+        },
+        "sampled": {
+          "completion_rate": 0.85,
+          "match_score": 0.45,
+          "avg_game_plies": 113.2,
+          "games": 40,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 71.5,
+          "scored_moves": 2261,
+          "blunder_rate": 0.1632,
+          "severe_blunder_rate": 0.0487,
+          "reached_winning": 26,
+          "won_from_winning": 13,
+          "conversion_rate": 0.5,
+          "mate_in_one_offered": 20,
+          "mate_in_one_played": 13,
+          "mate_conversion_rate": 0.65
+        },
+        "greedy_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_phgn_sft-cb4e839a.greedy.json.games.archive.jsonl",
+        "sampled_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_phgn_sft-cb4e839a.greedy.json.sampled.games.archive.jsonl"
+      },
+      "phase_splits": {
+        "greedy": {
+          "opening": {
+            "scored_moves": 374,
+            "blunders": 17,
+            "severe_blunders": 5,
+            "blunder_rate": 0.0455,
+            "severe_blunder_rate": 0.0134,
+            "mean_cp_loss": 25.9
+          },
+          "middlegame": {
+            "scored_moves": 830,
+            "blunders": 200,
+            "severe_blunders": 73,
+            "blunder_rate": 0.241,
+            "severe_blunder_rate": 0.088,
+            "mean_cp_loss": 281.4
+          },
+          "endgame": {
+            "scored_moves": 1228,
+            "blunders": 154,
+            "severe_blunders": 59,
+            "blunder_rate": 0.1254,
+            "severe_blunder_rate": 0.048,
+            "mean_cp_loss": 357.6
+          },
+          "_meta": {
+            "games_with_records": 40,
+            "games_without_records": 0,
+            "boundaries": {
+              "opening_max_ply": 20,
+              "opening_min_non_pawn_material": 52,
+              "opening_min_men": 28,
+              "endgame_max_non_pawn_material": 20,
+              "endgame_max_men": 12
+            }
+          }
+        },
+        "sampled": {
+          "opening": {
+            "scored_moves": 371,
+            "blunders": 11,
+            "severe_blunders": 1,
+            "blunder_rate": 0.0296,
+            "severe_blunder_rate": 0.0027,
+            "mean_cp_loss": 20.9
+          },
+          "middlegame": {
+            "scored_moves": 824,
+            "blunders": 202,
+            "severe_blunders": 61,
+            "blunder_rate": 0.2451,
+            "severe_blunder_rate": 0.074,
+            "mean_cp_loss": 221.9
+          },
+          "endgame": {
+            "scored_moves": 1066,
+            "blunders": 156,
+            "severe_blunders": 48,
+            "blunder_rate": 0.1463,
+            "severe_blunder_rate": 0.045,
+            "mean_cp_loss": 219.0
+          },
+          "_meta": {
+            "games_with_records": 40,
+            "games_without_records": 0,
+            "boundaries": {
+              "opening_max_ply": 20,
+              "opening_min_non_pawn_material": 52,
+              "opening_min_men": 28,
+              "endgame_max_non_pawn_material": 20,
+              "endgame_max_men": 12
+            }
+          }
+        }
+      },
+      "handoff": {
+        "window_plies": 2,
+        "games_with_handoff": 40,
+        "handoffs": 68,
+        "near": {
+          "scored_moves": 170,
+          "blunders": 35,
+          "severe_blunders": 14,
+          "blunder_rate": 0.2059,
+          "severe_blunder_rate": 0.0824,
+          "mean_cp_loss": 332.8
+        },
+        "far": {
+          "scored_moves": 2262,
+          "blunders": 336,
+          "severe_blunders": 123,
+          "blunder_rate": 0.1485,
+          "severe_blunder_rate": 0.0544,
+          "mean_cp_loss": 276.7
+        },
+        "no_handoff_games": {
+          "scored_moves": 0,
+          "blunders": 0,
+          "severe_blunders": 0,
+          "blunder_rate": null,
+          "severe_blunder_rate": null,
+          "mean_cp_loss": null
+        },
+        "by_distance": {
+          "-2": {
+            "scored_moves": 37,
+            "blunders": 13,
+            "severe_blunders": 7,
+            "blunder_rate": 0.3514,
+            "severe_blunder_rate": 0.1892,
+            "mean_cp_loss": 579.9
+          },
+          "-1": {
+            "scored_moves": 30,
+            "blunders": 6,
+            "severe_blunders": 1,
+            "blunder_rate": 0.2,
+            "severe_blunder_rate": 0.0333,
+            "mean_cp_loss": 354.5
+          },
+          "0": {
+            "scored_moves": 37,
+            "blunders": 8,
+            "severe_blunders": 2,
+            "blunder_rate": 0.2162,
+            "severe_blunder_rate": 0.0541,
+            "mean_cp_loss": 313.8
+          },
+          "1": {
+            "scored_moves": 31,
+            "blunders": 2,
+            "severe_blunders": 1,
+            "blunder_rate": 0.0645,
+            "severe_blunder_rate": 0.0323,
+            "mean_cp_loss": 51.2
+          },
+          "2": {
+            "scored_moves": 35,
+            "blunders": 6,
+            "severe_blunders": 3,
+            "blunder_rate": 0.1714,
+            "severe_blunder_rate": 0.0857,
+            "mean_cp_loss": 322.2
+          }
+        },
+        "near_minus_far": 0.0574,
+        "noise_band": 0.0572,
+        "clusters_at_handoff": true
+      },
+      "elo": {
+        "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw)",
+        "levels": [
+          {
+            "opponent": "sfmix-20",
+            "opponent_elo": 962,
+            "games": 30,
+            "wins": 30,
+            "draws": 0,
+            "losses": 0,
+            "score": 1.0,
+            "fallback_games": 0,
+            "fallback_fire_rate": 0.0,
+            "honest_completions": 30,
+            "avg_game_plies": 64.5
+          },
+          {
+            "opponent": "sfmix-10",
+            "opponent_elo": 1087,
+            "games": 30,
+            "wins": 30,
+            "draws": 0,
+            "losses": 0,
+            "score": 1.0,
+            "fallback_games": 0,
+            "fallback_fire_rate": 0.0,
+            "honest_completions": 30,
+            "avg_game_plies": 63.6
+          },
+          {
+            "opponent_elo": 1320,
+            "games": 30,
+            "wins": 14,
+            "draws": 5,
+            "losses": 11,
+            "score": 0.55,
+            "fallback_games": 0,
+            "fallback_fire_rate": 0.0,
+            "honest_completions": 30,
+            "avg_game_plies": 109.1
+          },
+          {
+            "opponent_elo": 1500,
+            "games": 30,
+            "wins": 12,
+            "draws": 3,
+            "losses": 15,
+            "score": 0.45,
+            "fallback_games": 0,
+            "fallback_fire_rate": 0.0,
+            "honest_completions": 30,
+            "avg_game_plies": 108.6
+          },
+          {
+            "opponent_elo": 1700,
+            "games": 30,
+            "wins": 3,
+            "draws": 3,
+            "losses": 24,
+            "score": 0.15,
+            "fallback_games": 0,
+            "fallback_fire_rate": 0.0,
+            "honest_completions": 30,
+            "avg_game_plies": 102.5
+          },
+          {
+            "opponent_elo": 1900,
+            "games": 30,
+            "wins": 3,
+            "draws": 3,
+            "losses": 24,
+            "score": 0.15,
+            "fallback_games": 0,
+            "fallback_fire_rate": 0.0,
+            "honest_completions": 30,
+            "avg_game_plies": 105.7
+          }
+        ],
+        "elo": {
+          "display": "1470 (95% CI 1403-1538)",
+          "elo": 1470,
+          "ci_low": 1403,
+          "ci_high": 1538
+        },
+        "weak_rungs": {
+          "sfmix-10": {
+            "elo": 1087.0,
+            "ci_low": 1026.0,
+            "ci_high": 1144.0,
+            "anchor": "1320",
+            "spec": {
+              "skill": 0,
+              "nodes": 16,
+              "p_random": 0.1
+            }
+          },
+          "sfmix-20": {
+            "elo": 962.0,
+            "ci_low": 910.0,
+            "ci_high": 1012.0,
+            "anchor": "sfmix-10",
+            "spec": {
+              "skill": 0,
+              "nodes": 16,
+              "p_random": 0.2
+            }
+          }
+        },
+        "sampler_path": "tinker://sample-a3e1e0f3b6b0:train:0/sampler_weights/chess-sft-sampler-552bdb9b",
+        "checkpoint_id": "phgn_sft-cb4e839a"
+      }
+    }
+  },
+  "router": {
+    "spec": {
+      "fallback": "phgn_sft-cb4e839a",
+      "specialists": {
+        "opening": "phop_sft-0935aef9",
+        "middlegame": "phmg_sft-f277df7d",
+        "endgame": "pheg_sft-4cffc259"
+      },
+      "routes": {
+        "opening": "phop_sft-0935aef9",
+        "middlegame": "phmg_sft-f277df7d",
+        "endgame": "pheg_sft-4cffc259"
+      }
+    },
+    "wide_bench": {
+      "games": 40,
+      "vs_stockfish_skill": 0,
+      "sampler_path": "phase-router:opening=phop_sft-0935aef9,middlegame=phmg_sft-f277df7d,endgame=pheg_sft-4cffc259,fallback=phgn_sft-cb4e839a",
+      "checkpoint_id": null,
+      "source": "wide_bench_router",
+      "greedy": {
+        "completion_rate": 0.7,
+        "match_score": 0.3625,
+        "avg_game_plies": 90.1,
+        "games": 40,
+        "fallback_move_rate": 0.0,
+        "median_forfeit_ply": 45.5,
+        "scored_moves": 1800,
+        "blunder_rate": 0.1711,
+        "severe_blunder_rate": 0.0556,
+        "reached_winning": 23,
+        "won_from_winning": 12,
+        "conversion_rate": 0.5217,
+        "mate_in_one_offered": 28,
+        "mate_in_one_played": 12,
+        "mate_conversion_rate": 0.4286
+      },
+      "sampled": {
+        "completion_rate": 0.95,
+        "match_score": 0.5,
+        "avg_game_plies": 122.0,
+        "games": 40,
+        "fallback_move_rate": 0.0,
+        "median_forfeit_ply": 91.0,
+        "scored_moves": 2442,
+        "blunder_rate": 0.1761,
+        "severe_blunder_rate": 0.0672,
+        "reached_winning": 23,
+        "won_from_winning": 14,
+        "conversion_rate": 0.6087,
+        "mate_in_one_offered": 38,
+        "mate_in_one_played": 14,
+        "mate_conversion_rate": 0.3684
+      },
+      "greedy_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_router_r778783ef.greedy.json.games.archive.jsonl",
+      "sampled_games_archive": "/home/runner/workspace/chess-trainer/artifacts/runs/widebench_router_r778783ef.greedy.json.sampled.games.archive.jsonl",
+      "routing": {
+        "spec": {
+          "fallback": "phgn_sft-cb4e839a",
+          "specialists": {
+            "opening": "phop_sft-0935aef9",
+            "middlegame": "phmg_sft-f277df7d",
+            "endgame": "pheg_sft-4cffc259"
+          },
+          "routes": {
+            "opening": "phop_sft-0935aef9",
+            "middlegame": "phmg_sft-f277df7d",
+            "endgame": "pheg_sft-4cffc259"
+          }
+        },
+        "plies_by_phase": {
+          "opening": 755,
+          "middlegame": 1769,
+          "endgame": 1732
+        },
+        "share_by_phase": {
+          "opening": 0.1774,
+          "middlegame": 0.4156,
+          "endgame": 0.407
+        },
+        "counts_note": "plies this process routed, pooled across every policy it ran (a bench half restored from cache contributes nothing) -- context for the phase mix, not a per-half measurement"
+      }
+    },
+    "phase_splits": {
+      "greedy": {
+        "opening": {
+          "scored_moves": 389,
+          "blunders": 18,
+          "severe_blunders": 3,
+          "blunder_rate": 0.0463,
+          "severe_blunder_rate": 0.0077,
+          "mean_cp_loss": 22.8
+        },
+        "middlegame": {
+          "scored_moves": 840,
+          "blunders": 221,
+          "severe_blunders": 69,
+          "blunder_rate": 0.2631,
+          "severe_blunder_rate": 0.0821,
+          "mean_cp_loss": 212.4
+        },
+        "endgame": {
+          "scored_moves": 571,
+          "blunders": 69,
+          "severe_blunders": 28,
+          "blunder_rate": 0.1208,
+          "severe_blunder_rate": 0.049,
+          "mean_cp_loss": 298.3
+        },
+        "_meta": {
+          "games_with_records": 40,
+          "games_without_records": 0,
+          "boundaries": {
+            "opening_max_ply": 20,
+            "opening_min_non_pawn_material": 52,
+            "opening_min_men": 28,
+            "endgame_max_non_pawn_material": 20,
+            "endgame_max_men": 12
+          }
+        }
+      },
+      "sampled": {
+        "opening": {
+          "scored_moves": 366,
+          "blunders": 23,
+          "severe_blunders": 3,
+          "blunder_rate": 0.0628,
+          "severe_blunder_rate": 0.0082,
+          "mean_cp_loss": 24.5
+        },
+        "middlegame": {
+          "scored_moves": 920,
+          "blunders": 216,
+          "severe_blunders": 76,
+          "blunder_rate": 0.2348,
+          "severe_blunder_rate": 0.0826,
+          "mean_cp_loss": 283.7
+        },
+        "endgame": {
+          "scored_moves": 1156,
+          "blunders": 191,
+          "severe_blunders": 85,
+          "blunder_rate": 0.1652,
+          "severe_blunder_rate": 0.0735,
+          "mean_cp_loss": 502.9
+        },
+        "_meta": {
+          "games_with_records": 40,
+          "games_without_records": 0,
+          "boundaries": {
+            "opening_max_ply": 20,
+            "opening_min_non_pawn_material": 52,
+            "opening_min_men": 28,
+            "endgame_max_non_pawn_material": 20,
+            "endgame_max_men": 12
+          }
+        }
+      }
+    },
+    "handoff": {
+      "window_plies": 2,
+      "games_with_handoff": 40,
+      "handoffs": 66,
+      "near": {
+        "scored_moves": 164,
+        "blunders": 22,
+        "severe_blunders": 8,
+        "blunder_rate": 0.1341,
+        "severe_blunder_rate": 0.0488,
+        "mean_cp_loss": 267.0
+      },
+      "far": {
+        "scored_moves": 1636,
+        "blunders": 286,
+        "severe_blunders": 92,
+        "blunder_rate": 0.1748,
+        "severe_blunder_rate": 0.0562,
+        "mean_cp_loss": 191.8
+      },
+      "no_handoff_games": {
+        "scored_moves": 0,
+        "blunders": 0,
+        "severe_blunders": 0,
+        "blunder_rate": null,
+        "severe_blunder_rate": null,
+        "mean_cp_loss": null
+      },
+      "by_distance": {
+        "-2": {
+          "scored_moves": 32,
+          "blunders": 6,
+          "severe_blunders": 2,
+          "blunder_rate": 0.1875,
+          "severe_blunder_rate": 0.0625,
+          "mean_cp_loss": 318.2
+        },
+        "-1": {
+          "scored_moves": 33,
+          "blunders": 2,
+          "severe_blunders": 0,
+          "blunder_rate": 0.0606,
+          "severe_blunder_rate": 0.0,
+          "mean_cp_loss": 25.2
+        },
+        "0": {
+          "scored_moves": 33,
+          "blunders": 3,
+          "severe_blunders": 1,
+          "blunder_rate": 0.0909,
+          "severe_blunder_rate": 0.0303,
+          "mean_cp_loss": 41.9
+        },
+        "1": {
+          "scored_moves": 33,
+          "blunders": 7,
+          "severe_blunders": 3,
+          "blunder_rate": 0.2121,
+          "severe_blunder_rate": 0.0909,
+          "mean_cp_loss": 636.2
+        },
+        "2": {
+          "scored_moves": 33,
+          "blunders": 4,
+          "severe_blunders": 2,
+          "blunder_rate": 0.1212,
+          "severe_blunder_rate": 0.0606,
+          "mean_cp_loss": 315.0
+        }
+      },
+      "near_minus_far": -0.0407,
+      "noise_band": 0.0617,
+      "clusters_at_handoff": false
+    },
+    "elo": {
+      "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw) + phase-router",
+      "levels": [
+        {
+          "opponent": "sfmix-20",
+          "opponent_elo": 962,
+          "games": 30,
+          "wins": 29,
+          "draws": 1,
+          "losses": 0,
+          "score": 0.9833,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 30,
+          "avg_game_plies": 67.2
+        },
+        {
+          "opponent": "sfmix-10",
+          "opponent_elo": 1087,
+          "games": 30,
+          "wins": 28,
+          "draws": 1,
+          "losses": 1,
+          "score": 0.95,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 30,
+          "avg_game_plies": 74.0
+        },
+        {
+          "opponent_elo": 1320,
+          "games": 30,
+          "wins": 16,
+          "draws": 5,
+          "losses": 9,
+          "score": 0.6167,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 30,
+          "avg_game_plies": 103.8
+        },
+        {
+          "opponent_elo": 1500,
+          "games": 30,
+          "wins": 6,
+          "draws": 5,
+          "losses": 19,
+          "score": 0.2833,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 30,
+          "avg_game_plies": 111.6
+        },
+        {
+          "opponent_elo": 1700,
+          "games": 30,
+          "wins": 8,
+          "draws": 2,
+          "losses": 20,
+          "score": 0.3,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 30,
+          "avg_game_plies": 106.1
+        },
+        {
+          "opponent_elo": 1900,
+          "games": 30,
+          "wins": 5,
+          "draws": 3,
+          "losses": 22,
+          "score": 0.2167,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 30,
+          "avg_game_plies": 116.7
+        }
+      ],
+      "elo": {
+        "display": "1481 (95% CI 1413-1549)",
+        "elo": 1481,
+        "ci_low": 1413,
+        "ci_high": 1549
+      },
+      "weak_rungs": {
+        "sfmix-10": {
+          "elo": 1087.0,
+          "ci_low": 1026.0,
+          "ci_high": 1144.0,
+          "anchor": "1320",
+          "spec": {
+            "skill": 0,
+            "nodes": 16,
+            "p_random": 0.1
+          }
+        },
+        "sfmix-20": {
+          "elo": 962.0,
+          "ci_low": 910.0,
+          "ci_high": 1012.0,
+          "anchor": "sfmix-10",
+          "spec": {
+            "skill": 0,
+            "nodes": 16,
+            "p_random": 0.2
+          }
+        }
+      },
+      "sampler_path": "phase-router:opening=phop_sft-0935aef9,middlegame=phmg_sft-f277df7d,endgame=pheg_sft-4cffc259,fallback=phgn_sft-cb4e839a",
+      "checkpoint_id": null,
+      "routing": {
+        "spec": {
+          "fallback": "phgn_sft-cb4e839a",
+          "specialists": {
+            "opening": "phop_sft-0935aef9",
+            "middlegame": "phmg_sft-f277df7d",
+            "endgame": "pheg_sft-4cffc259"
+          },
+          "routes": {
+            "opening": "phop_sft-0935aef9",
+            "middlegame": "phmg_sft-f277df7d",
+            "endgame": "pheg_sft-4cffc259"
+          }
+        },
+        "plies_by_phase": {
+          "opening": 1661,
+          "middlegame": 3923,
+          "endgame": 3110
+        },
+        "share_by_phase": {
+          "opening": 0.1911,
+          "middlegame": 0.4512,
+          "endgame": 0.3577
+        },
+        "counts_note": "plies this process routed, pooled across every policy it ran (a bench half restored from cache contributes nothing) -- context for the phase mix, not a per-half measurement"
+      }
+    }
+  },
+  "noise_threshold": 0.15811388300841897,
+  "outcome": "MATCH",
+  "headline": "routing does not move strength: the capacity trade is NOT what limits us, so the fraction sweeps should stop for a different reason than we assumed"
+}

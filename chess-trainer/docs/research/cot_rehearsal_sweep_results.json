@@ -1,0 +1,239 @@
+{
+  "arms": {
+    "anchor_f8_w1_interleave": {
+      "checkpoint_id": "lpctl_sft-8b5da9c6",
+      "cot": {
+        "avg_reason_chars": 774.6833333333333,
+        "best_move_rate": 0.3492063492063492,
+        "blunder_rate": 0.2222222222222222,
+        "greedy_format_ok_rate": 0.5666666666666667,
+        "greedy_format_rate": 0.5666666666666667,
+        "greedy_legal_rate": 0.525,
+        "grounded_claim_rate": null,
+        "grounded_claims": 0,
+        "mate_avoided_rate": 0.4666666666666667,
+        "mate_found_rate": null,
+        "mean_regret_cp": 883.2698412698413,
+        "median_regret_cp": 32,
+        "positions": 120,
+        "sampled_legal_rate": 0.9333333333333333,
+        "severe_blunder_rate": 0.1746031746031746,
+        "top3_rate": 0.5396825396825397
+      },
+      "guard": {
+        "detail": {
+          "cp_regret_worse": 686.832,
+          "format_rate_drop": 0.1,
+          "grounded_rate_drop": null,
+          "legal_rate_drop": 0.141667
+        },
+        "ok": false
+      },
+      "recipe": {
+        "commentary_fraction": 0.08,
+        "commentary_weight": 1.0,
+        "name": "anchor_f8_w1_interleave",
+        "ordering": "interleaved",
+        "reused_from": "docs/research/legal_policy_results.json (task-297 control arm)"
+      },
+      "reused": true
+    },
+    "s25": {
+      "checkpoint_id": "csws25_sft-f4100e13",
+      "cot": {
+        "avg_reason_chars": 985.7,
+        "best_move_rate": 0.3118279569892473,
+        "blunder_rate": 0.20430107526881722,
+        "greedy_format_ok_rate": 0.775,
+        "greedy_format_rate": 0.775,
+        "greedy_legal_rate": 0.775,
+        "grounded_claim_rate": 0.7474402730375427,
+        "grounded_claims": 293,
+        "mate_avoided_rate": 0.7333333333333333,
+        "mate_found_rate": null,
+        "mean_regret_cp": 411.13978494623655,
+        "median_regret_cp": 32,
+        "positions": 120,
+        "sampled_legal_rate": 0.9916666666666667,
+        "severe_blunder_rate": 0.16129032258064516,
+        "top3_rate": 0.5376344086021505
+      },
+      "guard": {
+        "detail": {
+          "cp_regret_worse": 173.305,
+          "format_rate_drop": -0.133333,
+          "grounded_rate_drop": 0.244495,
+          "legal_rate_drop": -0.141667,
+          "paired": true,
+          "paired_positions": 59
+        },
+        "ok": false
+      },
+      "recipe": {
+        "commentary_fraction": 0.25,
+        "commentary_weight": 1.0,
+        "name": "s25",
+        "ordering": "interleaved"
+      }
+    },
+    "s50": {
+      "checkpoint_id": "csws50_sft-45f53cad",
+      "cot": {
+        "avg_reason_chars": 684.3333333333334,
+        "best_move_rate": 0.30097087378640774,
+        "blunder_rate": 0.1553398058252427,
+        "greedy_format_ok_rate": 0.8583333333333333,
+        "greedy_format_rate": 0.8583333333333333,
+        "greedy_legal_rate": 0.8583333333333333,
+        "grounded_claim_rate": 0.8118609406952966,
+        "grounded_claims": 489,
+        "mate_avoided_rate": 0.8,
+        "mate_found_rate": null,
+        "mean_regret_cp": 368.747572815534,
+        "median_regret_cp": 33,
+        "positions": 120,
+        "sampled_legal_rate": 0.975,
+        "severe_blunder_rate": 0.1262135922330097,
+        "top3_rate": 0.5533980582524272
+      },
+      "guard": {
+        "detail": {
+          "cp_regret_worse": 156.409,
+          "format_rate_drop": -0.216667,
+          "grounded_rate_drop": 0.180075,
+          "legal_rate_drop": -0.225,
+          "paired": true,
+          "paired_positions": 66
+        },
+        "ok": false
+      },
+      "recipe": {
+        "commentary_fraction": 0.5,
+        "commentary_weight": 1.0,
+        "name": "s50",
+        "ordering": "interleaved"
+      }
+    },
+    "tail": {
+      "checkpoint_id": "cswtail_sft-c4a75060",
+      "cot": {
+        "avg_reason_chars": 1201.175,
+        "best_move_rate": 0.3,
+        "blunder_rate": 0.25,
+        "greedy_format_ok_rate": 0.3416666666666667,
+        "greedy_format_rate": 0.3416666666666667,
+        "greedy_legal_rate": 0.3333333333333333,
+        "grounded_claim_rate": 0.8,
+        "grounded_claims": 5,
+        "mate_avoided_rate": 0.2,
+        "mate_found_rate": null,
+        "mean_regret_cp": 127.4,
+        "median_regret_cp": 36.5,
+        "positions": 120,
+        "sampled_legal_rate": 0.9416666666666667,
+        "severe_blunder_rate": 0.2,
+        "top3_rate": 0.475
+      },
+      "guard": {
+        "detail": {
+          "cp_regret_worse": -199.938,
+          "format_rate_drop": 0.3,
+          "grounded_rate_drop": 0.191935,
+          "legal_rate_drop": 0.3,
+          "paired": true,
+          "paired_positions": 32
+        },
+        "ok": false
+      },
+      "recipe": {
+        "commentary_fraction": 0.08,
+        "commentary_weight": 1.0,
+        "name": "tail",
+        "ordering": "tail"
+      }
+    },
+    "w4": {
+      "checkpoint_id": "csww4_sft-cf8ea09d",
+      "cot": {
+        "avg_reason_chars": 1414.075,
+        "best_move_rate": 0.5,
+        "blunder_rate": 0.0,
+        "greedy_format_ok_rate": 0.008333333333333333,
+        "greedy_format_rate": 0.008333333333333333,
+        "greedy_legal_rate": 0.016666666666666666,
+        "grounded_claim_rate": null,
+        "grounded_claims": 0,
+        "mate_avoided_rate": 0.0,
+        "mate_found_rate": null,
+        "mean_regret_cp": 28.5,
+        "median_regret_cp": 28.5,
+        "positions": 120,
+        "sampled_legal_rate": 0.9083333333333333,
+        "severe_blunder_rate": 0.0,
+        "top3_rate": 0.5
+      },
+      "guard": {
+        "detail": {
+          "cp_regret_worse": 57.0,
+          "format_rate_drop": 0.633333,
+          "grounded_rate_drop": null,
+          "legal_rate_drop": 0.616667,
+          "paired": true,
+          "paired_positions": 1
+        },
+        "ok": false
+      },
+      "recipe": {
+        "commentary_fraction": 0.08,
+        "commentary_weight": 4.0,
+        "name": "w4",
+        "ordering": "interleaved"
+      }
+    }
+  },
+  "budget": {
+    "logical_batch": 4,
+    "rank": 128,
+    "rows": 4096
+  },
+  "guard_thresholds": {
+    "grounded_pp": 0.1,
+    "legal_format_pp": 0.05,
+    "regret_cp": 25.0
+  },
+  "inputs": {
+    "commentary_key": "commentary_cot_cp15_all",
+    "rehearsal_key": "rehearsal_commscale_n1000_cp40"
+  },
+  "parent": {
+    "id": "commscale_sft-bf6c5d9c",
+    "sampler": "tinker://sample-040bcd14ea7b:train:0/sampler_weights/chess-sft-sampler-1e66eaff",
+    "state": "tinker://sample-040bcd14ea7b:train:0/weights/chess-sft-final"
+  },
+  "parent_cot": {
+    "avg_reason_chars": 1324.1583333333333,
+    "best_move_rate": 0.3684210526315789,
+    "blunder_rate": 0.11842105263157894,
+    "greedy_format_ok_rate": 0.6416666666666667,
+    "greedy_format_rate": 0.6416666666666667,
+    "greedy_legal_rate": 0.6333333333333333,
+    "grounded_claim_rate": 0.9919354838709677,
+    "grounded_claims": 124,
+    "mate_avoided_rate": 0.5333333333333333,
+    "mate_found_rate": null,
+    "mean_regret_cp": 201.3684210526316,
+    "median_regret_cp": 12.5,
+    "positions": 120,
+    "sampled_legal_rate": 0.975,
+    "severe_blunder_rate": 0.07894736842105263,
+    "top3_rate": 0.6052631578947368
+  },
+  "preference_order": [
+    "w4",
+    "tail",
+    "s25",
+    "s50"
+  ],
+  "task": 323,
+  "winner": null
+}

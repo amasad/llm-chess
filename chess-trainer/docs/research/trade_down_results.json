@@ -1,0 +1,176 @@
+{
+  "depth": 14,
+  "behind_threshold_pawns": 2,
+  "total_model_plies_graded": 1294,
+  "overall": {
+    "games": 32,
+    "results": {
+      "win": 18,
+      "draw": 3,
+      "loss": 11
+    },
+    "behind_plies": 392,
+    "capture_rate_while_behind": 0.176,
+    "sf_capture_rate_same_positions": 0.1352,
+    "cells": {
+      "behind_capture": {
+        "n": 69,
+        "mean_cp_loss": 331.9,
+        "median_cp_loss": 11,
+        "mean_winprob_loss": 0.0313,
+        "sf_best_is_capture_rate": 0.6087
+      },
+      "behind_quiet": {
+        "n": 323,
+        "mean_cp_loss": 552.0,
+        "median_cp_loss": 25,
+        "mean_winprob_loss": 0.0183,
+        "sf_best_is_capture_rate": 0.0341
+      },
+      "even_capture": {
+        "n": 106,
+        "mean_cp_loss": 54.3,
+        "median_cp_loss": 18.0,
+        "mean_winprob_loss": 0.0409,
+        "sf_best_is_capture_rate": 0.5943
+      },
+      "even_quiet": {
+        "n": 363,
+        "mean_cp_loss": 73.0,
+        "median_cp_loss": 9,
+        "mean_winprob_loss": 0.0364,
+        "sf_best_is_capture_rate": 0.0193
+      },
+      "ahead_capture": {
+        "n": 139,
+        "mean_cp_loss": 294.4,
+        "median_cp_loss": 1,
+        "mean_winprob_loss": 0.0127,
+        "sf_best_is_capture_rate": 0.4964
+      },
+      "ahead_quiet": {
+        "n": 294,
+        "mean_cp_loss": 464.4,
+        "median_cp_loss": 5.0,
+        "mean_winprob_loss": 0.016,
+        "sf_best_is_capture_rate": 0.0714
+      }
+    }
+  },
+  "per_rung": {
+    "sfmix-20": {
+      "games": 16,
+      "results": {
+        "win": 16,
+        "draw": 0,
+        "loss": 0
+      },
+      "behind_plies": 23,
+      "capture_rate_while_behind": 0.5217,
+      "sf_capture_rate_same_positions": 0.4348,
+      "cells": {
+        "behind_capture": {
+          "n": 12,
+          "mean_cp_loss": 1715.7,
+          "median_cp_loss": 10.0,
+          "mean_winprob_loss": 0.101,
+          "sf_best_is_capture_rate": 0.75
+        },
+        "behind_quiet": {
+          "n": 11,
+          "mean_cp_loss": 107,
+          "median_cp_loss": 56,
+          "mean_winprob_loss": 0.0395,
+          "sf_best_is_capture_rate": 0.0909
+        },
+        "even_capture": {
+          "n": 47,
+          "mean_cp_loss": 40.1,
+          "median_cp_loss": 14,
+          "mean_winprob_loss": 0.0297,
+          "sf_best_is_capture_rate": 0.7021
+        },
+        "even_quiet": {
+          "n": 127,
+          "mean_cp_loss": 31.3,
+          "median_cp_loss": 8,
+          "mean_winprob_loss": 0.0262,
+          "sf_best_is_capture_rate": 0.0236
+        },
+        "ahead_capture": {
+          "n": 100,
+          "mean_cp_loss": 375.6,
+          "median_cp_loss": 0.0,
+          "mean_winprob_loss": 0.0059,
+          "sf_best_is_capture_rate": 0.53
+        },
+        "ahead_quiet": {
+          "n": 166,
+          "mean_cp_loss": 575.4,
+          "median_cp_loss": 7.0,
+          "mean_winprob_loss": 0.0133,
+          "sf_best_is_capture_rate": 0.0964
+        }
+      }
+    },
+    "1500": {
+      "games": 16,
+      "results": {
+        "win": 2,
+        "draw": 3,
+        "loss": 11
+      },
+      "behind_plies": 369,
+      "capture_rate_while_behind": 0.1545,
+      "sf_capture_rate_same_positions": 0.1165,
+      "cells": {
+        "behind_capture": {
+          "n": 57,
+          "mean_cp_loss": 40.6,
+          "median_cp_loss": 12,
+          "mean_winprob_loss": 0.0166,
+          "sf_best_is_capture_rate": 0.5789
+        },
+        "behind_quiet": {
+          "n": 312,
+          "mean_cp_loss": 567.7,
+          "median_cp_loss": 25.0,
+          "mean_winprob_loss": 0.0176,
+          "sf_best_is_capture_rate": 0.0321
+        },
+        "even_capture": {
+          "n": 59,
+          "mean_cp_loss": 65.6,
+          "median_cp_loss": 19,
+          "mean_winprob_loss": 0.0498,
+          "sf_best_is_capture_rate": 0.5085
+        },
+        "even_quiet": {
+          "n": 236,
+          "mean_cp_loss": 95.4,
+          "median_cp_loss": 10.0,
+          "mean_winprob_loss": 0.0419,
+          "sf_best_is_capture_rate": 0.0169
+        },
+        "ahead_capture": {
+          "n": 39,
+          "mean_cp_loss": 86.0,
+          "median_cp_loss": 7,
+          "mean_winprob_loss": 0.0304,
+          "sf_best_is_capture_rate": 0.4103
+        },
+        "ahead_quiet": {
+          "n": 128,
+          "mean_cp_loss": 320.5,
+          "median_cp_loss": 4.0,
+          "mean_winprob_loss": 0.0195,
+          "sf_best_is_capture_rate": 0.0391
+        }
+      }
+    }
+  },
+  "checkpoint_id": "commscale_sft-bf6c5d9c",
+  "sampler_path": "tinker://sample-040bcd14ea7b:train:0/sampler_weights/chess-sft-sampler-1e66eaff",
+  "games_per_rung": 16,
+  "generated": "2026-07-29T22:29:16Z"
+}

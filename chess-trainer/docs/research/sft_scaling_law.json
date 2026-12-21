@@ -1,0 +1,1375 @@
+{
+  "generated_by": "scripts/sft_scaling_law.py",
+  "bench_harness": "20+ games per policy vs Stockfish skill 0 (greedy and shipped best-of-N legal majority vote)",
+  "selection_rule": "final-epoch checkpoints fitted; best-of-trajectory points shown as annotations only",
+  "fit_points": [
+    {
+      "id": "ab_rank_sft-22d171fa",
+      "stage": "ab_rank_sft",
+      "label": "SFT (60k Lichess-eval + 20k Syzygy, rank-128) greedy=0% sampled=15%",
+      "lane": "pure-scale",
+      "rows": 80000,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.0,
+      "sampled_completion": 0.15,
+      "greedy_match": 0.0,
+      "sampled_match": 0.0,
+      "greedy_blunder_rate": null,
+      "sampled_blunder_rate": null,
+      "flags": [
+        "25% endgame composition (others ~2%); smallest scale point"
+      ]
+    },
+    {
+      "id": "scale_sft-07822463",
+      "stage": "scale_sft",
+      "label": "Scale-SFT (1M Lichess-eval + 20k Syzygy, rank-128) greedy=25% sampled=50%",
+      "lane": "pure-scale",
+      "rows": 1020000,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.25,
+      "sampled_completion": 0.5,
+      "greedy_match": 0.0,
+      "sampled_match": 0.0,
+      "greedy_blunder_rate": null,
+      "sampled_blunder_rate": null,
+      "flags": []
+    },
+    {
+      "id": "scale2m_sft-addce69c",
+      "stage": "scale2m_sft",
+      "label": "SFT (2.0M Lichess-eval + 40k Syzygy, rank-128) greedy=10% sampled=70%",
+      "lane": "pure-scale",
+      "rows": 2040000,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.1,
+      "sampled_completion": 0.7,
+      "greedy_match": 0.0,
+      "sampled_match": 0.0,
+      "greedy_blunder_rate": null,
+      "sampled_blunder_rate": null,
+      "flags": []
+    },
+    {
+      "id": "scale10m_sft-2e7157aa",
+      "stage": "scale10m_sft",
+      "label": "SFT (10.0M Lichess-eval + 200k Syzygy, rank-128) greedy=20% sampled=80%",
+      "lane": "pure-scale",
+      "rows": 10200000,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.2,
+      "sampled_completion": 0.8,
+      "greedy_match": 0.0,
+      "sampled_match": 0.0,
+      "greedy_blunder_rate": null,
+      "sampled_blunder_rate": null,
+      "flags": []
+    },
+    {
+      "id": "scale30m_sft-1a6511f0",
+      "stage": "scale30m_sft",
+      "label": "SFT 30M cumulative final epoch (20+20: greedy=35% shipped-vote=80%)",
+      "lane": "pure-scale",
+      "rows": 30198229,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.35,
+      "sampled_completion": 0.8,
+      "greedy_match": 0.0,
+      "sampled_match": 0.1,
+      "greedy_blunder_rate": null,
+      "sampled_blunder_rate": null,
+      "flags": [
+        "warm-started from the 10M lineage; cumulative 21.5% endgame"
+      ]
+    }
+  ],
+  "best_trajectory_points": [
+    {
+      "id": "scale10m_sft-057113c7",
+      "stage": "scale10m_sft",
+      "label": "SFT 10M best-trajectory ckpt @ step 56,696/79,690 greedy=30% (1 draw) sampled=75%",
+      "lane": "pure-scale-best",
+      "rows": 10200000,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.3,
+      "sampled_completion": 0.75,
+      "greedy_match": 0.025,
+      "sampled_match": 0.0,
+      "greedy_blunder_rate": null,
+      "sampled_blunder_rate": null,
+      "flags": [
+        "best-of-trajectory selection (annotation only, not fitted)"
+      ]
+    },
+    {
+      "id": "scale30m_sft-9af9e813",
+      "stage": "scale30m_sft",
+      "label": "SFT 30M cumulative best trajectory @ step 147,712 (50+50: greedy=46% shipped-vote=68%)",
+      "lane": "pure-scale-best",
+      "rows": 30198229,
+      "games": 50,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.46,
+      "sampled_completion": 0.68,
+      "greedy_match": 0.13,
+      "sampled_match": 0.16,
+      "greedy_blunder_rate": null,
+      "sampled_blunder_rate": null,
+      "flags": [
+        "best-of-trajectory selection (annotation only, not fitted)",
+        "benched with 50 games (others use 20)"
+      ]
+    }
+  ],
+  "mix_points": [
+    {
+      "id": "mix_sft-35d76d5f",
+      "stage": "mix_sft",
+      "label": "SFT mixed-format (460k terse + 40k CoT, from scale30m_sft, rank-128) greedy=55% sampled=85%",
+      "lane": "mix-family",
+      "rows": 30698229,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.55,
+      "sampled_completion": 0.85,
+      "greedy_match": 0.275,
+      "sampled_match": 0.375,
+      "greedy_blunder_rate": null,
+      "sampled_blunder_rate": null,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ]
+    },
+    {
+      "id": "mixf2_sft-ac642915",
+      "stage": "mixf2_sft",
+      "label": "SFT mix w/ frontier CoT (180k terse + 12k gpt-5.6-luna traces, from mix_sft, rank-128) greedy=55% sampled=70% [GATE FAILED]",
+      "lane": "mix-family",
+      "rows": 30890312,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.55,
+      "sampled_completion": 0.7,
+      "greedy_match": 0.325,
+      "sampled_match": 0.3,
+      "greedy_blunder_rate": 0.1805,
+      "sampled_blunder_rate": 0.1844,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ]
+    },
+    {
+      "id": "mixf3_sft-7f114281",
+      "stage": "mixf3_sft",
+      "label": "SFT mix w/ frontier CoT (180k terse + 12k gpt-5.6-luna traces, from mix_sft, rank-128) greedy=55% sampled=90% [GATE FAILED]",
+      "lane": "mix-family",
+      "rows": 30890502,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.55,
+      "sampled_completion": 0.9,
+      "greedy_match": 0.125,
+      "sampled_match": 0.575,
+      "greedy_blunder_rate": 0.1963,
+      "sampled_blunder_rate": 0.1866,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ]
+    },
+    {
+      "id": "mixf_sft-b6b6e54f",
+      "stage": "mixf_sft",
+      "label": "SFT mix w/ frontier CoT (180k terse + 13k gpt-5.6-luna traces, from mix_sft, rank-128) greedy=50% sampled=90% [GATE FAILED]",
+      "lane": "mix-family",
+      "rows": 30891381,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.5,
+      "sampled_completion": 0.9,
+      "greedy_match": 0.125,
+      "sampled_match": 0.425,
+      "greedy_blunder_rate": 0.1533,
+      "sampled_blunder_rate": 0.1694,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ]
+    },
+    {
+      "id": "mixd_sft-897584fa",
+      "stage": "mixd_sft",
+      "label": "SFT deep-CoT coverage (180k terse + 20k late-ply CoT, from mix_sft, rank-128) greedy=65% sampled=85%",
+      "lane": "mix-family",
+      "rows": 30898229,
+      "games": 20,
+      "vs_stockfish_skill": 0,
+      "greedy_completion": 0.65,
+      "sampled_completion": 0.85,
+      "greedy_match": 0.35,
+      "sampled_match": 0.3,
+      "greedy_blunder_rate": null,
+      "sampled_blunder_rate": null,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "id": "cottest_sft-a6efdfde",
+      "stage": "cottest_sft",
+      "reason": "chain-of-thought format lane"
+    },
+    {
+      "id": "cot_sft-ea2db79f",
+      "stage": "cot_sft",
+      "reason": "chain-of-thought format lane (different output format)"
+    },
+    {
+      "id": "cot_sft-a42488b4",
+      "stage": "cot_sft",
+      "reason": "chain-of-thought format lane (different output format)"
+    },
+    {
+      "id": "cot_sft-59b3a649",
+      "stage": "cot_sft",
+      "reason": "chain-of-thought format lane (different output format)"
+    },
+    {
+      "id": "prod_div_sft-218932be",
+      "stage": "prod_div_sft",
+      "reason": "pre-scale-era 3k-position corpus (diversity-prior lane)"
+    },
+    {
+      "id": "cotf_sft-854972b3",
+      "stage": "cotf_sft",
+      "reason": "chain-of-thought format lane"
+    },
+    {
+      "id": "prod_div_sft-1cfa4940",
+      "stage": "prod_div_sft",
+      "reason": "pre-scale-era 3k-position corpus (diversity-prior lane)"
+    },
+    {
+      "id": "pub_sft-bf40fdff",
+      "stage": "pub_sft",
+      "reason": "rank-64 adapter (capacity-confounded with the rank-128 lane)"
+    },
+    {
+      "id": "sft-88c1514e",
+      "stage": "sft",
+      "reason": "mid-run export benched with 6 games / River ablation arms (no comparable bench)"
+    },
+    {
+      "id": "ab_data_sft-f5fe7c5a",
+      "stage": "ab_data_sft",
+      "reason": "rank-64 adapter (capacity-confounded with the rank-128 lane)"
+    },
+    {
+      "id": "eg15_sft-993f6d9e",
+      "stage": "eg15_sft",
+      "reason": "partial epoch (74%) + 15% endgame composition variant"
+    },
+    {
+      "id": "fw_sft-88716a20",
+      "stage": "fw_sft",
+      "reason": "provider speed benchmark (no bench metrics recorded)"
+    },
+    {
+      "id": "river_sft-785a7c02",
+      "stage": "river_sft",
+      "reason": "River provider ablation (rank-32 cap, different base)"
+    },
+    {
+      "id": "value_sft-ab8268cf",
+      "stage": "value_sft",
+      "reason": "value-distillation lane (not a move policy)"
+    },
+    {
+      "id": "spdtk_sft-c77250b5",
+      "stage": "spdtk_sft",
+      "reason": "provider speed benchmark (no bench metrics recorded)"
+    },
+    {
+      "id": "spdfw_sft-75880933",
+      "stage": "spdfw_sft",
+      "reason": "provider speed benchmark (no bench metrics recorded)"
+    },
+    {
+      "id": "spdrv_sft-a1357f9d",
+      "stage": "spdrv_sft",
+      "reason": "provider speed benchmark (no bench metrics recorded)"
+    },
+    {
+      "id": "value_sft-be0f2121",
+      "stage": "value_sft",
+      "reason": "value-distillation lane (not a move policy)"
+    },
+    {
+      "id": "fwb256_sft-c5139d34",
+      "stage": "fwb256_sft",
+      "reason": "batch-size speed benchmark (no bench metrics recorded)"
+    },
+    {
+      "id": "fwb1024_sft-17d2adf3",
+      "stage": "fwb1024_sft",
+      "reason": "batch-size speed benchmark (no bench metrics recorded)"
+    },
+    {
+      "id": "tkb256_sft-0723ad46",
+      "stage": "tkb256_sft",
+      "reason": "batch-size speed benchmark (no bench metrics recorded)"
+    },
+    {
+      "id": "sft-4b4a6895",
+      "stage": "sft",
+      "reason": "mid-run export benched with 6 games / River ablation arms (no comparable bench)"
+    },
+    {
+      "id": "sft-a194bf68",
+      "stage": "sft",
+      "reason": "mid-run export benched with 6 games / River ablation arms (no comparable bench)"
+    },
+    {
+      "id": "sft-550d31ed",
+      "stage": "sft",
+      "reason": "mid-run export benched with 6 games / River ablation arms (no comparable bench)"
+    },
+    {
+      "id": "sft-8301e58c",
+      "stage": "cot_sft",
+      "reason": "chain-of-thought format lane (different output format)"
+    },
+    {
+      "id": "dense_sft-4adb68ec",
+      "stage": "dense_sft",
+      "reason": "dense enumerate-and-score CoT lane"
+    },
+    {
+      "id": "dense_sft-d1bbcc77",
+      "stage": "dense_sft",
+      "reason": "dense enumerate-and-score CoT lane"
+    },
+    {
+      "id": "pick_sft-d1ea2fa1",
+      "stage": "pick_sft",
+      "reason": "shortlist-pick harness lane (different task)"
+    },
+    {
+      "id": "pick_sft-719760a3",
+      "stage": "pick_sft",
+      "reason": "shortlist-pick harness lane (different task)"
+    },
+    {
+      "id": "ctrab_norm_sft-3840e968",
+      "stage": "ctrab_norm_sft",
+      "reason": "FEN move-counter A/B arm (no registry bench metrics)"
+    },
+    {
+      "id": "ctrab_real_sft-980be79c",
+      "stage": "ctrab_real_sft",
+      "reason": "FEN move-counter A/B arm (no registry bench metrics)"
+    }
+  ],
+  "fits": {
+    "greedy_completion": {
+      "metric": "greedy_completion",
+      "fitted": true,
+      "n_points": 5,
+      "points": [
+        {
+          "rows": 80000,
+          "value": 0.0,
+          "games": 20
+        },
+        {
+          "rows": 1020000,
+          "value": 0.25,
+          "games": 20
+        },
+        {
+          "rows": 2040000,
+          "value": 0.1,
+          "games": 20
+        },
+        {
+          "rows": 10200000,
+          "value": 0.2,
+          "games": 20
+        },
+        {
+          "rows": 30198229,
+          "value": 0.35,
+          "games": 20
+        }
+      ],
+      "loglinear": {
+        "a": -0.5515830766204041,
+        "b_per_decade": 0.11258197335164181,
+        "r2": 0.8563013152176691
+      },
+      "saturating": {
+        "L": 0.4,
+        "m": 6.75,
+        "s": 0.55,
+        "r2": 0.8107961472357639,
+        "sse": 3.850079614629398
+      },
+      "band": {
+        "grid_log10_rows": [
+          3.6,
+          3.7,
+          3.8000000000000003,
+          3.9000000000000004,
+          4.0,
+          4.1,
+          4.2,
+          4.3,
+          4.4,
+          4.5,
+          4.6,
+          4.7,
+          4.800000000000001,
+          4.9,
+          5.0,
+          5.1,
+          5.2,
+          5.300000000000001,
+          5.4,
+          5.5,
+          5.6,
+          5.7,
+          5.800000000000001,
+          5.9,
+          6.0,
+          6.1,
+          6.2,
+          6.300000000000001,
+          6.4,
+          6.5,
+          6.6,
+          6.7,
+          6.800000000000001,
+          6.9,
+          7.0,
+          7.1,
+          7.2,
+          7.300000000000001,
+          7.4,
+          7.5,
+          7.6,
+          7.700000000000001,
+          7.800000000000001,
+          7.9,
+          8.0,
+          8.1,
+          8.200000000000001,
+          8.3,
+          8.4,
+          8.5,
+          8.6,
+          8.700000000000001,
+          8.8,
+          8.9,
+          9.0
+        ],
+        "lo": [
+          4.823083426404932e-11,
+          9.394083771541862e-11,
+          1.8297176742885417e-10,
+          3.5638033984163077e-10,
+          6.941341189733544e-10,
+          1.3519886506895299e-09,
+          2.633314310888582e-09,
+          5.128995896879347e-09,
+          9.989919801462013e-09,
+          1.9457706472753215e-08,
+          3.789843577086348e-08,
+          7.381606781257412e-08,
+          1.4377404665504362e-07,
+          2.800335237045849e-07,
+          5.454305187648705e-07,
+          1.0623524200146725e-06,
+          2.0691755394999446e-06,
+          4.0301868196494216e-06,
+          7.849668268604708e-06,
+          1.5288824098503797e-05,
+          2.9777645122422577e-05,
+          5.7995450713528704e-05,
+          0.00011294650502489534,
+          0.000219939661047479,
+          0.000365973519125923,
+          0.0006032198392354995,
+          0.0009940837252971893,
+          0.0016377244638283615,
+          0.002696780416112418,
+          0.004437106839524641,
+          0.007290862601655181,
+          0.011954082986758674,
+          0.01953076442352186,
+          0.03172785424251012,
+          0.051073652647906524,
+          0.081047045164243,
+          0.12584011832693623,
+          0.15354622915778968,
+          0.1698544248207779,
+          0.18165974616617567,
+          0.19172782354885531,
+          0.19931050973968734,
+          0.19964540908104159,
+          0.19974579674738374,
+          0.19996318561900733,
+          0.19999998844450362,
+          0.20228548893878376,
+          0.21028272377977125,
+          0.21715719761729832,
+          0.22299460966414517,
+          0.22790008069823536,
+          0.23198646409535906,
+          0.23536577428140806,
+          0.23814353170560834,
+          0.24041550696866007
+        ],
+        "hi": [
+          0.004105085597115116,
+          0.004606779223095157,
+          0.005305877938890426,
+          0.006109612624684965,
+          0.006990813070213492,
+          0.007719736872340773,
+          0.008752508374452187,
+          0.009969770658845608,
+          0.011355117610779633,
+          0.01319050383811035,
+          0.01495708659314999,
+          0.01691491326672651,
+          0.019490750738599228,
+          0.022648784668864604,
+          0.025911834744640965,
+          0.030396011012833082,
+          0.034912671191889795,
+          0.04172102270774114,
+          0.0536413149099529,
+          0.06784872624683667,
+          0.09624639024738199,
+          0.13134704973426065,
+          0.15827829453479125,
+          0.19676177531002964,
+          0.23318995835240733,
+          0.24138870108344723,
+          0.2455034475094771,
+          0.2642391233933649,
+          0.280825347951572,
+          0.2989657646095309,
+          0.3056304146289266,
+          0.32897636038350236,
+          0.34370482651326795,
+          0.34817295600725456,
+          0.3551109684241875,
+          0.37948596462018674,
+          0.41170542974684093,
+          0.4335178799010853,
+          0.4592006361422879,
+          0.5117410050410034,
+          0.5597478603216077,
+          0.6131808571452332,
+          0.6995698750572228,
+          0.7549149868676284,
+          0.7856110320303268,
+          0.7989263473520936,
+          0.8182721457574902,
+          0.841130895119085,
+          0.8686287904691933,
+          0.8919784386565807,
+          0.9002495108803148,
+          0.9168273035060779,
+          0.9308615796566533,
+          0.9426758241011313,
+          0.9525741268224334
+        ]
+      },
+      "extrapolation_100m": {
+        "value": 0.36263719811326717,
+        "ci95": {
+          "lo": 0.19996318561900733,
+          "hi": 0.7856110320303268
+        },
+        "delta_vs_30m_curve": 0.04648069993158199
+      }
+    },
+    "sampled_completion": {
+      "metric": "sampled_completion",
+      "fitted": true,
+      "n_points": 5,
+      "points": [
+        {
+          "rows": 80000,
+          "value": 0.15,
+          "games": 20
+        },
+        {
+          "rows": 1020000,
+          "value": 0.5,
+          "games": 20
+        },
+        {
+          "rows": 2040000,
+          "value": 0.7,
+          "games": 20
+        },
+        {
+          "rows": 10200000,
+          "value": 0.8,
+          "games": 20
+        },
+        {
+          "rows": 30198229,
+          "value": 0.8,
+          "games": 20
+        }
+      ],
+      "loglinear": {
+        "a": -1.127307229731782,
+        "b_per_decade": 0.26937715031657083,
+        "r2": 0.9298830613622843
+      },
+      "saturating": {
+        "L": 0.85,
+        "m": 5.7,
+        "s": 0.5,
+        "r2": 0.9882799034563767,
+        "sse": 0.5027066609473598
+      },
+      "band": {
+        "grid_log10_rows": [
+          3.6,
+          3.7,
+          3.8000000000000003,
+          3.9000000000000004,
+          4.0,
+          4.1,
+          4.2,
+          4.3,
+          4.4,
+          4.5,
+          4.6,
+          4.7,
+          4.800000000000001,
+          4.9,
+          5.0,
+          5.1,
+          5.2,
+          5.300000000000001,
+          5.4,
+          5.5,
+          5.6,
+          5.7,
+          5.800000000000001,
+          5.9,
+          6.0,
+          6.1,
+          6.2,
+          6.300000000000001,
+          6.4,
+          6.5,
+          6.6,
+          6.7,
+          6.800000000000001,
+          6.9,
+          7.0,
+          7.1,
+          7.2,
+          7.300000000000001,
+          7.4,
+          7.5,
+          7.6,
+          7.700000000000001,
+          7.800000000000001,
+          7.9,
+          8.0,
+          8.1,
+          8.200000000000001,
+          8.3,
+          8.4,
+          8.5,
+          8.6,
+          8.700000000000001,
+          8.8,
+          8.9,
+          9.0
+        ],
+        "lo": [
+          6.45079757801934e-08,
+          1.2564437074480703e-07,
+          2.447217815404989e-07,
+          4.766528063056765e-07,
+          9.283923723657371e-07,
+          1.808259438322847e-06,
+          3.5220009182977783e-06,
+          6.859892458977703e-06,
+          1.3361137478476099e-05,
+          2.6023530380431995e-05,
+          5.068535339986822e-05,
+          9.871566078898505e-05,
+          0.00019224937025514105,
+          0.0003743653805063473,
+          0.0007288409555205125,
+          0.001418363675833703,
+          0.002757961041250841,
+          0.005354280739427885,
+          0.010362982024556669,
+          0.01993954131769114,
+          0.03794069854205317,
+          0.0707197417656465,
+          0.12232921075830466,
+          0.2070848944548959,
+          0.3222814496724742,
+          0.425,
+          0.4853046073509466,
+          0.5383858565626409,
+          0.5697723323293495,
+          0.599468034476604,
+          0.6233744396638793,
+          0.6454439261745523,
+          0.6641443758629773,
+          0.6840092548980998,
+          0.6923091401585848,
+          0.7003243262470139,
+          0.7094788871295186,
+          0.7175207794238428,
+          0.7245625213821322,
+          0.7307111294438817,
+          0.7360666730904915,
+          0.7407214430455878,
+          0.7438780716351301,
+          0.7449803618067864,
+          0.7458852758254121,
+          0.7466277951292941,
+          0.747236820075423,
+          0.7477361877564688,
+          0.748145532632524,
+          0.7484531965820032,
+          0.7487099058035857,
+          0.7489240725206199,
+          0.7491027283313532,
+          0.7492517483068866,
+          0.7493760394776022
+        ],
+        "hi": [
+          0.0845293464173441,
+          0.09530906601232615,
+          0.10669059394565122,
+          0.11920292202211757,
+          0.13137120953080678,
+          0.14457775046587718,
+          0.15685486172036478,
+          0.1692560326533672,
+          0.18518017320078603,
+          0.20604925959609965,
+          0.22754561719281605,
+          0.24802041509791017,
+          0.2726981057009162,
+          0.298534395486081,
+          0.3257980228576368,
+          0.3590152692736454,
+          0.39298486893075274,
+          0.42707345400564944,
+          0.46606459896552144,
+          0.5056548797019796,
+          0.5414761753083255,
+          0.5702512788939978,
+          0.6071381079047093,
+          0.6473135646041077,
+          0.6837002420947063,
+          0.7294265948345852,
+          0.7652120842482676,
+          0.8175744761936442,
+          0.85731671414019,
+          0.8775680160175975,
+          0.8883416452223737,
+          0.8955420328960747,
+          0.9127925633430739,
+          0.9273967047217436,
+          0.932913100536013,
+          0.9399133498259924,
+          0.9491345013653194,
+          0.9496814173760569,
+          0.9499398111428377,
+          0.9499778568700505,
+          0.9562000022835389,
+          0.9626731126558706,
+          0.9682213690407698,
+          0.9734030064231343,
+          0.9781187290638694,
+          0.9820137900379085,
+          0.984958969948968,
+          0.9874280608262846,
+          0.9894961554867145,
+          0.9912270694007407,
+          0.9926748599857185,
+          0.9939401985084158,
+          0.995033198349943,
+          0.995929862284104,
+          0.9966651926925867
+        ]
+      },
+      "extrapolation_100m": {
+        "value": 0.8415409684131313,
+        "ci95": {
+          "lo": 0.7458852758254121,
+          "hi": 0.9781187290638694
+        },
+        "delta_vs_30m_curve": 0.015045210032581968
+      }
+    },
+    "greedy_match": {
+      "metric": "greedy_match",
+      "fitted": false,
+      "n_points": 5,
+      "points": [
+        {
+          "rows": 80000,
+          "value": 0.0,
+          "games": 20
+        },
+        {
+          "rows": 1020000,
+          "value": 0.0,
+          "games": 20
+        },
+        {
+          "rows": 2040000,
+          "value": 0.0,
+          "games": 20
+        },
+        {
+          "rows": 10200000,
+          "value": 0.0,
+          "games": 20
+        },
+        {
+          "rows": 30198229,
+          "value": 0.0,
+          "games": 20
+        }
+      ],
+      "loglinear": {
+        "a": 0.0,
+        "b_per_decade": 0.0,
+        "r2": null
+      },
+      "saturating": {
+        "L": 0.02,
+        "m": 10.5,
+        "s": 0.15,
+        "r2": null,
+        "sse": 2.60735624797383e-18
+      },
+      "band": {
+        "grid_log10_rows": [
+          3.6,
+          3.7,
+          3.8000000000000003,
+          3.9000000000000004,
+          4.0,
+          4.1,
+          4.2,
+          4.3,
+          4.4,
+          4.5,
+          4.6,
+          4.7,
+          4.800000000000001,
+          4.9,
+          5.0,
+          5.1,
+          5.2,
+          5.300000000000001,
+          5.4,
+          5.5,
+          5.6,
+          5.7,
+          5.800000000000001,
+          5.9,
+          6.0,
+          6.1,
+          6.2,
+          6.300000000000001,
+          6.4,
+          6.5,
+          6.6,
+          6.7,
+          6.800000000000001,
+          6.9,
+          7.0,
+          7.1,
+          7.2,
+          7.300000000000001,
+          7.4,
+          7.5,
+          7.6,
+          7.700000000000001,
+          7.800000000000001,
+          7.9,
+          8.0,
+          8.1,
+          8.200000000000001,
+          8.3,
+          8.4,
+          8.5,
+          8.6,
+          8.700000000000001,
+          8.8,
+          8.9,
+          9.0
+        ],
+        "lo": [
+          2.1061234715107473e-22,
+          4.10216838012575e-22,
+          7.989932996109079e-22,
+          1.5562264482267594e-21,
+          3.031115228800864e-21,
+          5.903806313494662e-21,
+          1.149904452858712e-20,
+          2.23970804679326e-20,
+          4.3623556047633314e-20,
+          8.496708510583178e-20,
+          1.654932840298179e-19,
+          3.22336902870808e-19,
+          6.27826558409606e-19,
+          1.2228391596925884e-18,
+          2.381765458067943e-18,
+          4.639045660487105e-18,
+          9.035627150937748e-18,
+          1.7598998584159402e-17,
+          3.42781686308402e-17,
+          6.676475590729975e-17,
+          1.3003998782335324e-16,
+          2.532833109818803e-16,
+          4.933285268304423e-16,
+          9.608727651309827e-16,
+          1.8715245937678597e-15,
+          3.645232159952352e-15,
+          7.099942765485241e-15,
+          1.3828800213870894e-14,
+          2.693482492348281e-14,
+          5.246187539324828e-14,
+          1.0218178056074409e-13,
+          1.9902293237277747e-13,
+          3.876437403293259e-13,
+          7.550269088273163e-13,
+          1.4705916121826302e-12,
+          2.864321343337974e-12,
+          5.578936184181623e-12,
+          1.0866283915929588e-11,
+          2.1164631071922875e-11,
+          4.122307236380407e-11,
+          8.029158116299764e-11,
+          1.5638664524626357e-10,
+          3.0459959025520807e-10,
+          5.932789822680025e-10,
+          1.1555496371190745e-09,
+          2.250703241101892e-09,
+          4.383770851462206e-09,
+          8.538417941869738e-09,
+          1.6630560553282673e-08,
+          3.2391883384461765e-08,
+          6.30906770810999e-08,
+          1.2288349204429523e-07,
+          2.3934296683385543e-07,
+          4.661711568280967e-07,
+          9.079573740486879e-07
+        ],
+        "hi": [
+          2.1061234715107473e-22,
+          4.10216838012575e-22,
+          7.989932996109079e-22,
+          1.5562264482267594e-21,
+          3.031115228800864e-21,
+          5.903806313494662e-21,
+          1.149904452858712e-20,
+          2.23970804679326e-20,
+          4.3623556047633314e-20,
+          8.496708510583178e-20,
+          1.654932840298179e-19,
+          3.22336902870808e-19,
+          6.27826558409606e-19,
+          1.2228391596925884e-18,
+          2.381765458067943e-18,
+          4.639045660487105e-18,
+          9.035627150937748e-18,
+          1.7598998584159402e-17,
+          3.42781686308402e-17,
+          6.676475590729975e-17,
+          1.3003998782335324e-16,
+          2.532833109818803e-16,
+          4.933285268304423e-16,
+          9.608727651309827e-16,
+          1.8715245937678597e-15,
+          3.645232159952352e-15,
+          7.099942765485241e-15,
+          1.3828800213870894e-14,
+          2.693482492348281e-14,
+          5.246187539324828e-14,
+          1.0218178056074409e-13,
+          1.9902293237277747e-13,
+          3.876437403293259e-13,
+          7.550269088273163e-13,
+          1.4705916121826302e-12,
+          2.864321343337974e-12,
+          5.578936184181623e-12,
+          1.0866283915929588e-11,
+          2.1164631071922875e-11,
+          4.122307236380407e-11,
+          8.029158116299764e-11,
+          1.5638664524626357e-10,
+          3.0459959025520807e-10,
+          5.932789822680025e-10,
+          1.1555496371190745e-09,
+          2.250703241101892e-09,
+          4.383770851462206e-09,
+          8.538417941869738e-09,
+          1.6630560553282673e-08,
+          3.2391883384461765e-08,
+          6.30906770810999e-08,
+          1.2288349204429523e-07,
+          2.3934296683385543e-07,
+          4.661711568280967e-07,
+          9.079573740486879e-07
+        ]
+      },
+      "extrapolation_100m": {
+        "value": 1.1555496371190745e-09,
+        "ci95": {
+          "lo": 1.1555496371190745e-09,
+          "hi": 1.1555496371190745e-09
+        },
+        "delta_vs_30m_curve": 1.119470634120186e-09
+      },
+      "reason": "0/5 points non-zero \u2014 match score is a threshold effect (first appears at 30M), not a curve; fitting would be numerology"
+    },
+    "sampled_match": {
+      "metric": "sampled_match",
+      "fitted": false,
+      "n_points": 5,
+      "points": [
+        {
+          "rows": 80000,
+          "value": 0.0,
+          "games": 20
+        },
+        {
+          "rows": 1020000,
+          "value": 0.0,
+          "games": 20
+        },
+        {
+          "rows": 2040000,
+          "value": 0.0,
+          "games": 20
+        },
+        {
+          "rows": 10200000,
+          "value": 0.0,
+          "games": 20
+        },
+        {
+          "rows": 30198229,
+          "value": 0.1,
+          "games": 20
+        }
+      ],
+      "loglinear": {
+        "a": -0.0344688131111471,
+        "b_per_decade": 0.006097763516477378,
+        "r2": 0.08674076832103428
+      },
+      "saturating": {
+        "L": 0.5,
+        "m": 7.7,
+        "s": 0.15,
+        "r2": 0.973455414954,
+        "sse": 0.05739369739675677
+      },
+      "band": {
+        "grid_log10_rows": [
+          3.6,
+          3.7,
+          3.8000000000000003,
+          3.9000000000000004,
+          4.0,
+          4.1,
+          4.2,
+          4.3,
+          4.4,
+          4.5,
+          4.6,
+          4.7,
+          4.800000000000001,
+          4.9,
+          5.0,
+          5.1,
+          5.2,
+          5.300000000000001,
+          5.4,
+          5.5,
+          5.6,
+          5.7,
+          5.800000000000001,
+          5.9,
+          6.0,
+          6.1,
+          6.2,
+          6.300000000000001,
+          6.4,
+          6.5,
+          6.6,
+          6.7,
+          6.800000000000001,
+          6.9,
+          7.0,
+          7.1,
+          7.2,
+          7.300000000000001,
+          7.4,
+          7.5,
+          7.6,
+          7.700000000000001,
+          7.800000000000001,
+          7.9,
+          8.0,
+          8.1,
+          8.200000000000001,
+          8.3,
+          8.4,
+          8.5,
+          8.6,
+          8.700000000000001,
+          8.8,
+          8.9,
+          9.0
+        ],
+        "lo": [
+          2.1061234715107473e-22,
+          4.10216838012575e-22,
+          7.989932996109079e-22,
+          1.5562264482267594e-21,
+          3.031115228800864e-21,
+          5.903806313494662e-21,
+          1.149904452858712e-20,
+          2.23970804679326e-20,
+          4.3623556047633314e-20,
+          8.496708510583178e-20,
+          1.654932840298179e-19,
+          3.22336902870808e-19,
+          6.27826558409606e-19,
+          1.2228391596925884e-18,
+          2.381765458067943e-18,
+          4.639045660487105e-18,
+          9.035627150937748e-18,
+          1.7598998584159402e-17,
+          3.42781686308402e-17,
+          6.676475590729975e-17,
+          1.3003998782335324e-16,
+          2.532833109818803e-16,
+          4.933285268304423e-16,
+          9.608727651309827e-16,
+          1.8715245937678597e-15,
+          3.645232159952352e-15,
+          7.099942765485241e-15,
+          1.3828800213870894e-14,
+          2.693482492348281e-14,
+          5.246187539324828e-14,
+          1.0218178056074409e-13,
+          1.9902293237277747e-13,
+          3.876437403293259e-13,
+          7.550269088273163e-13,
+          1.4705916121826302e-12,
+          2.864321343337974e-12,
+          5.578936184181623e-12,
+          1.0866283915929588e-11,
+          2.1164631071922875e-11,
+          4.122307236380407e-11,
+          8.029158116299764e-11,
+          1.5638664524626357e-10,
+          3.0459959025520807e-10,
+          5.932789822680025e-10,
+          1.1555496371190745e-09,
+          2.250703241101892e-09,
+          4.383770851462206e-09,
+          8.538417941869738e-09,
+          1.6630560553282673e-08,
+          3.2391883384461765e-08,
+          6.30906770810999e-08,
+          1.2288349204429523e-07,
+          2.3934296683385543e-07,
+          4.661711568280967e-07,
+          9.079573740486879e-07
+        ],
+        "hi": [
+          1.9673203272468107e-12,
+          3.831816771027903e-12,
+          7.463359963979128e-12,
+          1.4536640262349669e-11,
+          2.831350908102426e-11,
+          5.514718545684844e-11,
+          1.0741205037517402e-10,
+          2.0921010690680938e-10,
+          4.074856468473566e-10,
+          7.936736651971021e-10,
+          1.5458652136426417e-09,
+          3.010934293612411e-09,
+          5.864499196734842e-09,
+          1.1422484634570222e-08,
+          2.2247961835049932e-08,
+          4.3333111391964987e-08,
+          8.440137154132094e-08,
+          1.6439140692983182e-07,
+          3.201906728201134e-07,
+          6.23646020748097e-07,
+          1.2146956269173098e-06,
+          2.365900390541246e-06,
+          4.608130951661038e-06,
+          8.975361256269515e-06,
+          1.7481418381053503e-05,
+          3.404840152682555e-05,
+          6.631437751420371e-05,
+          0.0001291519478392695,
+          0.0002515125978498581,
+          0.000489724003164517,
+          0.0009532621973110127,
+          0.0018544673674760759,
+          0.003603564665369642,
+          0.006986969508800007,
+          0.013489657471568621,
+          0.025833896749658233,
+          0.04872687684649793,
+          0.08940219151658826,
+          0.15645639549453358,
+          0.2544327234256365,
+          0.37499999999999883,
+          0.49556727657436356,
+          0.5935436045054664,
+          0.6605978084834118,
+          0.7012731231535018,
+          0.7241661032503416,
+          0.7365103425284313,
+          0.7430130304911999,
+          0.7463964353346303,
+          0.748145532632524,
+          0.749046737802689,
+          0.7495102759968354,
+          0.7497484874021503,
+          0.7498708480521608,
+          0.7499336856224859
+        ]
+      },
+      "extrapolation_100m": {
+        "value": 0.44039853898894116,
+        "ci95": {
+          "lo": 1.1555496371190745e-09,
+          "hi": 0.7012731231535018
+        },
+        "delta_vs_30m_curve": 0.34667011744592413
+      },
+      "reason": "1/5 points non-zero \u2014 match score is a threshold effect (first appears at 30M), not a curve; fitting would be numerology"
+    },
+    "blunder_rate": {
+      "metric": "blunder_rate",
+      "fitted": false,
+      "reason": "recorded only for mix-family benches (metric introduced later); no pure-scale points exist \u2014 flagged missing, not backfilled"
+    }
+  },
+  "composition_uplift": [
+    {
+      "id": "mix_sft-35d76d5f",
+      "rows": 30698229,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ],
+      "greedy_completion": {
+        "value": 0.55,
+        "equivalent_pure_scale_rows": null,
+        "note": "above fitted asymptote \u2014 no amount of pure-scale data reaches this on the fitted curve"
+      },
+      "sampled_completion": {
+        "value": 0.85,
+        "equivalent_pure_scale_rows": null,
+        "note": "above fitted asymptote \u2014 no amount of pure-scale data reaches this on the fitted curve"
+      }
+    },
+    {
+      "id": "mixf2_sft-ac642915",
+      "rows": 30890312,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ],
+      "greedy_completion": {
+        "value": 0.55,
+        "equivalent_pure_scale_rows": null,
+        "note": "above fitted asymptote \u2014 no amount of pure-scale data reaches this on the fitted curve"
+      },
+      "sampled_completion": {
+        "value": 0.7,
+        "equivalent_pure_scale_rows": 2952721.732050272,
+        "note": null
+      }
+    },
+    {
+      "id": "mixf3_sft-7f114281",
+      "rows": 30890502,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ],
+      "greedy_completion": {
+        "value": 0.55,
+        "equivalent_pure_scale_rows": null,
+        "note": "above fitted asymptote \u2014 no amount of pure-scale data reaches this on the fitted curve"
+      },
+      "sampled_completion": {
+        "value": 0.9,
+        "equivalent_pure_scale_rows": null,
+        "note": "above fitted asymptote \u2014 no amount of pure-scale data reaches this on the fitted curve"
+      }
+    },
+    {
+      "id": "mixf_sft-b6b6e54f",
+      "rows": 30891381,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ],
+      "greedy_completion": {
+        "value": 0.5,
+        "equivalent_pure_scale_rows": null,
+        "note": "above fitted asymptote \u2014 no amount of pure-scale data reaches this on the fitted curve"
+      },
+      "sampled_completion": {
+        "value": 0.9,
+        "equivalent_pure_scale_rows": null,
+        "note": "above fitted asymptote \u2014 no amount of pure-scale data reaches this on the fitted curve"
+      }
+    },
+    {
+      "id": "mixd_sft-897584fa",
+      "rows": 30898229,
+      "flags": [
+        "mixed-format vintage (terse + grounded CoT), warm-started"
+      ],
+      "greedy_completion": {
+        "value": 0.65,
+        "equivalent_pure_scale_rows": null,
+        "note": "above fitted asymptote \u2014 no amount of pure-scale data reaches this on the fitted curve"
+      },
+      "sampled_completion": {
+        "value": 0.85,
+        "equivalent_pure_scale_rows": null,
+        "note": "above fitted asymptote \u2014 no amount of pure-scale data reaches this on the fitted curve"
+      }
+    }
+  ]
+}

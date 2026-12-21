@@ -1,0 +1,149 @@
+{
+  "results": "a4ccc8d86f5f4eccd6b826cc66695a0cf43aeabce1175faefcdf843aa6eab20a",
+  "breakdown": {
+    "fork": {
+      "checking": {
+        "n": 240,
+        "hits": {
+          "original": 79,
+          "D": 80,
+          "M": 80,
+          "E": 84,
+          "X": 79
+        },
+        "checks": {
+          "original": 103,
+          "D": 105,
+          "M": 104,
+          "E": 109,
+          "X": 104
+        }
+      },
+      "nonchecking": {
+        "n": 16,
+        "hits": {
+          "original": 3,
+          "D": 3,
+          "M": 3,
+          "E": 3,
+          "X": 3
+        },
+        "checks": {
+          "original": 1,
+          "D": 1,
+          "M": 2,
+          "E": 0,
+          "X": 0
+        }
+      }
+    },
+    "discovery": {
+      "checking": {
+        "n": 214,
+        "hits": {
+          "original": 43,
+          "D": 43,
+          "M": 43,
+          "E": 48,
+          "X": 46
+        },
+        "checks": {
+          "original": 54,
+          "D": 55,
+          "M": 54,
+          "E": 61,
+          "X": 59
+        }
+      },
+      "nonchecking": {
+        "n": 42,
+        "hits": {
+          "original": 19,
+          "D": 19,
+          "M": 19,
+          "E": 19,
+          "X": 19
+        },
+        "checks": {
+          "original": 2,
+          "D": 2,
+          "M": 1,
+          "E": 2,
+          "X": 2
+        }
+      }
+    },
+    "overload": {
+      "checking": {
+        "n": 145,
+        "hits": {
+          "original": 30,
+          "D": 32,
+          "M": 31,
+          "E": 33,
+          "X": 32
+        },
+        "checks": {
+          "original": 54,
+          "D": 57,
+          "M": 54,
+          "E": 59,
+          "X": 57
+        }
+      },
+      "nonchecking": {
+        "n": 111,
+        "hits": {
+          "original": 44,
+          "D": 42,
+          "M": 44,
+          "E": 41,
+          "X": 42
+        },
+        "checks": {
+          "original": 13,
+          "D": 13,
+          "M": 12,
+          "E": 14,
+          "X": 13
+        }
+      }
+    },
+    "all": {
+      "checking": {
+        "n": 599,
+        "hits": {
+          "original": 152,
+          "D": 155,
+          "M": 154,
+          "E": 165,
+          "X": 157
+        },
+        "checks": {
+          "original": 211,
+          "D": 217,
+          "M": 212,
+          "E": 229,
+          "X": 220
+        }
+      },
+      "nonchecking": {
+        "n": 169,
+        "hits": {
+          "original": 66,
+          "D": 64,
+          "M": 66,
+          "E": 63,
+          "X": 64
+        },
+        "checks": {
+          "original": 16,
+          "D": 16,
+          "M": 15,
+          "E": 16,
+          "X": 15
+        }
+      }
+    }
+  }
+}

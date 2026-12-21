@@ -1,0 +1,2344 @@
+{
+  "baseline": {
+    "bench": {
+      "blunder_rate": 0.17291371994342292,
+      "blunder_rate_ci95": [
+        0.15450631850613883,
+        0.19293597644363902
+      ],
+      "divergence_rate": 0.2694,
+      "games": 50,
+      "match_score": 0.62,
+      "match_score_ci95": [
+        0.51,
+        0.73
+      ],
+      "severe_blunder_rate": 0.05551626591230552,
+      "severe_blunder_rate_ci95": [
+        0.0454385967213803,
+        0.06690728233739539
+      ]
+    },
+    "cot": {
+      "avg_reason_chars": 1245.0083333333334,
+      "best_move_rate": 0.3875,
+      "blunder_rate": 0.125,
+      "greedy_format_ok_rate": 0.6666666666666666,
+      "greedy_format_rate": 0.6666666666666666,
+      "greedy_legal_rate": 0.6666666666666666,
+      "grounded_claim_rate": 1.0,
+      "grounded_claims": 14,
+      "mate_avoided_rate": 0.5333333333333333,
+      "mate_found_rate": null,
+      "mean_regret_cp": 196.4375,
+      "median_regret_cp": 11.5,
+      "positions": 120,
+      "sampled_legal_rate": 0.9666666666666667,
+      "severe_blunder_rate": 0.0875,
+      "top3_rate": 0.6125
+    },
+    "ranking": {
+      "blunder_probability": 0.6249989812894231,
+      "expected_cp_regret": 1013.2201668783362,
+      "mean_legal_entropy": 2.1887629406243523,
+      "positions": 72,
+      "severe_blunder_probability": 0.3274192220512316,
+      "top_choice_agreement": 0.125
+    }
+  },
+  "candidate": {
+    "bench": {
+      "blunder_rate": 0.1670488044546348,
+      "blunder_rate_ci95": [
+        0.150227746819291,
+        0.18409069640821465
+      ],
+      "divergence_rate": 0.2784,
+      "games": 50,
+      "match_score": 0.65,
+      "match_score_ci95": [
+        0.55,
+        0.75
+      ],
+      "severe_blunder_rate": 0.04552898788077301,
+      "severe_blunder_rate_ci95": [
+        0.03682735809283143,
+        0.055284552845528454
+      ]
+    },
+    "cot": {
+      "avg_reason_chars": 786.0833333333334,
+      "best_move_rate": 0.29591836734693877,
+      "blunder_rate": 0.16326530612244897,
+      "greedy_format_ok_rate": 0.8333333333333334,
+      "greedy_format_rate": 0.8333333333333334,
+      "greedy_legal_rate": 0.8166666666666667,
+      "grounded_claim_rate": 1.0,
+      "grounded_claims": 214,
+      "mate_avoided_rate": 0.7333333333333333,
+      "mate_found_rate": null,
+      "mean_regret_cp": 290.8469387755102,
+      "median_regret_cp": 27.0,
+      "positions": 120,
+      "sampled_legal_rate": 0.975,
+      "severe_blunder_rate": 0.12244897959183673,
+      "top3_rate": 0.5918367346938775
+    },
+    "ranking": {
+      "blunder_probability": 0.624677169967191,
+      "expected_cp_regret": 1010.6549443996092,
+      "mean_legal_entropy": 2.169785238555759,
+      "positions": 72,
+      "ranking_change": {
+        "mean_abs_probability_change": 0.0017271895701806979,
+        "mean_kl_from_parent": 0.001021851075409148,
+        "top_choice_changed": 0.06944444444444445,
+        "top_choice_improved": 0.05555555555555555,
+        "top_choice_worsened": 0.013888888888888888
+      },
+      "severe_blunder_probability": 0.3273895421171998,
+      "top_choice_agreement": 0.125
+    }
+  },
+  "default_after": "commscale_sft-bf6c5d9c",
+  "default_before": "commscale_sft-bf6c5d9c",
+  "default_unchanged": true,
+  "direct_distillation": {
+    "checkpoint_id": "lptrt_sft-3364ba65",
+    "verdict": "merely sharpened existing beliefs"
+  },
+  "inputs": {
+    "commentary_key": "commentary_cot_cp15_all",
+    "pack_key": "legal_policy_pack_commscale_sft_bf6c5d9c_n360_h20_d12_s297_cfg0d5cd9f83558",
+    "rehearsal_key": "rehearsal_commscale_n1000_cp40"
+  },
+  "parent": {
+    "id": "commscale_sft-bf6c5d9c",
+    "sampler": "tinker://sample-040bcd14ea7b:train:0/sampler_weights/chess-sft-sampler-1e66eaff",
+    "state": "tinker://sample-040bcd14ea7b:train:0/weights/chess-sft-final"
+  },
+  "pre_registration": {
+    "budget": {
+      "group_size": 8,
+      "positions_per_step": 4,
+      "second_chunk_allowed": false,
+      "steps": 4
+    },
+    "default_before": "commscale_sft-bf6c5d9c",
+    "objective": {
+      "backend_contract": "cross_entropy = sum(-logprobs * weights)",
+      "compatible": true,
+      "negative_tensor_roundtrip": [
+        -0.75,
+        -0.75
+      ],
+      "pre_spend": true,
+      "sdk_version": "0.22.7",
+      "signed_weight_evidence": "official forward_backward_custom bridge sends weights=-grad",
+      "toy_objective_difference": 0.0
+    },
+    "start": {
+      "parent_id": "commscale_sft-bf6c5d9c",
+      "parent_sampler": "tinker://sample-040bcd14ea7b:train:0/sampler_weights/chess-sft-sampler-1e66eaff",
+      "parent_state": "tinker://sample-040bcd14ea7b:train:0/weights/chess-sft-final",
+      "stacked_on_distillation_treatment": false
+    },
+    "success_gate": "better parent always-score match and blunder point estimates; no parent ranking or untouched-CoT regression"
+  },
+  "results_path": "chess-trainer/docs/research/legal_action_rl_results.json",
+  "second_chunk_allowed": false,
+  "second_chunk_launched": false,
+  "state": "done",
+  "task": 298,
+  "training": {
+    "aggregate_diagnostics": {
+      "mean_clip_fraction": 0.0,
+      "mean_kl_from_parent": 0.0013430881403255117,
+      "mean_policy_ess": 3.0957889224829476,
+      "mean_ranking_drift": -0.0019851219845748065,
+      "mean_reward_spread": 0.8206695720365509,
+      "mean_unique_actions": 3.2875
+    },
+    "checkpoint_id": "larl_rl-524fba20",
+    "final_sampler": "tinker://sample-09b1760e987e:train:0/sampler_weights/legal-action-rl-final-dcaba596",
+    "final_state": "tinker://sample-09b1760e987e:train:0/weights/legal-action-rl-resume-step-4",
+    "step_records": [
+      {
+        "active_groups": 4,
+        "behavior_sampler": "tinker://sample-f933902035b1:train:0/sampler_weights/legal-action-rl-behavior-step-1-4d2d9889",
+        "group_attempts": 4,
+        "groups": [
+          {
+            "advantages_sum": 5.551115123125783e-17,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 5.299714473252462e-06,
+              "parent_rank_correlation": 0.5949019788984535,
+              "policy_ess": 1.9226097601462802,
+              "rank_correlation": 0.5888502633301278,
+              "ranking_drift": -0.006051715568325733,
+              "reward_spread": 0.8461003792390267,
+              "top_agreement": 1.0
+            },
+            "fen": "rnbqkbnr/ppp1pppp/8/8/8/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 4",
+            "n_legal": 32,
+            "objective": {
+              "difference": 0.0,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.0002212294643686996,
+              "signed_ce_loss": -7.664255313399942,
+              "surrogate_loss": -7.664255313399942
+            },
+            "samples": [
+              {
+                "action_index": 16,
+                "advantage": 0.37796447300922725,
+                "behavior_logprob": -0.3987207171189948,
+                "behavior_probability": 0.6711781237403615,
+                "completion": " d2d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.39894194658336346,
+                "stockfish_value_cp": 81.0,
+                "uci": "d2d4"
+              },
+              {
+                "action_index": 16,
+                "advantage": 0.37796447300922725,
+                "behavior_logprob": -0.3987207171189948,
+                "behavior_probability": 0.6711781237403615,
+                "completion": " d2d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.39894194658336346,
+                "stockfish_value_cp": 81.0,
+                "uci": "d2d4"
+              },
+              {
+                "action_index": 26,
+                "advantage": 0.37796447300922725,
+                "behavior_logprob": -1.3395677466604818,
+                "behavior_probability": 0.2619588767105417,
+                "completion": " g1f3\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -1.3397889761248507,
+                "stockfish_value_cp": 81.0,
+                "uci": "g1f3"
+              },
+              {
+                "action_index": 20,
+                "advantage": -2.6457513110645907,
+                "behavior_logprob": -3.564350374668227,
+                "behavior_probability": 0.02831537389491223,
+                "completion": " f1c4\n",
+                "cp_regret": 66.0,
+                "reward": 0.1538996207609733,
+                "sequence_logprob": -3.5645716041325954,
+                "stockfish_value_cp": 15.0,
+                "uci": "f1c4"
+              },
+              {
+                "action_index": 16,
+                "advantage": 0.37796447300922725,
+                "behavior_logprob": -0.3987207171189948,
+                "behavior_probability": 0.6711781237403615,
+                "completion": " d2d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.39894194658336346,
+                "stockfish_value_cp": 81.0,
+                "uci": "d2d4"
+              },
+              {
+                "action_index": 26,
+                "advantage": 0.37796447300922725,
+                "behavior_logprob": -1.3395677466604818,
+                "behavior_probability": 0.2619588767105417,
+                "completion": " g1f3\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -1.3397889761248507,
+                "stockfish_value_cp": 81.0,
+                "uci": "g1f3"
+              },
+              {
+                "action_index": 16,
+                "advantage": 0.37796447300922725,
+                "behavior_logprob": -0.3987207171189948,
+                "behavior_probability": 0.6711781237403615,
+                "completion": " d2d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.39894194658336346,
+                "stockfish_value_cp": 81.0,
+                "uci": "d2d4"
+              },
+              {
+                "action_index": 16,
+                "advantage": 0.37796447300922725,
+                "behavior_logprob": -0.3987207171189948,
+                "behavior_probability": 0.6711781237403615,
+                "completion": " d2d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.39894194658336346,
+                "stockfish_value_cp": 81.0,
+                "uci": "d2d4"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": -1.6653345369377348e-16,
+            "behavior_probability_sum": 0.9999999999999999,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 5,
+              "kl_current_vs_parent": 0.0001316997617945683,
+              "parent_rank_correlation": 0.7201212639418656,
+              "policy_ess": 4.532346164131316,
+              "rank_correlation": 0.7201212639418656,
+              "ranking_drift": 0.0,
+              "reward_spread": 0.6254680726853217,
+              "top_agreement": 0.0
+            },
+            "fen": "rn1qkb1r/ppp1pppp/5n2/5bB1/3P4/2N5/PPP2PPP/R2QKBNR w KQkq - 3 6",
+            "n_legal": 44,
+            "objective": {
+              "difference": -8.881784197001252e-16,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": 0.0054109480409318955,
+              "signed_ce_loss": -4.358292274872545,
+              "surrogate_loss": -4.358292274872546
+            },
+            "samples": [
+              {
+                "action_index": 39,
+                "advantage": 0.6277882275645178,
+                "behavior_logprob": -2.1025679269517137,
+                "behavior_probability": 0.12214237249915791,
+                "completion": " g5f6\n",
+                "cp_regret": 26.0,
+                "reward": 0.6103966480361411,
+                "sequence_logprob": -2.097156978910782,
+                "stockfish_value_cp": 83.0,
+                "uci": "g5f6"
+              },
+              {
+                "action_index": 26,
+                "advantage": 0.6277882275645178,
+                "behavior_logprob": -1.1431102018979256,
+                "behavior_probability": 0.3188258653468225,
+                "completion": " f1d3\n",
+                "cp_regret": 26.0,
+                "reward": 0.6103966480361411,
+                "sequence_logprob": -1.1376992538569937,
+                "stockfish_value_cp": 83.0,
+                "uci": "f1d3"
+              },
+              {
+                "action_index": 26,
+                "advantage": 0.6277882275645178,
+                "behavior_logprob": -1.1431102018979256,
+                "behavior_probability": 0.3188258653468225,
+                "completion": " f1d3\n",
+                "cp_regret": 26.0,
+                "reward": 0.6103966480361411,
+                "sequence_logprob": -1.1376992538569937,
+                "stockfish_value_cp": 83.0,
+                "uci": "f1d3"
+              },
+              {
+                "action_index": 42,
+                "advantage": -2.3955625736483284,
+                "behavior_logprob": -2.7571906965870734,
+                "behavior_probability": 0.06346982412974086,
+                "completion": " h2h3\n",
+                "cp_regret": 85.0,
+                "reward": -0.015071424649180543,
+                "sequence_logprob": -2.7517797485461415,
+                "stockfish_value_cp": 24.0,
+                "uci": "h2h3"
+              },
+              {
+                "action_index": 25,
+                "advantage": -0.45649440444277245,
+                "behavior_logprob": -3.518112034738962,
+                "behavior_probability": 0.029655370658752372,
+                "completion": " f1c4\n",
+                "cp_regret": 44.0,
+                "reward": 0.38608124017288303,
+                "sequence_logprob": -3.51270108669803,
+                "stockfish_value_cp": 65.0,
+                "uci": "f1c4"
+              },
+              {
+                "action_index": 26,
+                "advantage": 0.6277882275645178,
+                "behavior_logprob": -1.1431102018979256,
+                "behavior_probability": 0.3188258653468225,
+                "completion": " f1d3\n",
+                "cp_regret": 26.0,
+                "reward": 0.6103966480361411,
+                "sequence_logprob": -1.1376992538569937,
+                "stockfish_value_cp": 83.0,
+                "uci": "f1d3"
+              },
+              {
+                "action_index": 26,
+                "advantage": 0.6277882275645178,
+                "behavior_logprob": -1.1431102018979256,
+                "behavior_probability": 0.3188258653468225,
+                "completion": " f1d3\n",
+                "cp_regret": 26.0,
+                "reward": 0.6103966480361411,
+                "sequence_logprob": -1.1376992538569937,
+                "stockfish_value_cp": 83.0,
+                "uci": "f1d3"
+              },
+              {
+                "action_index": 31,
+                "advantage": -0.28688415973148834,
+                "behavior_logprob": -1.1773493468893286,
+                "behavior_probability": 0.30809430836419877,
+                "completion": " g1f3\n",
+                "cp_regret": 41.0,
+                "reward": 0.42117005382450934,
+                "sequence_logprob": -1.171938398848397,
+                "stockfish_value_cp": 68.0,
+                "uci": "g1f3"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": -1.942890293094024e-16,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 8.829827569023326e-05,
+              "parent_rank_correlation": 0.8125486756254127,
+              "policy_ess": 2.5713944415007486,
+              "rank_correlation": 0.8125486756254127,
+              "ranking_drift": 0.0,
+              "reward_spread": 0.2350061948308091,
+              "top_agreement": 1.0
+            },
+            "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 0 3",
+            "n_legal": 30,
+            "objective": {
+              "difference": -3.3306690738754696e-16,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.0007254756406173124,
+              "signed_ce_loss": -0.9223626906521549,
+              "surrogate_loss": -0.9223626906521553
+            },
+            "samples": [
+              {
+                "action_index": 14,
+                "advantage": -0.807966504232142,
+                "behavior_logprob": -0.9624960992523238,
+                "behavior_probability": 0.381938339146132,
+                "completion": " d5c4\n",
+                "cp_regret": 15.0,
+                "reward": 0.7649938051691909,
+                "sequence_logprob": -0.9632215748929411,
+                "stockfish_value_cp": -38.0,
+                "uci": "d5c4"
+              },
+              {
+                "action_index": 14,
+                "advantage": -0.807966504232142,
+                "behavior_logprob": -0.9624960992523238,
+                "behavior_probability": 0.381938339146132,
+                "completion": " d5c4\n",
+                "cp_regret": 15.0,
+                "reward": 0.7649938051691909,
+                "sequence_logprob": -0.9632215748929411,
+                "stockfish_value_cp": -38.0,
+                "uci": "d5c4"
+              },
+              {
+                "action_index": 14,
+                "advantage": -0.807966504232142,
+                "behavior_logprob": -0.9624960992523238,
+                "behavior_probability": 0.381938339146132,
+                "completion": " d5c4\n",
+                "cp_regret": 15.0,
+                "reward": 0.7649938051691909,
+                "sequence_logprob": -0.9632215748929411,
+                "stockfish_value_cp": -38.0,
+                "uci": "d5c4"
+              },
+              {
+                "action_index": 14,
+                "advantage": -0.807966504232142,
+                "behavior_logprob": -0.9624960992523238,
+                "behavior_probability": 0.381938339146132,
+                "completion": " d5c4\n",
+                "cp_regret": 15.0,
+                "reward": 0.7649938051691909,
+                "sequence_logprob": -0.9632215748929411,
+                "stockfish_value_cp": -38.0,
+                "uci": "d5c4"
+              },
+              {
+                "action_index": 18,
+                "advantage": 1.6412613236554863,
+                "behavior_logprob": -0.7148051844783122,
+                "behavior_probability": 0.48928742329657504,
+                "completion": " e7e6\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.7155306601189295,
+                "stockfish_value_cp": -23.0,
+                "uci": "e7e6"
+              },
+              {
+                "action_index": 8,
+                "advantage": -0.025328315191202364,
+                "behavior_logprob": -3.1203903876821113,
+                "behavior_probability": 0.044139933369459455,
+                "completion": " c7c6\n",
+                "cp_regret": 10.0,
+                "reward": 0.8400888292586466,
+                "sequence_logprob": -3.1211158633227285,
+                "stockfish_value_cp": -33.0,
+                "uci": "c7c6"
+              },
+              {
+                "action_index": 18,
+                "advantage": 1.6412613236554863,
+                "behavior_logprob": -0.7148051844783122,
+                "behavior_probability": 0.48928742329657504,
+                "completion": " e7e6\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.7155306601189295,
+                "stockfish_value_cp": -23.0,
+                "uci": "e7e6"
+              },
+              {
+                "action_index": 8,
+                "advantage": -0.025328315191202364,
+                "behavior_logprob": -3.1203903876821113,
+                "behavior_probability": 0.044139933369459455,
+                "completion": " c7c6\n",
+                "cp_regret": 10.0,
+                "reward": 0.8400888292586466,
+                "sequence_logprob": -3.1211158633227285,
+                "stockfish_value_cp": -33.0,
+                "uci": "c7c6"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": 1.1102230246251565e-16,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 2,
+              "kl_current_vs_parent": 1.9378615171338992e-05,
+              "parent_rank_correlation": 0.7919734213204572,
+              "policy_ess": 2.803050778381076,
+              "rank_correlation": 0.7919734213204572,
+              "ranking_drift": 0.0,
+              "reward_spread": 0.45532451343983804,
+              "top_agreement": 1.0
+            },
+            "fen": "rnbqkb1r/pp3ppp/4pn2/3p4/2PN4/4P3/PPQ2PPP/RNB1KB1R b KQkq - 0 6",
+            "n_legal": 33,
+            "objective": {
+              "difference": 0.0,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.0019394874768845494,
+              "signed_ce_loss": -4.169819690211419,
+              "surrogate_loss": -4.169819690211419
+            },
+            "samples": [
+              {
+                "action_index": 15,
+                "advantage": 0.3779644730092272,
+                "behavior_logprob": -0.5703067843816616,
+                "behavior_probability": 0.5653519709374724,
+                "completion": " e6e5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.5722462718585462,
+                "stockfish_value_cp": 34.0,
+                "uci": "e6e5"
+              },
+              {
+                "action_index": 15,
+                "advantage": 0.3779644730092272,
+                "behavior_logprob": -0.5703067843816616,
+                "behavior_probability": 0.5653519709374724,
+                "completion": " e6e5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.5722462718585462,
+                "stockfish_value_cp": 34.0,
+                "uci": "e6e5"
+              },
+              {
+                "action_index": 25,
+                "advantage": -2.6457513110645903,
+                "behavior_logprob": -2.1463504861359204,
+                "behavior_probability": 0.11691004499019043,
+                "completion": " f8c5\n",
+                "cp_regret": 31.0,
+                "reward": 0.544675486560162,
+                "sequence_logprob": -2.1482899736128047,
+                "stockfish_value_cp": 3.0,
+                "uci": "f8c5"
+              },
+              {
+                "action_index": 15,
+                "advantage": 0.3779644730092272,
+                "behavior_logprob": -0.5703067843816616,
+                "behavior_probability": 0.5653519709374724,
+                "completion": " e6e5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.5722462718585462,
+                "stockfish_value_cp": 34.0,
+                "uci": "e6e5"
+              },
+              {
+                "action_index": 15,
+                "advantage": 0.3779644730092272,
+                "behavior_logprob": -0.5703067843816616,
+                "behavior_probability": 0.5653519709374724,
+                "completion": " e6e5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.5722462718585462,
+                "stockfish_value_cp": 34.0,
+                "uci": "e6e5"
+              },
+              {
+                "action_index": 15,
+                "advantage": 0.3779644730092272,
+                "behavior_logprob": -0.5703067843816616,
+                "behavior_probability": 0.5653519709374724,
+                "completion": " e6e5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.5722462718585462,
+                "stockfish_value_cp": 34.0,
+                "uci": "e6e5"
+              },
+              {
+                "action_index": 15,
+                "advantage": 0.3779644730092272,
+                "behavior_logprob": -0.5703067843816616,
+                "behavior_probability": 0.5653519709374724,
+                "completion": " e6e5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.5722462718585462,
+                "stockfish_value_cp": 34.0,
+                "uci": "e6e5"
+              },
+              {
+                "action_index": 15,
+                "advantage": 0.3779644730092272,
+                "behavior_logprob": -0.5703067843816616,
+                "behavior_probability": 0.5653519709374724,
+                "completion": " e6e5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.5722462718585462,
+                "stockfish_value_cp": 34.0,
+                "uci": "e6e5"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          }
+        ],
+        "loss_metrics": {
+          "clock_cycle:unique": 6822352.0,
+          "loss:sum": 2398.5781984329224
+        },
+        "rehearsal_datums": 32,
+        "rehearsal_interfaces": {
+          "cot": 16,
+          "terse": 16
+        },
+        "rl_datums": 32,
+        "state_path": "tinker://sample-f933902035b1:train:0/weights/legal-action-rl-resume-step-1",
+        "step": 1
+      },
+      {
+        "active_groups": 4,
+        "behavior_sampler": "tinker://sample-f933902035b1:train:0/sampler_weights/legal-action-rl-behavior-step-2-cd692584",
+        "group_attempts": 5,
+        "groups": [
+          {
+            "advantages_sum": 2.7755575615628914e-16,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 0.00021386652709188712,
+              "parent_rank_correlation": 0.6617647445830606,
+              "policy_ess": 2.0667609580770048,
+              "rank_correlation": 0.6415869048257477,
+              "ranking_drift": -0.02017783975731291,
+              "reward_spread": 0.5906238205625731,
+              "top_agreement": 1.0
+            },
+            "fen": "r1bqkbnr/pp1ppp1p/2n3p1/2p5/2P1P3/3P1N2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+            "n_legal": 26,
+            "objective": {
+              "difference": -1.7763568394002505e-15,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": 0.0043117698264633075,
+              "signed_ce_loss": -10.74021066689854,
+              "surrogate_loss": -10.740210666898541
+            },
+            "samples": [
+              {
+                "action_index": 4,
+                "advantage": -2.5485858430585737,
+                "behavior_logprob": -4.494776133444658,
+                "behavior_probability": 0.011167180293494818,
+                "completion": " b7b6\n",
+                "cp_regret": 42.0,
+                "reward": 0.4093761794374269,
+                "sequence_logprob": -4.4904643636181945,
+                "stockfish_value_cp": -19.0,
+                "uci": "b7b6"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.4812741816657943,
+                "behavior_logprob": -0.4231386850914215,
+                "behavior_probability": 0.654987789771139,
+                "completion": " f8g7\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.4188269152649582,
+                "stockfish_value_cp": 23.0,
+                "uci": "f8g7"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.4812741816657943,
+                "behavior_logprob": -0.4231386850914215,
+                "behavior_probability": 0.654987789771139,
+                "completion": " f8g7\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.4188269152649582,
+                "stockfish_value_cp": 23.0,
+                "uci": "f8g7"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.4812741816657943,
+                "behavior_logprob": -0.4231386850914215,
+                "behavior_probability": 0.654987789771139,
+                "completion": " f8g7\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.4188269152649582,
+                "stockfish_value_cp": 23.0,
+                "uci": "f8g7"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.4812741816657943,
+                "behavior_logprob": -0.4231386850914215,
+                "behavior_probability": 0.654987789771139,
+                "completion": " f8g7\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.4188269152649582,
+                "stockfish_value_cp": 23.0,
+                "uci": "f8g7"
+              },
+              {
+                "action_index": 11,
+                "advantage": -0.33905924693619166,
+                "behavior_logprob": -1.4946125093305136,
+                "behavior_probability": 0.22433551581004246,
+                "completion": " d7d6\n",
+                "cp_regret": 10.0,
+                "reward": 0.8400888292586466,
+                "sequence_logprob": -1.4903007395040504,
+                "stockfish_value_cp": 13.0,
+                "uci": "d7d6"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.4812741816657943,
+                "behavior_logprob": -0.4231386850914215,
+                "behavior_probability": 0.654987789771139,
+                "completion": " f8g7\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.4188269152649582,
+                "stockfish_value_cp": 23.0,
+                "uci": "f8g7"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.4812741816657943,
+                "behavior_logprob": -0.4231386850914215,
+                "behavior_probability": 0.654987789771139,
+                "completion": " f8g7\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.4188269152649582,
+                "stockfish_value_cp": 23.0,
+                "uci": "f8g7"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 1,
+              "policy_ess": 1.019506428895555,
+              "reward_spread": 0.0
+            },
+            "fen": "r1bqkbnr/pp2pp1p/3p2p1/2p5/2PNP3/8/PP3PPP/RNBQKB1R b KQkq - 0 6",
+            "n_legal": 28,
+            "samples": [],
+            "skip_reason": "zero-spread group (n=8, std=0.000e+00 <= 1e-08): no relative signal to learn from",
+            "skipped": true
+          },
+          {
+            "advantages_sum": -5.551115123125783e-17,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 0.0003872254078241223,
+              "parent_rank_correlation": 0.7257725159781615,
+              "policy_ess": 3.526339612667219,
+              "rank_correlation": 0.7276062009604206,
+              "ranking_drift": 0.0018336849822591095,
+              "reward_spread": 0.36253849384403636,
+              "top_agreement": 1.0
+            },
+            "fen": "rnbqkbnr/1p1ppppp/p7/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3",
+            "n_legal": 32,
+            "objective": {
+              "difference": -5.551115123125783e-16,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.0009400042896309246,
+              "signed_ce_loss": -0.34543388023843224,
+              "surrogate_loss": -0.3454338802384328
+            },
+            "samples": [
+              {
+                "action_index": 15,
+                "advantage": -0.4099325539746457,
+                "behavior_logprob": -1.0249237977162844,
+                "behavior_probability": 0.3588238075577586,
+                "completion": " d2d4\n",
+                "cp_regret": 24.0,
+                "reward": 0.6374615061559636,
+                "sequence_logprob": -1.0258638020059152,
+                "stockfish_value_cp": 12.0,
+                "uci": "d2d4"
+              },
+              {
+                "action_index": 15,
+                "advantage": -0.4099325539746457,
+                "behavior_logprob": -1.0249237977162844,
+                "behavior_probability": 0.3588238075577586,
+                "completion": " d2d4\n",
+                "cp_regret": 24.0,
+                "reward": 0.6374615061559636,
+                "sequence_logprob": -1.0258638020059152,
+                "stockfish_value_cp": 12.0,
+                "uci": "d2d4"
+              },
+              {
+                "action_index": 15,
+                "advantage": -0.4099325539746457,
+                "behavior_logprob": -1.0249237977162844,
+                "behavior_probability": 0.3588238075577586,
+                "completion": " d2d4\n",
+                "cp_regret": 24.0,
+                "reward": 0.6374615061559636,
+                "sequence_logprob": -1.0258638020059152,
+                "stockfish_value_cp": 12.0,
+                "uci": "d2d4"
+              },
+              {
+                "action_index": 2,
+                "advantage": -0.17855727000973248,
+                "behavior_logprob": -2.391444553792568,
+                "behavior_probability": 0.09149741542759404,
+                "completion": " a2a4\n",
+                "cp_regret": 22.0,
+                "reward": 0.6649812252232055,
+                "sequence_logprob": -2.392384558082199,
+                "stockfish_value_cp": 14.0,
+                "uci": "a2a4"
+              },
+              {
+                "action_index": 26,
+                "advantage": 2.6381525938576065,
+                "behavior_logprob": -0.9864758076879674,
+                "behavior_probability": 0.37288850893144787,
+                "completion": " g1f3\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.9874158119775984,
+                "stockfish_value_cp": 36.0,
+                "uci": "g1f3"
+              },
+              {
+                "action_index": 15,
+                "advantage": -0.4099325539746457,
+                "behavior_logprob": -1.0249237977162844,
+                "behavior_probability": 0.3588238075577586,
+                "completion": " d2d4\n",
+                "cp_regret": 24.0,
+                "reward": 0.6374615061559636,
+                "sequence_logprob": -1.0258638020059152,
+                "stockfish_value_cp": 12.0,
+                "uci": "d2d4"
+              },
+              {
+                "action_index": 15,
+                "advantage": -0.4099325539746457,
+                "behavior_logprob": -1.0249237977162844,
+                "behavior_probability": 0.3588238075577586,
+                "completion": " d2d4\n",
+                "cp_regret": 24.0,
+                "reward": 0.6374615061559636,
+                "sequence_logprob": -1.0258638020059152,
+                "stockfish_value_cp": 12.0,
+                "uci": "d2d4"
+              },
+              {
+                "action_index": 15,
+                "advantage": -0.4099325539746457,
+                "behavior_logprob": -1.0249237977162844,
+                "behavior_probability": 0.3588238075577586,
+                "completion": " d2d4\n",
+                "cp_regret": 24.0,
+                "reward": 0.6374615061559636,
+                "sequence_logprob": -1.0258638020059152,
+                "stockfish_value_cp": 12.0,
+                "uci": "d2d4"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": 0.0,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 2,
+              "kl_current_vs_parent": 0.0003533040204071501,
+              "parent_rank_correlation": 0.6603928444529313,
+              "policy_ess": 1.5201560949873372,
+              "rank_correlation": 0.6519669539768955,
+              "ranking_drift": -0.008425890476035813,
+              "reward_spread": 1.5611157140147467,
+              "top_agreement": 1.0
+            },
+            "fen": "r1bqkbnr/1p1p1ppp/p1n1p3/2p5/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 0 5",
+            "n_legal": 38,
+            "objective": {
+              "difference": 0.0,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.0031668310251039,
+              "signed_ce_loss": -5.62919898662582,
+              "surrogate_loss": -5.62919898662582
+            },
+            "samples": [
+              {
+                "action_index": 19,
+                "advantage": 0.5773502691896257,
+                "behavior_logprob": -0.2294098593703292,
+                "behavior_probability": 0.7950026274455352,
+                "completion": " d4d5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.23257669039543316,
+                "stockfish_value_cp": 195.0,
+                "uci": "d4d5"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.5773502691896257,
+                "behavior_logprob": -0.2294098593703292,
+                "behavior_probability": 0.7950026274455352,
+                "completion": " d4d5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.23257669039543316,
+                "stockfish_value_cp": 195.0,
+                "uci": "d4d5"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.5773502691896257,
+                "behavior_logprob": -0.2294098593703292,
+                "behavior_probability": 0.7950026274455352,
+                "completion": " d4d5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.23257669039543316,
+                "stockfish_value_cp": 195.0,
+                "uci": "d4d5"
+              },
+              {
+                "action_index": 18,
+                "advantage": -1.7320508075688772,
+                "behavior_logprob": -1.8544196344955222,
+                "behavior_probability": 0.1565437689196176,
+                "completion": " d4c5\n",
+                "cp_regret": 182.0,
+                "reward": -0.5611157140147467,
+                "sequence_logprob": -1.857586465520626,
+                "stockfish_value_cp": 13.0,
+                "uci": "d4c5"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.5773502691896257,
+                "behavior_logprob": -0.2294098593703292,
+                "behavior_probability": 0.7950026274455352,
+                "completion": " d4d5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.23257669039543316,
+                "stockfish_value_cp": 195.0,
+                "uci": "d4d5"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.5773502691896257,
+                "behavior_logprob": -0.2294098593703292,
+                "behavior_probability": 0.7950026274455352,
+                "completion": " d4d5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.23257669039543316,
+                "stockfish_value_cp": 195.0,
+                "uci": "d4d5"
+              },
+              {
+                "action_index": 18,
+                "advantage": -1.7320508075688772,
+                "behavior_logprob": -1.8544196344955222,
+                "behavior_probability": 0.1565437689196176,
+                "completion": " d4c5\n",
+                "cp_regret": 182.0,
+                "reward": -0.5611157140147467,
+                "sequence_logprob": -1.857586465520626,
+                "stockfish_value_cp": 13.0,
+                "uci": "d4c5"
+              },
+              {
+                "action_index": 19,
+                "advantage": 0.5773502691896257,
+                "behavior_logprob": -0.2294098593703292,
+                "behavior_probability": 0.7950026274455352,
+                "completion": " d4d5\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.23257669039543316,
+                "stockfish_value_cp": 195.0,
+                "uci": "d4d5"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": -1.1102230246251565e-16,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 0.00025528834496357187,
+              "parent_rank_correlation": 0.5176150541477733,
+              "policy_ess": 2.508129631748883,
+              "rank_correlation": 0.5166768358150784,
+              "ranking_drift": -0.0009382183326949178,
+              "reward_spread": 0.8745902623860886,
+              "top_agreement": 0.0
+            },
+            "fen": "rnb1kbnr/ppp2ppp/4p3/3q4/8/5Q2/PPPP1PPP/RNB1KBNR w KQkq - 0 4",
+            "n_legal": 40,
+            "objective": {
+              "difference": 8.881784197001252e-16,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.0008655044457616112,
+              "signed_ce_loss": -6.5027710368542255,
+              "surrogate_loss": -6.502771036854225
+            },
+            "samples": [
+              {
+                "action_index": 22,
+                "advantage": -0.15582428362173667,
+                "behavior_logprob": -0.7922646332790118,
+                "behavior_probability": 0.4528181661634481,
+                "completion": " f3d5\n",
+                "cp_regret": 41.0,
+                "reward": 0.42117005382450934,
+                "sequence_logprob": -0.7931301377247735,
+                "stockfish_value_cp": -13.0,
+                "uci": "f3d5"
+              },
+              {
+                "action_index": 22,
+                "advantage": -0.15582428362173667,
+                "behavior_logprob": -0.7922646332790118,
+                "behavior_probability": 0.4528181661634481,
+                "completion": " f3d5\n",
+                "cp_regret": 41.0,
+                "reward": 0.42117005382450934,
+                "sequence_logprob": -0.7931301377247735,
+                "stockfish_value_cp": -13.0,
+                "uci": "f3d5"
+              },
+              {
+                "action_index": 3,
+                "advantage": 2.393252046828566,
+                "behavior_logprob": -0.8230958380572356,
+                "behavior_probability": 0.4390702578474877,
+                "completion": " b1c3\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.8239613425029972,
+                "stockfish_value_cp": 28.0,
+                "uci": "b1c3"
+              },
+              {
+                "action_index": 22,
+                "advantage": -0.15582428362173667,
+                "behavior_logprob": -0.7922646332790118,
+                "behavior_probability": 0.4528181661634481,
+                "completion": " f3d5\n",
+                "cp_regret": 41.0,
+                "reward": 0.42117005382450934,
+                "sequence_logprob": -0.7931301377247735,
+                "stockfish_value_cp": -13.0,
+                "uci": "f3d5"
+              },
+              {
+                "action_index": 22,
+                "advantage": -0.15582428362173667,
+                "behavior_logprob": -0.7922646332790118,
+                "behavior_probability": 0.4528181661634481,
+                "completion": " f3d5\n",
+                "cp_regret": 41.0,
+                "reward": 0.42117005382450934,
+                "sequence_logprob": -0.7931301377247735,
+                "stockfish_value_cp": -13.0,
+                "uci": "f3d5"
+              },
+              {
+                "action_index": 22,
+                "advantage": -0.15582428362173667,
+                "behavior_logprob": -0.7922646332790118,
+                "behavior_probability": 0.4528181661634481,
+                "completion": " f3d5\n",
+                "cp_regret": 41.0,
+                "reward": 0.42117005382450934,
+                "sequence_logprob": -0.7931301377247735,
+                "stockfish_value_cp": -13.0,
+                "uci": "f3d5"
+              },
+              {
+                "action_index": 22,
+                "advantage": -0.15582428362173667,
+                "behavior_logprob": -0.7922646332790118,
+                "behavior_probability": 0.4528181661634481,
+                "completion": " f3d5\n",
+                "cp_regret": 41.0,
+                "reward": 0.42117005382450934,
+                "sequence_logprob": -0.7931301377247735,
+                "stockfish_value_cp": -13.0,
+                "uci": "f3d5"
+              },
+              {
+                "action_index": 26,
+                "advantage": -1.458306345098146,
+                "behavior_logprob": -5.301987780889186,
+                "behavior_probability": 0.004981681566979288,
+                "completion": " f3f4\n",
+                "cp_regret": 69.0,
+                "reward": 0.1254097376139114,
+                "sequence_logprob": -5.3028532853349475,
+                "stockfish_value_cp": -41.0,
+                "uci": "f3f4"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          }
+        ],
+        "loss_metrics": {
+          "clock_cycle:unique": 6822356.0,
+          "loss:sum": 1977.3315639793873
+        },
+        "rehearsal_datums": 32,
+        "rehearsal_interfaces": {
+          "cot": 16,
+          "terse": 16
+        },
+        "rl_datums": 32,
+        "state_path": "tinker://sample-f933902035b1:train:0/weights/legal-action-rl-resume-step-2",
+        "step": 2
+      },
+      {
+        "active_groups": 4,
+        "behavior_sampler": "tinker://sample-09b1760e987e:train:0/sampler_weights/legal-action-rl-behavior-step-3-0927400d",
+        "group_attempts": 4,
+        "groups": [
+          {
+            "advantages_sum": 0.0,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 0.0008095028337805885,
+              "parent_rank_correlation": 0.4401424230017818,
+              "policy_ess": 3.864632553961524,
+              "rank_correlation": 0.4385847905644651,
+              "ranking_drift": -0.0015576324373167139,
+              "reward_spread": 1.972862881975598,
+              "top_agreement": 1.0
+            },
+            "fen": "rnb1kbnr/ppp2ppp/8/q3p3/8/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 2 5",
+            "n_legal": 30,
+            "objective": {
+              "difference": 8.881784197001252e-16,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": 0.00017110301203271394,
+              "signed_ce_loss": -4.809945236801703,
+              "surrogate_loss": -4.809945236801702
+            },
+            "samples": [
+              {
+                "action_index": 4,
+                "advantage": -0.6452456580046959,
+                "behavior_logprob": -3.0783348534670805,
+                "behavior_probability": 0.046035849297202745,
+                "completion": " b2b4\n",
+                "cp_regret": 264.0,
+                "reward": -0.7783936832753322,
+                "sequence_logprob": -3.0781637504550474,
+                "stockfish_value_cp": -106.0,
+                "uci": "b2b4"
+              },
+              {
+                "action_index": 17,
+                "advantage": 1.2866659763040351,
+                "behavior_logprob": -0.8453690488447841,
+                "behavior_probability": 0.4293988598125472,
+                "completion": " f1c4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.8451979458327514,
+                "stockfish_value_cp": 158.0,
+                "uci": "f1c4"
+              },
+              {
+                "action_index": 17,
+                "advantage": 1.2866659763040351,
+                "behavior_logprob": -0.8453690488447841,
+                "behavior_probability": 0.4293988598125472,
+                "completion": " f1c4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.8451979458327514,
+                "stockfish_value_cp": 158.0,
+                "uci": "f1c4"
+              },
+              {
+                "action_index": 21,
+                "advantage": -0.8565022043009045,
+                "behavior_logprob": -1.595833066842513,
+                "behavior_probability": 0.20273956252513403,
+                "completion": " f3e5\n",
+                "cp_regret": 516.0,
+                "reward": -0.9728628819755981,
+                "sequence_logprob": -1.59566196383048,
+                "stockfish_value_cp": -358.0,
+                "uci": "f3e5"
+              },
+              {
+                "action_index": 17,
+                "advantage": 1.2866659763040351,
+                "behavior_logprob": -0.8453690488447841,
+                "behavior_probability": 0.4293988598125472,
+                "completion": " f1c4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.8451979458327514,
+                "stockfish_value_cp": 158.0,
+                "uci": "f1c4"
+              },
+              {
+                "action_index": 21,
+                "advantage": -0.8565022043009045,
+                "behavior_logprob": -1.595833066842513,
+                "behavior_probability": 0.20273956252513403,
+                "completion": " f3e5\n",
+                "cp_regret": 516.0,
+                "reward": -0.9728628819755981,
+                "sequence_logprob": -1.59566196383048,
+                "stockfish_value_cp": -358.0,
+                "uci": "f3e5"
+              },
+              {
+                "action_index": 4,
+                "advantage": -0.6452456580046959,
+                "behavior_logprob": -3.0783348534670805,
+                "behavior_probability": 0.046035849297202745,
+                "completion": " b2b4\n",
+                "cp_regret": 264.0,
+                "reward": -0.7783936832753322,
+                "sequence_logprob": -3.0781637504550474,
+                "stockfish_value_cp": -106.0,
+                "uci": "b2b4"
+              },
+              {
+                "action_index": 21,
+                "advantage": -0.8565022043009045,
+                "behavior_logprob": -1.595833066842513,
+                "behavior_probability": 0.20273956252513403,
+                "completion": " f3e5\n",
+                "cp_regret": 516.0,
+                "reward": -0.9728628819755981,
+                "sequence_logprob": -1.59566196383048,
+                "stockfish_value_cp": -358.0,
+                "uci": "f3e5"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": 1.6653345369377348e-16,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 4,
+              "kl_current_vs_parent": 0.0001345447604808045,
+              "parent_rank_correlation": 0.5171339691891511,
+              "policy_ess": 3.713678312580527,
+              "rank_correlation": 0.5300400665269183,
+              "ranking_drift": 0.012906097337767153,
+              "reward_spread": 0.34670092082846904,
+              "top_agreement": 0.0
+            },
+            "fen": "r3k2r/pppn1ppp/3b1n2/q3p3/3P4/2N2N2/PPP2PPP/R1BQK2R w KQkq - 1 9",
+            "n_legal": 30,
+            "objective": {
+              "difference": -6.661338147750939e-16,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.8560218786860485,
+              "signed_ce_loss": 1.4823652369678888,
+              "surrogate_loss": 1.4823652369678881
+            },
+            "samples": [
+              {
+                "action_index": 12,
+                "advantage": 1.622551034353777,
+                "behavior_logprob": -1.937401237496859,
+                "behavior_probability": 0.1440778878916617,
+                "completion": " d1e2\n",
+                "cp_regret": 14.0,
+                "reward": 0.7797635419760476,
+                "sequence_logprob": -2.7934231161829075,
+                "stockfish_value_cp": -61.0,
+                "uci": "d1e2"
+              },
+              {
+                "action_index": 5,
+                "advantage": -0.13791004125700795,
+                "behavior_logprob": -1.2195247930229716,
+                "behavior_probability": 0.2953704956991315,
+                "completion": " c1d2\n",
+                "cp_regret": 31.0,
+                "reward": 0.544675486560162,
+                "sequence_logprob": -2.07554667170902,
+                "stockfish_value_cp": -78.0,
+                "uci": "c1d2"
+              },
+              {
+                "action_index": 20,
+                "advantage": -0.883922015056301,
+                "behavior_logprob": -2.8039480438749553,
+                "behavior_probability": 0.06057045513161468,
+                "completion": " f3e5\n",
+                "cp_regret": 39.0,
+                "reward": 0.4450547072841444,
+                "sequence_logprob": -3.659969922561004,
+                "stockfish_value_cp": -86.0,
+                "uci": "f3e5"
+              },
+              {
+                "action_index": 5,
+                "advantage": -0.13791004125700795,
+                "behavior_logprob": -1.2195247930229716,
+                "behavior_probability": 0.2953704956991315,
+                "completion": " c1d2\n",
+                "cp_regret": 31.0,
+                "reward": 0.544675486560162,
+                "sequence_logprob": -2.07554667170902,
+                "stockfish_value_cp": -78.0,
+                "uci": "c1d2"
+              },
+              {
+                "action_index": 5,
+                "advantage": -0.13791004125700795,
+                "behavior_logprob": -1.2195247930229716,
+                "behavior_probability": 0.2953704956991315,
+                "completion": " c1d2\n",
+                "cp_regret": 31.0,
+                "reward": 0.544675486560162,
+                "sequence_logprob": -2.07554667170902,
+                "stockfish_value_cp": -78.0,
+                "uci": "c1d2"
+              },
+              {
+                "action_index": 12,
+                "advantage": 1.622551034353777,
+                "behavior_logprob": -1.937401237496859,
+                "behavior_probability": 0.1440778878916617,
+                "completion": " d1e2\n",
+                "cp_regret": 14.0,
+                "reward": 0.7797635419760476,
+                "sequence_logprob": -2.7934231161829075,
+                "stockfish_value_cp": -61.0,
+                "uci": "d1e2"
+              },
+              {
+                "action_index": 14,
+                "advantage": -0.9737249649401145,
+                "behavior_logprob": -0.9354150523641084,
+                "behavior_probability": 0.3924229556503183,
+                "completion": " d4e5\n",
+                "cp_regret": 40.0,
+                "reward": 0.43306262114757854,
+                "sequence_logprob": -1.791436931050157,
+                "stockfish_value_cp": -87.0,
+                "uci": "d4e5"
+              },
+              {
+                "action_index": 14,
+                "advantage": -0.9737249649401145,
+                "behavior_logprob": -0.9354150523641084,
+                "behavior_probability": 0.3924229556503183,
+                "completion": " d4e5\n",
+                "cp_regret": 40.0,
+                "reward": 0.43306262114757854,
+                "sequence_logprob": -1.791436931050157,
+                "stockfish_value_cp": -87.0,
+                "uci": "d4e5"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": 0.0,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 0.000562917815853094,
+              "parent_rank_correlation": 0.5263787553611865,
+              "policy_ess": 2.7741311194406704,
+              "rank_correlation": 0.522780875701835,
+              "ranking_drift": -0.003597879659351544,
+              "reward_spread": 1.1235300150701015,
+              "top_agreement": 1.0
+            },
+            "fen": "r3kbnr/ppp2ppp/2n5/3qpb2/8/P3PN2/1P1PBPPP/RNBQK2R b KQkq - 4 6",
+            "n_legal": 56,
+            "objective": {
+              "difference": 1.7763568394002505e-15,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.44204228713475147,
+              "signed_ce_loss": -14.236794162647106,
+              "surrogate_loss": -14.236794162647104
+            },
+            "samples": [
+              {
+                "action_index": 28,
+                "advantage": 0.577128844234984,
+                "behavior_logprob": -0.5408159202163628,
+                "behavior_probability": 0.5822729702163554,
+                "completion": " e5e4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.9828582073511143,
+                "stockfish_value_cp": 30.0,
+                "uci": "e5e4"
+              },
+              {
+                "action_index": 46,
+                "advantage": -1.7867721429651882,
+                "behavior_logprob": -4.940911833470767,
+                "behavior_probability": 0.0071480775434556235,
+                "completion": " f8c5\n",
+                "cp_regret": 99.0,
+                "reward": -0.12353001507010153,
+                "sequence_logprob": -5.382954120605518,
+                "stockfish_value_cp": -69.0,
+                "uci": "f8c5"
+              },
+              {
+                "action_index": 28,
+                "advantage": 0.577128844234984,
+                "behavior_logprob": -0.5408159202163628,
+                "behavior_probability": 0.5822729702163554,
+                "completion": " e5e4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.9828582073511143,
+                "stockfish_value_cp": 30.0,
+                "uci": "e5e4"
+              },
+              {
+                "action_index": 28,
+                "advantage": 0.577128844234984,
+                "behavior_logprob": -0.5408159202163628,
+                "behavior_probability": 0.5822729702163554,
+                "completion": " e5e4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.9828582073511143,
+                "stockfish_value_cp": 30.0,
+                "uci": "e5e4"
+              },
+              {
+                "action_index": 28,
+                "advantage": 0.577128844234984,
+                "behavior_logprob": -0.5408159202163628,
+                "behavior_probability": 0.5822729702163554,
+                "completion": " e5e4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.9828582073511143,
+                "stockfish_value_cp": 30.0,
+                "uci": "e5e4"
+              },
+              {
+                "action_index": 43,
+                "advantage": -1.6760009224447159,
+                "behavior_logprob": -4.344408909395905,
+                "behavior_probability": 0.012979177850905974,
+                "completion": " f7f6\n",
+                "cp_regret": 92.0,
+                "reward": -0.07088195927817709,
+                "sequence_logprob": -4.786451196530656,
+                "stockfish_value_cp": -62.0,
+                "uci": "f7f6"
+              },
+              {
+                "action_index": 28,
+                "advantage": 0.577128844234984,
+                "behavior_logprob": -0.5408159202163628,
+                "behavior_probability": 0.5822729702163554,
+                "completion": " e5e4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.9828582073511143,
+                "stockfish_value_cp": 30.0,
+                "uci": "e5e4"
+              },
+              {
+                "action_index": 28,
+                "advantage": 0.577128844234984,
+                "behavior_logprob": -0.5408159202163628,
+                "behavior_probability": 0.5822729702163554,
+                "completion": " e5e4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.9828582073511143,
+                "stockfish_value_cp": 30.0,
+                "uci": "e5e4"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": 8.326672684688674e-17,
+            "behavior_probability_sum": 0.9999999999999999,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 0.0011496531665068275,
+              "parent_rank_correlation": 0.5016653424919602,
+              "policy_ess": 6.818048214810651,
+              "rank_correlation": 0.5019468079917686,
+              "ranking_drift": 0.00028146549980845315,
+              "reward_spread": 0.5108156346230788,
+              "top_agreement": 0.0
+            },
+            "fen": "r3k1nr/ppp2ppp/2nb4/3Npb2/1P6/P3PN2/3PBPPP/R1BQK2R b KQkq - 0 9",
+            "n_legal": 40,
+            "objective": {
+              "difference": -4.440892098500626e-16,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.2767210121113455,
+              "signed_ce_loss": -2.015868835693874,
+              "surrogate_loss": -2.0158688356938743
+            },
+            "samples": [
+              {
+                "action_index": 35,
+                "advantage": 1.0847138074364435,
+                "behavior_logprob": -1.4817765701595884,
+                "behavior_probability": 0.2272336330820017,
+                "completion": " g8e7\n",
+                "cp_regret": 15.0,
+                "reward": 0.7649938051691909,
+                "sequence_logprob": -1.758497582270934,
+                "stockfish_value_cp": -740.0,
+                "uci": "g8e7"
+              },
+              {
+                "action_index": 35,
+                "advantage": 1.0847138074364435,
+                "behavior_logprob": -1.4817765701595884,
+                "behavior_probability": 0.2272336330820017,
+                "completion": " g8e7\n",
+                "cp_regret": 15.0,
+                "reward": 0.7649938051691909,
+                "sequence_logprob": -1.758497582270934,
+                "stockfish_value_cp": -740.0,
+                "uci": "g8e7"
+              },
+              {
+                "action_index": 28,
+                "advantage": -1.4908819592813367,
+                "behavior_logprob": -2.1635557112323407,
+                "behavior_probability": 0.11491578637900982,
+                "completion": " f5e6\n",
+                "cp_regret": 56.0,
+                "reward": 0.25417817054611214,
+                "sequence_logprob": -2.440276723343686,
+                "stockfish_value_cp": -781.0,
+                "uci": "f5e6"
+              },
+              {
+                "action_index": 35,
+                "advantage": 1.0847138074364435,
+                "behavior_logprob": -1.4817765701595884,
+                "behavior_probability": 0.2272336330820017,
+                "completion": " g8e7\n",
+                "cp_regret": 15.0,
+                "reward": 0.7649938051691909,
+                "sequence_logprob": -1.758497582270934,
+                "stockfish_value_cp": -740.0,
+                "uci": "g8e7"
+              },
+              {
+                "action_index": 36,
+                "advantage": -0.09079250124888569,
+                "behavior_logprob": -1.4192324637220959,
+                "behavior_probability": 0.24189961239040858,
+                "completion": " g8f6\n",
+                "cp_regret": 32.0,
+                "reward": 0.5318566767292974,
+                "sequence_logprob": -1.6959534758334414,
+                "stockfish_value_cp": -757.0,
+                "uci": "g8f6"
+              },
+              {
+                "action_index": 36,
+                "advantage": -0.09079250124888569,
+                "behavior_logprob": -1.4192324637220959,
+                "behavior_probability": 0.24189961239040858,
+                "completion": " g8f6\n",
+                "cp_regret": 32.0,
+                "reward": 0.5318566767292974,
+                "sequence_logprob": -1.6959534758334414,
+                "stockfish_value_cp": -757.0,
+                "uci": "g8f6"
+              },
+              {
+                "action_index": 28,
+                "advantage": -1.4908819592813367,
+                "behavior_logprob": -2.1635557112323407,
+                "behavior_probability": 0.11491578637900982,
+                "completion": " f5e6\n",
+                "cp_regret": 56.0,
+                "reward": 0.25417817054611214,
+                "sequence_logprob": -2.440276723343686,
+                "stockfish_value_cp": -781.0,
+                "uci": "f5e6"
+              },
+              {
+                "action_index": 36,
+                "advantage": -0.09079250124888569,
+                "behavior_logprob": -1.4192324637220959,
+                "behavior_probability": 0.24189961239040858,
+                "completion": " g8f6\n",
+                "cp_regret": 32.0,
+                "reward": 0.5318566767292974,
+                "sequence_logprob": -1.6959534758334414,
+                "stockfish_value_cp": -757.0,
+                "uci": "g8f6"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          }
+        ],
+        "loss_metrics": {
+          "clock_cycle:unique": 4800958.0,
+          "loss:sum": 2146.839857339859
+        },
+        "rehearsal_datums": 32,
+        "rehearsal_interfaces": {
+          "cot": 16,
+          "terse": 16
+        },
+        "rl_datums": 32,
+        "state_path": "tinker://sample-09b1760e987e:train:0/weights/legal-action-rl-resume-step-3",
+        "step": 3
+      },
+      {
+        "active_groups": 4,
+        "behavior_sampler": "tinker://sample-09b1760e987e:train:0/sampler_weights/legal-action-rl-behavior-step-4-5dff47d5",
+        "group_attempts": 4,
+        "groups": [
+          {
+            "advantages_sum": -3.3306690738754696e-16,
+            "behavior_probability_sum": 1.0,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 0.0007715887623956598,
+              "parent_rank_correlation": 0.7060225768848424,
+              "policy_ess": 2.6017865070807598,
+              "rank_correlation": 0.7054725722806734,
+              "ranking_drift": -0.0005500046041689854,
+              "reward_spread": 0.8267075609799364,
+              "top_agreement": 1.0
+            },
+            "fen": "rnbqkb1r/pp2pppp/5n2/2pp4/2P5/1P3N2/P1QPPPPP/RNB1KB1R b KQkq - 1 4",
+            "n_legal": 32,
+            "objective": {
+              "difference": 1.1102230246251565e-16,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": 0.000697577543470218,
+              "signed_ce_loss": -0.8081013513557098,
+              "surrogate_loss": -0.8081013513557097
+            },
+            "samples": [
+              {
+                "action_index": 5,
+                "advantage": -0.6589152154683429,
+                "behavior_logprob": -0.9236655461319933,
+                "behavior_probability": 0.3970609251831235,
+                "completion": " b8c6\n",
+                "cp_regret": 64.0,
+                "reward": 0.17329243902006364,
+                "sequence_logprob": -0.922967968588523,
+                "stockfish_value_cp": 21.0,
+                "uci": "b8c6"
+              },
+              {
+                "action_index": 5,
+                "advantage": -0.6589152154683429,
+                "behavior_logprob": -0.9236655461319933,
+                "behavior_probability": 0.3970609251831235,
+                "completion": " b8c6\n",
+                "cp_regret": 64.0,
+                "reward": 0.17329243902006364,
+                "sequence_logprob": -0.922967968588523,
+                "stockfish_value_cp": 21.0,
+                "uci": "b8c6"
+              },
+              {
+                "action_index": 5,
+                "advantage": -0.6589152154683429,
+                "behavior_logprob": -0.9236655461319933,
+                "behavior_probability": 0.3970609251831235,
+                "completion": " b8c6\n",
+                "cp_regret": 64.0,
+                "reward": 0.17329243902006364,
+                "sequence_logprob": -0.922967968588523,
+                "stockfish_value_cp": 21.0,
+                "uci": "b8c6"
+              },
+              {
+                "action_index": 5,
+                "advantage": -0.6589152154683429,
+                "behavior_logprob": -0.9236655461319933,
+                "behavior_probability": 0.3970609251831235,
+                "completion": " b8c6\n",
+                "cp_regret": 64.0,
+                "reward": 0.17329243902006364,
+                "sequence_logprob": -0.922967968588523,
+                "stockfish_value_cp": 21.0,
+                "uci": "b8c6"
+              },
+              {
+                "action_index": 13,
+                "advantage": 1.70524453828909,
+                "behavior_logprob": -0.7528756532665929,
+                "behavior_probability": 0.47101014153947046,
+                "completion": " d5d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.7521780757231227,
+                "stockfish_value_cp": 85.0,
+                "uci": "d5d4"
+              },
+              {
+                "action_index": 20,
+                "advantage": -0.11591299923646592,
+                "behavior_logprob": -2.8701623914773866,
+                "behavior_probability": 0.05668971990495637,
+                "completion": " e7e6\n",
+                "cp_regret": 46.0,
+                "reward": 0.3631713323876957,
+                "sequence_logprob": -2.8694648139339165,
+                "stockfish_value_cp": 39.0,
+                "uci": "e7e6"
+              },
+              {
+                "action_index": 5,
+                "advantage": -0.6589152154683429,
+                "behavior_logprob": -0.9236655461319933,
+                "behavior_probability": 0.3970609251831235,
+                "completion": " b8c6\n",
+                "cp_regret": 64.0,
+                "reward": 0.17329243902006364,
+                "sequence_logprob": -0.922967968588523,
+                "stockfish_value_cp": 21.0,
+                "uci": "b8c6"
+              },
+              {
+                "action_index": 13,
+                "advantage": 1.70524453828909,
+                "behavior_logprob": -0.7528756532665929,
+                "behavior_probability": 0.47101014153947046,
+                "completion": " d5d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.7521780757231227,
+                "stockfish_value_cp": 85.0,
+                "uci": "d5d4"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": 0.0,
+            "behavior_probability_sum": 0.9999999999999999,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 5,
+              "kl_current_vs_parent": 0.0031338995547770133,
+              "parent_rank_correlation": 0.5290142337745422,
+              "policy_ess": 3.7335303883253292,
+              "rank_correlation": 0.5386793525189244,
+              "ranking_drift": 0.00966511874438225,
+              "reward_spread": 1.8710743614408363,
+              "top_agreement": 1.0
+            },
+            "fen": "r1bqk2r/pp3ppp/2nbpn2/2pp4/2P5/BPN2N1P/P1QPPPP1/R3KB1R b KQkq - 2 7",
+            "n_legal": 43,
+            "objective": {
+              "difference": 0.0,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.1758987869790669,
+              "signed_ce_loss": -9.549583087515444,
+              "surrogate_loss": -9.549583087515444
+            },
+            "samples": [
+              {
+                "action_index": 14,
+                "advantage": -1.1092035269606029,
+                "behavior_logprob": -2.634987341876533,
+                "behavior_probability": 0.0717198772419062,
+                "completion": " d6b8\n",
+                "cp_regret": 252.0,
+                "reward": -0.7550871434940362,
+                "sequence_logprob": -2.8108861288556,
+                "stockfish_value_cp": -60.0,
+                "uci": "d6b8"
+              },
+              {
+                "action_index": 13,
+                "advantage": 0.9880220572241922,
+                "behavior_logprob": -0.7181420024738348,
+                "behavior_probability": 0.48765748114005847,
+                "completion": " d5d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.8940407894529017,
+                "stockfish_value_cp": 192.0,
+                "uci": "d5d4"
+              },
+              {
+                "action_index": 13,
+                "advantage": 0.9880220572241922,
+                "behavior_logprob": -0.7181420024738348,
+                "behavior_probability": 0.48765748114005847,
+                "completion": " d5d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.8940407894529017,
+                "stockfish_value_cp": 192.0,
+                "uci": "d5d4"
+              },
+              {
+                "action_index": 27,
+                "advantage": -0.9312642726486876,
+                "behavior_logprob": -2.282445076459064,
+                "behavior_probability": 0.10203441950841716,
+                "completion": " e6e5\n",
+                "cp_regret": 195.0,
+                "reward": -0.6061766495916119,
+                "sequence_logprob": -2.458343863438131,
+                "stockfish_value_cp": -3.0,
+                "uci": "e6e5"
+              },
+              {
+                "action_index": 13,
+                "advantage": 0.9880220572241922,
+                "behavior_logprob": -0.7181420024738348,
+                "behavior_probability": 0.48765748114005847,
+                "completion": " d5d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.8940407894529017,
+                "stockfish_value_cp": 192.0,
+                "uci": "d5d4"
+              },
+              {
+                "action_index": 11,
+                "advantage": -0.6638190202683351,
+                "behavior_logprob": -4.067047464010765,
+                "behavior_probability": 0.01712788462076801,
+                "completion": " c8d7\n",
+                "cp_regret": 141.0,
+                "reward": -0.3823620406239603,
+                "sequence_logprob": -4.2429462509898315,
+                "stockfish_value_cp": 51.0,
+                "uci": "c8d7"
+              },
+              {
+                "action_index": 15,
+                "advantage": -1.2478014090191434,
+                "behavior_logprob": -3.7182706627780338,
+                "behavior_probability": 0.024275912806360076,
+                "completion": " d6c7\n",
+                "cp_regret": 329.0,
+                "reward": -0.8710743614408363,
+                "sequence_logprob": -3.8941694497571007,
+                "stockfish_value_cp": -137.0,
+                "uci": "d6c7"
+              },
+              {
+                "action_index": 13,
+                "advantage": 0.9880220572241922,
+                "behavior_logprob": -0.7181420024738348,
+                "behavior_probability": 0.48765748114005847,
+                "completion": " d5d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -0.8940407894529017,
+                "stockfish_value_cp": 192.0,
+                "uci": "d5d4"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": -2.220446049250313e-16,
+            "behavior_probability_sum": 0.9999999999999999,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 3,
+              "kl_current_vs_parent": 0.010758290552992881,
+              "parent_rank_correlation": 0.7032080778103336,
+              "policy_ess": 2.2762636665418907,
+              "rank_correlation": 0.6905591316766232,
+              "ranking_drift": -0.01264894613371037,
+              "reward_spread": 0.8090224633501004,
+              "top_agreement": 0.0
+            },
+            "fen": "rnbqkb1r/pp2pppp/5n2/2pp4/3P4/2P1PN2/PP3PPP/RNBQKB1R b KQkq - 2 4",
+            "n_legal": 32,
+            "objective": {
+              "difference": 0.0,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.0002607546513507808,
+              "signed_ce_loss": -8.327145429345672,
+              "surrogate_loss": -8.327145429345672
+            },
+            "samples": [
+              {
+                "action_index": 12,
+                "advantage": -1.986975109946802,
+                "behavior_logprob": -3.551468447611881,
+                "behavior_probability": 0.02868248998060489,
+                "completion": " c8g4\n",
+                "cp_regret": 69.0,
+                "reward": 0.1254097376139114,
+                "sequence_logprob": -3.551729202263232,
+                "stockfish_value_cp": -70.0,
+                "uci": "c8g4"
+              },
+              {
+                "action_index": 20,
+                "advantage": 0.5720301161993936,
+                "behavior_logprob": -0.44460691984423256,
+                "behavior_probability": 0.6410762208525717,
+                "completion": " e7e6\n",
+                "cp_regret": 4.0,
+                "reward": 0.9344322009640118,
+                "sequence_logprob": -0.4448676744955833,
+                "stockfish_value_cp": -5.0,
+                "uci": "e7e6"
+              },
+              {
+                "action_index": 5,
+                "advantage": -1.4452055872495597,
+                "behavior_logprob": -1.934975433931718,
+                "behavior_probability": 0.14442781680357125,
+                "completion": " b8c6\n",
+                "cp_regret": 52.0,
+                "reward": 0.29668868200301945,
+                "sequence_logprob": -1.935236188583069,
+                "stockfish_value_cp": -53.0,
+                "uci": "b8c6"
+              },
+              {
+                "action_index": 20,
+                "advantage": 0.5720301161993936,
+                "behavior_logprob": -0.44460691984423256,
+                "behavior_probability": 0.6410762208525717,
+                "completion": " e7e6\n",
+                "cp_regret": 4.0,
+                "reward": 0.9344322009640118,
+                "sequence_logprob": -0.4448676744955833,
+                "stockfish_value_cp": -5.0,
+                "uci": "e7e6"
+              },
+              {
+                "action_index": 20,
+                "advantage": 0.5720301161993936,
+                "behavior_logprob": -0.44460691984423256,
+                "behavior_probability": 0.6410762208525717,
+                "completion": " e7e6\n",
+                "cp_regret": 4.0,
+                "reward": 0.9344322009640118,
+                "sequence_logprob": -0.4448676744955833,
+                "stockfish_value_cp": -5.0,
+                "uci": "e7e6"
+              },
+              {
+                "action_index": 20,
+                "advantage": 0.5720301161993936,
+                "behavior_logprob": -0.44460691984423256,
+                "behavior_probability": 0.6410762208525717,
+                "completion": " e7e6\n",
+                "cp_regret": 4.0,
+                "reward": 0.9344322009640118,
+                "sequence_logprob": -0.4448676744955833,
+                "stockfish_value_cp": -5.0,
+                "uci": "e7e6"
+              },
+              {
+                "action_index": 20,
+                "advantage": 0.5720301161993936,
+                "behavior_logprob": -0.44460691984423256,
+                "behavior_probability": 0.6410762208525717,
+                "completion": " e7e6\n",
+                "cp_regret": 4.0,
+                "reward": 0.9344322009640118,
+                "sequence_logprob": -0.4448676744955833,
+                "stockfish_value_cp": -5.0,
+                "uci": "e7e6"
+              },
+              {
+                "action_index": 20,
+                "advantage": 0.5720301161993936,
+                "behavior_logprob": -0.44460691984423256,
+                "behavior_probability": 0.6410762208525717,
+                "completion": " e7e6\n",
+                "cp_regret": 4.0,
+                "reward": 0.9344322009640118,
+                "sequence_logprob": -0.4448676744955833,
+                "stockfish_value_cp": -5.0,
+                "uci": "e7e6"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          },
+          {
+            "advantages_sum": 2.220446049250313e-16,
+            "behavior_probability_sum": 0.9999999999999999,
+            "behavior_temperature": 1.0,
+            "diagnostics": {
+              "clip_fraction": 0.0,
+              "empirical_unique_actions": 6,
+              "kl_current_vs_parent": 0.0027146521310051925,
+              "parent_rank_correlation": 0.6857157455602059,
+              "policy_ess": 3.4084366717255876,
+              "rank_correlation": 0.683215554211709,
+              "ranking_drift": -0.002500191348496883,
+              "reward_spread": 0.7970055214757423,
+              "top_agreement": 0.0
+            },
+            "fen": "r1bqk2r/pp3ppp/2nbp3/2pp4/3Pn3/2P1PN2/PPQ1BPPP/RNB2RK1 b kq - 7 8",
+            "n_legal": 49,
+            "objective": {
+              "difference": 3.3306690738754696e-16,
+              "explanation": "logsumexp(s) * sum(A) cancelled because sum(A)=0; valid for one on-policy step over the complete legal set trained with signed-weight cross_entropy",
+              "logsumexp": -0.33072091151891025,
+              "signed_ce_loss": -0.9619534442270079,
+              "surrogate_loss": -0.9619534442270076
+            },
+            "samples": [
+              {
+                "action_index": 6,
+                "advantage": 1.332948376572537,
+                "behavior_logprob": -1.7127566032314399,
+                "behavior_probability": 0.18036790394478056,
+                "completion": " c5d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -2.04347751475035,
+                "stockfish_value_cp": 25.0,
+                "uci": "c5d4"
+              },
+              {
+                "action_index": 4,
+                "advantage": 1.0620735128843624,
+                "behavior_logprob": -2.5844099115459107,
+                "behavior_probability": 0.07544058308638903,
+                "completion": " b7b6\n",
+                "cp_regret": 5.0,
+                "reward": 0.9183789142182763,
+                "sequence_logprob": -2.915130823064821,
+                "stockfish_value_cp": 20.0,
+                "uci": "b7b6"
+              },
+              {
+                "action_index": 24,
+                "advantage": -0.5087415382222601,
+                "behavior_logprob": -3.8104872751776204,
+                "behavior_probability": 0.022137389328174703,
+                "completion": " d8c7\n",
+                "cp_regret": 39.0,
+                "reward": 0.4450547072841444,
+                "sequence_logprob": -4.141208186696531,
+                "stockfish_value_cp": -14.0,
+                "uci": "d8c7"
+              },
+              {
+                "action_index": 6,
+                "advantage": 1.332948376572537,
+                "behavior_logprob": -1.7127566032314399,
+                "behavior_probability": 0.18036790394478056,
+                "completion": " c5d4\n",
+                "cp_regret": 0.0,
+                "reward": 1.0,
+                "sequence_logprob": -2.04347751475035,
+                "stockfish_value_cp": 25.0,
+                "uci": "c5d4"
+              },
+              {
+                "action_index": 35,
+                "advantage": -1.3120637538199413,
+                "behavior_logprob": -3.3314164618309685,
+                "behavior_probability": 0.03574244139056835,
+                "completion": " e4g5\n",
+                "cp_regret": 61.0,
+                "reward": 0.20299447852425767,
+                "sequence_logprob": -3.6621373733498785,
+                "stockfish_value_cp": -36.0,
+                "uci": "e4g5"
+              },
+              {
+                "action_index": 13,
+                "advantage": -0.34619125903984516,
+                "behavior_logprob": -2.495777316577033,
+                "behavior_probability": 0.08243235044912206,
+                "completion": " c8d7\n",
+                "cp_regret": 35.0,
+                "reward": 0.49403500062086514,
+                "sequence_logprob": -2.826498228095943,
+                "stockfish_value_cp": -10.0,
+                "uci": "c8d7"
+              },
+              {
+                "action_index": 41,
+                "advantage": -0.7804868574736947,
+                "behavior_logprob": -0.7041878905236267,
+                "behavior_probability": 0.49451000749345764,
+                "completion": " f7f5\n",
+                "cp_regret": 46.0,
+                "reward": 0.3631713323876957,
+                "sequence_logprob": -1.034908802042537,
+                "stockfish_value_cp": -21.0,
+                "uci": "f7f5"
+              },
+              {
+                "action_index": 41,
+                "advantage": -0.7804868574736947,
+                "behavior_logprob": -0.7041878905236267,
+                "behavior_probability": 0.49451000749345764,
+                "completion": " f7f5\n",
+                "cp_regret": 46.0,
+                "reward": 0.3631713323876957,
+                "sequence_logprob": -1.034908802042537,
+                "stockfish_value_cp": -21.0,
+                "uci": "f7f5"
+              }
+            ],
+            "skip_reason": null,
+            "skipped": false
+          }
+        ],
+        "loss_metrics": {
+          "clock_cycle:unique": 4800975.0,
+          "loss:sum": 1910.0417969226837
+        },
+        "rehearsal_datums": 32,
+        "rehearsal_interfaces": {
+          "cot": 16,
+          "terse": 16
+        },
+        "rl_datums": 32,
+        "state_path": "tinker://sample-09b1760e987e:train:0/weights/legal-action-rl-resume-step-4",
+        "step": 4
+      }
+    ],
+    "steps_run": 4
+  },
+  "verdict": {
+    "candidate_minus_parent_bench": {
+      "blunder_rate": -0.005864915488788119,
+      "match_score": 0.030000000000000027,
+      "severe_blunder_rate": -0.009987278031532508
+    },
+    "candidate_minus_parent_ranking": {
+      "blunder_probability": -0.00032181132223207953,
+      "expected_cp_regret": -2.5652224787269233,
+      "severe_blunder_probability": -2.9679934031801025e-05,
+      "top_choice_agreement": 0.0
+    },
+    "category": "no added value beyond direct legal-action distillation",
+    "cot_guard_ok": false,
+    "cot_interface_guard": {
+      "cp_regret_worse": 94.409,
+      "format_rate_drop": -0.166667,
+      "grounded_rate_drop": 0.0,
+      "legal_rate_drop": -0.15
+    },
+    "decision_rule": "success requires candidate match score > parent, candidate game blunder rate < parent, no match-score regression, frozen ranking expected regret and blunder probability no worse than parent, and the Task-297 CoT legal/format/regret/groundedness guard to pass",
+    "direct_distillation_reference": {
+      "bench": {
+        "blunder_rate": 0.19868852459016392,
+        "blunder_rate_ci95": [
+          0.17509777680940702,
+          0.2229327587991231
+        ],
+        "divergence_rate": 0.1997,
+        "games": 50,
+        "match_score": 0.38,
+        "match_score_ci95": [
+          0.27,
+          0.49
+        ],
+        "severe_blunder_rate": 0.06032786885245902,
+        "severe_blunder_rate_ci95": [
+          0.050879114771236626,
+          0.07107561744115382
+        ]
+      },
+      "checkpoint_id": "lptrt_sft-3364ba65",
+      "cot": {
+        "avg_reason_chars": 1502.725,
+        "best_move_rate": 0.0,
+        "blunder_rate": 0.0,
+        "greedy_format_ok_rate": 0.0,
+        "greedy_format_rate": 0.0,
+        "greedy_legal_rate": 0.0,
+        "grounded_claim_rate": null,
+        "grounded_claims": 0,
+        "mate_avoided_rate": 0.0,
+        "mate_found_rate": null,
+        "mean_regret_cp": null,
+        "median_regret_cp": null,
+        "positions": 120,
+        "sampled_legal_rate": 0.9416666666666667,
+        "severe_blunder_rate": 0.0,
+        "top3_rate": 0.0
+      },
+      "ranking": {
+        "blunder_probability": 0.6235075438937137,
+        "expected_cp_regret": 966.8839839358908,
+        "mean_legal_entropy": 1.899649978804994,
+        "positions": 72,
+        "ranking_change": {
+          "mean_abs_probability_change": 0.02356272663157859,
+          "mean_kl_from_parent": 0.17757835823534734,
+          "top_choice_changed": 0.3194444444444444,
+          "top_choice_improved": 0.19444444444444445,
+          "top_choice_worsened": 0.125
+        },
+        "severe_blunder_probability": 0.3220149007882838,
+        "top_choice_agreement": 0.16666666666666666
+      },
+      "verdict": "merely sharpened existing beliefs"
+    },
+    "game_better": true,
+    "match_guard_ok": true,
+    "ranking_guard_ok": true,
+    "second_chunk_allowed": false,
+    "success": false
+  },
+  "verdict_path": "chess-trainer/docs/research/LEGAL_ACTION_RL_VERDICT.md"
+}

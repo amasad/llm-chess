@@ -1,0 +1,311 @@
+{
+  "corpus_report": {
+    "total_rows": 160000,
+    "budget_rows": 12800,
+    "cot_fraction": 0.08,
+    "unique_supply_rows": 3200,
+    "shortfall_factor": 4.0,
+    "max_repeats": 4,
+    "commentary_source": "commentary_cot_cp15_v7",
+    "fresh_key": "commentary_cot_cp15_v7_shufsub12800_seed403",
+    "fresh_rows": 12800,
+    "supply_key": "commentary_cot_cp15_v7_shufsub3200_seed403",
+    "supply_rows": 3200,
+    "terse_key": "egsweep_eg30_dataset_s400000",
+    "terse_pool_rows": 368000,
+    "terse_cot_rows_stripped": 32000,
+    "arms": {
+      "rep4": {
+        "arm": "rep4",
+        "fill": "repeat",
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v7_shufsub3200_seed403",
+          "cot_rows": 12800,
+          "cot_fraction": 0.08,
+          "total_rows": 160000,
+          "opted_out": false,
+          "budget_rows": 12800,
+          "budget_fraction": 0.08,
+          "unique_supply_rows": 3200,
+          "requested_fill": "repeat",
+          "max_repeats": 4,
+          "fill_strategy": "repeat",
+          "unique_cot_rows": 3200,
+          "repeats": 4,
+          "repeat_capped": false,
+          "pad_key": null,
+          "pad_rows": 0,
+          "shortfall_rows": 9600,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "shuffle_seed": 403,
+        "supply_rows": 3200,
+        "budget_rows": 12800
+      },
+      "shrink": {
+        "arm": "shrink",
+        "fill": "shrink",
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v7_shufsub3200_seed403",
+          "cot_rows": 3200,
+          "cot_fraction": 0.02,
+          "total_rows": 160000,
+          "opted_out": false,
+          "budget_rows": 12800,
+          "budget_fraction": 0.08,
+          "unique_supply_rows": 3200,
+          "requested_fill": "shrink",
+          "max_repeats": 4,
+          "fill_strategy": "shrink",
+          "unique_cot_rows": 3200,
+          "repeats": 1,
+          "repeat_capped": false,
+          "pad_key": null,
+          "pad_rows": 0,
+          "shortfall_rows": 9600,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "shuffle_seed": 403,
+        "supply_rows": 3200,
+        "budget_rows": 12800
+      },
+      "fresh": {
+        "arm": "fresh",
+        "fill": "unique",
+        "cot": {
+          "cot_key": "commentary_cot_cp15_v7_shufsub12800_seed403",
+          "cot_rows": 12800,
+          "cot_fraction": 0.08,
+          "total_rows": 160000,
+          "opted_out": false,
+          "budget_rows": 12800,
+          "budget_fraction": 0.08,
+          "unique_supply_rows": 12800,
+          "requested_fill": "repeat",
+          "max_repeats": 4,
+          "fill_strategy": "unique",
+          "unique_cot_rows": 12800,
+          "repeats": 1,
+          "repeat_capped": false,
+          "pad_key": null,
+          "pad_rows": 0,
+          "shortfall_rows": 0,
+          "modes": [
+            "terse",
+            "cot"
+          ]
+        },
+        "terse_source_key": "egsweep_eg30_dataset_s400000",
+        "shuffle_seed": 403,
+        "supply_rows": 12800,
+        "budget_rows": 12800
+      }
+    },
+    "steps_per_arm": 1250,
+    "disjointness": "every arm draws its terse rows from ONE shuffled pool (the egsweep_eg30_dataset_s400000 corpus with its own CoT blend stripped) and its CoT rows from nested prefixes of one seeded commentary sub-slice, so the arms differ ONLY in what fills the blend budget"
+  },
+  "parent_id": "commscale5_sft-3e25da17",
+  "parent_cot_interface": {
+    "positions": 200,
+    "greedy_legal_rate": 0.96,
+    "greedy_format_ok_rate": 0.965,
+    "sampled_legal_rate": 1.0,
+    "mean_regret_cp": 676.7239583333334,
+    "median_regret_cp": 23.0,
+    "best_move_rate": 0.3072916666666667,
+    "top3_rate": 0.5416666666666666,
+    "blunder_rate": 0.16145833333333334,
+    "severe_blunder_rate": 0.13020833333333334,
+    "mate_found_rate": 0.3,
+    "mate_avoided_rate": 0.9130434782608695,
+    "avg_reason_chars": 255.335,
+    "grounded_claim_rate": 0.8252427184466019,
+    "grounded_claims": 103
+  },
+  "arms": {
+    "rep4": {
+      "checkpoint_id": "cmr4_sft-47a902e6",
+      "sampler_path": "tinker://sample-737bfb9b9ee1:train:0/sampler_weights/chess-sft-sampler-d0692ce0",
+      "fill": "repeat",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.64,
+          "match_score": 0.32,
+          "avg_game_plies": 118.2,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 85.5,
+          "scored_moves": 2952,
+          "blunder_rate": 0.1528,
+          "severe_blunder_rate": 0.0579
+        },
+        "sampled": {
+          "completion_rate": 0.98,
+          "match_score": 0.45,
+          "avg_game_plies": 129.6,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 70.0,
+          "scored_moves": 3237,
+          "blunder_rate": 0.1613,
+          "severe_blunder_rate": 0.0596
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": -0.015,
+        "format_rate_drop": -0.02,
+        "cp_regret_worse": -30.898,
+        "grounded_rate_drop": -0.020118,
+        "paired": true,
+        "paired_positions": 187
+      },
+      "cot_guard_ok": true,
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.975,
+        "greedy_format_ok_rate": 0.985,
+        "sampled_legal_rate": 0.98,
+        "mean_regret_cp": 780.4564102564102,
+        "median_regret_cp": 31,
+        "best_move_rate": 0.2717948717948718,
+        "top3_rate": 0.5128205128205128,
+        "blunder_rate": 0.1794871794871795,
+        "severe_blunder_rate": 0.15897435897435896,
+        "mate_found_rate": 0.4,
+        "mate_avoided_rate": 0.9130434782608695,
+        "avg_reason_chars": 190.87,
+        "grounded_claim_rate": 0.845360824742268,
+        "grounded_claims": 97
+      }
+    },
+    "shrink": {
+      "checkpoint_id": "cmsh_sft-3a2c36f1",
+      "sampler_path": "tinker://sample-34ebbba7db33:train:0/sampler_weights/chess-sft-sampler-f82aa893",
+      "fill": "shrink",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.76,
+          "match_score": 0.3,
+          "avg_game_plies": 134.1,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 83.5,
+          "scored_moves": 3348,
+          "blunder_rate": 0.1646,
+          "severe_blunder_rate": 0.0565
+        },
+        "sampled": {
+          "completion_rate": 0.98,
+          "match_score": 0.52,
+          "avg_game_plies": 127.5,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 62.0,
+          "scored_moves": 3188,
+          "blunder_rate": 0.17,
+          "severe_blunder_rate": 0.0596
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": 0.095,
+        "format_rate_drop": 0.085,
+        "cp_regret_worse": -93.5,
+        "grounded_rate_drop": 0.199494,
+        "paired": true,
+        "paired_positions": 168
+      },
+      "cot_guard_ok": false,
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.865,
+        "greedy_format_ok_rate": 0.88,
+        "sampled_legal_rate": 0.99,
+        "mean_regret_cp": 593.6242774566474,
+        "median_regret_cp": 23,
+        "best_move_rate": 0.3179190751445087,
+        "top3_rate": 0.5202312138728323,
+        "blunder_rate": 0.20809248554913296,
+        "severe_blunder_rate": 0.15606936416184972,
+        "mate_found_rate": 0.4,
+        "mate_avoided_rate": 0.9565217391304348,
+        "avg_reason_chars": 576.97,
+        "grounded_claim_rate": 0.625748502994012,
+        "grounded_claims": 334
+      }
+    },
+    "fresh": {
+      "checkpoint_id": "cmfr_sft-e0fe465d",
+      "sampler_path": "tinker://sample-9afb58b1b6cb:train:0/sampler_weights/chess-sft-sampler-f3809fb0",
+      "fill": "unique",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.7,
+          "match_score": 0.27,
+          "avg_game_plies": 128.7,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 70.0,
+          "scored_moves": 3212,
+          "blunder_rate": 0.1544,
+          "severe_blunder_rate": 0.0595
+        },
+        "sampled": {
+          "completion_rate": 1.0,
+          "match_score": 0.49,
+          "avg_game_plies": 98.9,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "scored_moves": 2473,
+          "blunder_rate": 0.1973,
+          "severe_blunder_rate": 0.0647
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": 0.0,
+        "format_rate_drop": 0.0,
+        "cp_regret_worse": 18.027,
+        "grounded_rate_drop": 0.100666,
+        "paired": true,
+        "paired_positions": 184
+      },
+      "cot_guard_ok": false,
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.96,
+        "greedy_format_ok_rate": 0.965,
+        "sampled_legal_rate": 0.98,
+        "mean_regret_cp": 599.9635416666666,
+        "median_regret_cp": 32.0,
+        "best_move_rate": 0.2604166666666667,
+        "top3_rate": 0.4791666666666667,
+        "blunder_rate": 0.17708333333333334,
+        "severe_blunder_rate": 0.13541666666666666,
+        "mate_found_rate": 0.5,
+        "mate_avoided_rate": 0.8260869565217391,
+        "avg_reason_chars": 329.72,
+        "grounded_claim_rate": 0.7245762711864406,
+        "grounded_claims": 236
+      }
+    }
+  },
+  "noise_threshold": 0.1414213562373095,
+  "winning_fill_strategy": "repeat",
+  "decision_notes": [
+    "shrink DISQUALIFIED: CoT interface guard failed vs the parent ({'legal_rate_drop': 0.095, 'format_rate_drop': 0.085, 'cp_regret_worse': -93.5, 'grounded_rate_drop': 0.199494, 'paired': True, 'paired_positions': 168})",
+    "only rep4 cleared the interface guard"
+  ]
+}

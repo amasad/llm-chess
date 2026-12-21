@@ -1,0 +1,309 @@
+{
+  "winning_cp": 300,
+  "drawing_plies": [
+    {
+      "fen": "8/8/3R4/2kn4/5p2/4r3/5K2/8 w - - 14 64",
+      "cp": -349,
+      "material": -4.0,
+      "ply": 126,
+      "game_id": "position-316",
+      "fires_after": false
+    },
+    {
+      "fen": "r1bR4/4k1p1/3p1p2/pp3P2/8/7P/PPPK2P1/8 w - - 8 37",
+      "cp": -195,
+      "material": -2.0,
+      "ply": 72,
+      "game_id": "position-157",
+      "fires_after": false
+    },
+    {
+      "fen": "2rr4/p2b1p1p/2p1p3/4k3/8/8/2K2q2/8 w - - 10 46",
+      "cp": -1448,
+      "material": -27.0,
+      "ply": 90,
+      "game_id": "position-008",
+      "fires_after": false
+    },
+    {
+      "fen": "2kr1b1r/ppp1p2p/4pnp1/8/4P3/2N5/PPn2PPP/1RB1KB1R w - - 7 18",
+      "cp": -154,
+      "material": -1.0,
+      "ply": 34,
+      "game_id": "position-307",
+      "fires_after": false
+    },
+    {
+      "fen": "1B6/1p6/4n3/4P3/4k3/8/PP5P/6K1 b - - 10 46",
+      "cp": -376,
+      "material": -3.0,
+      "ply": 91,
+      "game_id": "position-187",
+      "fires_after": false
+    },
+    {
+      "fen": "8/1p6/4bk2/8/8/2P3K1/1P1RPPPP/5BR1 b - - 12 43",
+      "cp": -903,
+      "material": -15.0,
+      "ply": 85,
+      "game_id": "position-030",
+      "fires_after": false
+    },
+    {
+      "fen": "1k6/6pp/3q4/1p6/4R3/6RP/P5PK/8 w - - 6 45",
+      "cp": 120,
+      "material": 1.0,
+      "ply": 88,
+      "game_id": "position-082",
+      "fires_after": true
+    },
+    {
+      "fen": "8/5p1p/8/2Q3P1/3PK3/8/2k5/8 b - - 8 57",
+      "cp": -882,
+      "material": -9.0,
+      "ply": 113,
+      "game_id": "position-052",
+      "fires_after": false
+    },
+    {
+      "fen": "8/1P4p1/P5Kp/4b1p1/3k1p2/5P2/8/3B4 w - - 7 47",
+      "cp": 723,
+      "material": -1.0,
+      "ply": 92,
+      "game_id": "position-101",
+      "fires_after": true
+    },
+    {
+      "fen": "r3k2r/1p2q2p/2p1b1pQ/p1b5/4P3/PnNP4/1PK1BPPP/3R3R b kq - 7 23",
+      "cp": 578,
+      "material": 1.0,
+      "ply": 45,
+      "game_id": "position-130",
+      "fires_after": true
+    },
+    {
+      "fen": "8/4b3/4N3/8/4k3/1PP5/2K5/8 b - - 8 51",
+      "cp": -314,
+      "material": -2.0,
+      "ply": 101,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "4N3/8/8/2Pk4/1P6/3K4/8/8 b - - 16 72",
+      "cp": -569,
+      "material": -5.0,
+      "ply": 143,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "Q7/4N3/8/3K4/8/3k4/8/8 b - - 32 100",
+      "cp": -542,
+      "material": -12.0,
+      "ply": 199,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "Q7/4N3/8/3K4/8/8/3k4/8 b - - 36 102",
+      "cp": -516,
+      "material": -12.0,
+      "ply": 203,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "2Q5/4N3/8/3K4/8/8/3k4/8 b - - 44 106",
+      "cp": -494,
+      "material": -12.0,
+      "ply": 211,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "2Q5/N7/8/3K4/8/4k3/8/8 b - - 56 112",
+      "cp": -455,
+      "material": -12.0,
+      "ply": 223,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "1Q6/N7/8/3K4/8/8/4k3/8 b - - 62 115",
+      "cp": -422,
+      "material": -12.0,
+      "ply": 229,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "Q7/N7/8/3K4/8/4k3/8/8 b - - 64 116",
+      "cp": -421,
+      "material": -12.0,
+      "ply": 231,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "2N1Q3/8/8/3K4/8/8/5k2/8 b - - 68 118",
+      "cp": -407,
+      "material": -12.0,
+      "ply": 235,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "2N2Q2/8/8/3K4/8/5k2/8/8 b - - 70 119",
+      "cp": -418,
+      "material": -12.0,
+      "ply": 237,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "5Q2/4N3/8/3K4/8/8/4k3/8 b - - 72 120",
+      "cp": -401,
+      "material": -12.0,
+      "ply": 239,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "Q1N5/8/8/3K4/8/8/3k4/8 b - - 76 122",
+      "cp": -399,
+      "material": -12.0,
+      "ply": 243,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "N3Q3/8/8/3K4/8/8/5k2/8 b - - 88 128",
+      "cp": -334,
+      "material": -12.0,
+      "ply": 255,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "Q7/2N5/8/3K4/8/8/5k2/8 b - - 98 133",
+      "cp": 0,
+      "material": -12.0,
+      "ply": 265,
+      "game_id": "position-310",
+      "fires_after": false
+    },
+    {
+      "fen": "r1b2k2/pp5Q/4prB1/1qp5/8/2P3P1/PKP4P/8 w - - 16 32",
+      "cp": -403,
+      "material": -9.0,
+      "ply": 62,
+      "game_id": "position-246",
+      "fires_after": false
+    },
+    {
+      "fen": "8/pp6/3k3p/3p2p1/5p2/2PK1P1r/PP3R1P/8 b - - 7 41",
+      "cp": 320,
+      "material": 1.0,
+      "ply": 81,
+      "game_id": "position-266",
+      "fires_after": true
+    },
+    {
+      "fen": "8/8/8/3kP3/1R1B4/4r3/7P/6K1 b - - 8 53",
+      "cp": -399,
+      "material": -5.0,
+      "ply": 105,
+      "game_id": "position-311",
+      "fires_after": false
+    },
+    {
+      "fen": "8/6R1/4k3/2p1Bp2/p3rP1p/Pr2NK1P/6P1/8 w - - 7 45",
+      "cp": -333,
+      "material": 1.0,
+      "ply": 88,
+      "game_id": "position-112",
+      "fires_after": true
+    },
+    {
+      "fen": "1k2r3/p7/1nn1p3/3pP3/3P4/1PP2R2/2q1KPP1/3N4 w - - 9 32",
+      "cp": -779,
+      "material": -9.0,
+      "ply": 62,
+      "game_id": "position-190",
+      "fires_after": false
+    },
+    {
+      "fen": "8/R3p3/2pk1p2/4p3/2b1Pb2/2N2P2/P1P2BKr/8 w - - 16 33",
+      "cp": -110,
+      "material": 0.0,
+      "ply": 64,
+      "game_id": "position-189",
+      "fires_after": false
+    },
+    {
+      "fen": "8/3b1k2/8/2B1p3/2P2p1K/3P1P1P/R7/8 b - - 7 42",
+      "cp": -658,
+      "material": -7.0,
+      "ply": 83,
+      "game_id": "position-240",
+      "fires_after": false
+    },
+    {
+      "fen": "8/3b4/4k3/2B1p1K1/2P2p2/3P1P1P/R7/8 b - - 9 43",
+      "cp": -697,
+      "material": -7.0,
+      "ply": 85,
+      "game_id": "position-240",
+      "fires_after": false
+    },
+    {
+      "fen": "8/3b4/4k3/2B1p1K1/2P2p2/3P1P1P/R7/8 b - - 13 45",
+      "cp": -711,
+      "material": -7.0,
+      "ply": 89,
+      "game_id": "position-240",
+      "fires_after": false
+    },
+    {
+      "fen": "8/R2b1k2/8/2B1p1K1/2P2p2/3P1P1P/8/8 b - - 15 46",
+      "cp": -792,
+      "material": -7.0,
+      "ply": 91,
+      "game_id": "position-240",
+      "fires_after": false
+    },
+    {
+      "fen": "8/8/2k5/2P2P2/3BP2P/8/2K5/1R6 b - - 6 92",
+      "cp": -918,
+      "material": -12.0,
+      "ply": 183,
+      "game_id": "position-240",
+      "fires_after": false
+    },
+    {
+      "fen": "8/3k1Q2/8/8/8/3PP3/PP3P2/2R3K1 b - - 13 50",
+      "cp": -9997,
+      "material": -19.0,
+      "ply": 99,
+      "game_id": "position-241",
+      "fires_after": false
+    },
+    {
+      "fen": "8/1pp2pk1/1n3b2/p2p1P2/8/1P1BP3/P1K2P2/7R w - - 6 39",
+      "cp": 314,
+      "material": 2.0,
+      "ply": 76,
+      "game_id": "position-271",
+      "fires_after": true
+    }
+  ],
+  "summary": {
+    "winning_draw_plies": 4,
+    "winning_fired_before": 0,
+    "winning_fired_after": 4,
+    "lost_draw_plies": 28,
+    "lost_fired_before": 0,
+    "lost_fired_after": 1
+  }
+}

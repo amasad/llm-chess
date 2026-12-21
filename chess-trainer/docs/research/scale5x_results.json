@@ -1,0 +1,339 @@
+{
+  "corpus_report": {
+    "total_rows": 10000000,
+    "general_rows": 9200000,
+    "cot_rows": 800000,
+    "cot_fraction": 0.08,
+    "endgame_rows": 0,
+    "endgame_fraction": 0.0,
+    "general_offset": 48600000,
+    "general_rows_consumed": 10000000,
+    "blend_scope": "per_shard",
+    "shard_blends": [
+      {
+        "cot_key": "commentary_cot_cp15_v5",
+        "cot_rows": 160000,
+        "cot_fraction": 0.08,
+        "total_rows": 2000000,
+        "opted_out": false,
+        "budget_rows": 160000,
+        "budget_fraction": 0.08,
+        "unique_supply_rows": 162687,
+        "requested_fill": "repeat",
+        "max_repeats": 4,
+        "repeats": 1,
+        "repeat_capped": false,
+        "pad_key": null,
+        "pad_rows": 0,
+        "raw_key": null,
+        "raw_overflow_rows": 0,
+        "raw_overflow_tokens": 0,
+        "fill_strategy": "unique",
+        "unique_cot_rows": 160000,
+        "shortfall_rows": 0,
+        "structured_rows": 160000,
+        "repeat_copy_rows": 0,
+        "slice_token_share": {
+          "structured": 1.0,
+          "raw_overflow": 0.0,
+          "repeat_copies": 0.0
+        },
+        "modes": [
+          "terse",
+          "cot"
+        ]
+      },
+      {
+        "cot_key": "commentary_cot_cp15_v5",
+        "cot_rows": 160000,
+        "cot_fraction": 0.08,
+        "total_rows": 2000000,
+        "opted_out": false,
+        "budget_rows": 160000,
+        "budget_fraction": 0.08,
+        "unique_supply_rows": 162687,
+        "requested_fill": "repeat",
+        "max_repeats": 4,
+        "repeats": 1,
+        "repeat_capped": false,
+        "pad_key": null,
+        "pad_rows": 0,
+        "raw_key": null,
+        "raw_overflow_rows": 0,
+        "raw_overflow_tokens": 0,
+        "fill_strategy": "unique",
+        "unique_cot_rows": 160000,
+        "shortfall_rows": 0,
+        "structured_rows": 160000,
+        "repeat_copy_rows": 0,
+        "slice_token_share": {
+          "structured": 1.0,
+          "raw_overflow": 0.0,
+          "repeat_copies": 0.0
+        },
+        "modes": [
+          "terse",
+          "cot"
+        ]
+      },
+      {
+        "cot_key": "commentary_cot_cp15_v5",
+        "cot_rows": 160000,
+        "cot_fraction": 0.08,
+        "total_rows": 2000000,
+        "opted_out": false,
+        "budget_rows": 160000,
+        "budget_fraction": 0.08,
+        "unique_supply_rows": 162687,
+        "requested_fill": "repeat",
+        "max_repeats": 4,
+        "repeats": 1,
+        "repeat_capped": false,
+        "pad_key": null,
+        "pad_rows": 0,
+        "raw_key": null,
+        "raw_overflow_rows": 0,
+        "raw_overflow_tokens": 0,
+        "fill_strategy": "unique",
+        "unique_cot_rows": 160000,
+        "shortfall_rows": 0,
+        "structured_rows": 160000,
+        "repeat_copy_rows": 0,
+        "slice_token_share": {
+          "structured": 1.0,
+          "raw_overflow": 0.0,
+          "repeat_copies": 0.0
+        },
+        "modes": [
+          "terse",
+          "cot"
+        ]
+      },
+      {
+        "cot_key": "commentary_cot_cp15_v5",
+        "cot_rows": 160000,
+        "cot_fraction": 0.08,
+        "total_rows": 2000000,
+        "opted_out": false,
+        "budget_rows": 160000,
+        "budget_fraction": 0.08,
+        "unique_supply_rows": 162687,
+        "requested_fill": "repeat",
+        "max_repeats": 4,
+        "repeats": 1,
+        "repeat_capped": false,
+        "pad_key": null,
+        "pad_rows": 0,
+        "raw_key": null,
+        "raw_overflow_rows": 0,
+        "raw_overflow_tokens": 0,
+        "fill_strategy": "unique",
+        "unique_cot_rows": 160000,
+        "shortfall_rows": 0,
+        "structured_rows": 160000,
+        "repeat_copy_rows": 0,
+        "slice_token_share": {
+          "structured": 1.0,
+          "raw_overflow": 0.0,
+          "repeat_copies": 0.0
+        },
+        "modes": [
+          "terse",
+          "cot"
+        ]
+      },
+      {
+        "cot_key": "commentary_cot_cp15_v5",
+        "cot_rows": 160000,
+        "cot_fraction": 0.08,
+        "total_rows": 2000000,
+        "opted_out": false,
+        "budget_rows": 160000,
+        "budget_fraction": 0.08,
+        "unique_supply_rows": 162687,
+        "requested_fill": "repeat",
+        "max_repeats": 4,
+        "repeats": 1,
+        "repeat_capped": false,
+        "pad_key": null,
+        "pad_rows": 0,
+        "raw_key": null,
+        "raw_overflow_rows": 0,
+        "raw_overflow_tokens": 0,
+        "fill_strategy": "unique",
+        "unique_cot_rows": 160000,
+        "shortfall_rows": 0,
+        "structured_rows": 160000,
+        "repeat_copy_rows": 0,
+        "slice_token_share": {
+          "structured": 1.0,
+          "raw_overflow": 0.0,
+          "repeat_copies": 0.0
+        },
+        "modes": [
+          "terse",
+          "cot"
+        ]
+      }
+    ],
+    "steps": 78125,
+    "scale_multiple_vs_parent": 5.0,
+    "disjointness": {
+      "high_water_mark": 48594377,
+      "high_water_source": "phase_router_results.json:pool_report",
+      "our_offset": 48600000,
+      "our_end_row": 58600000,
+      "margin_rows": 5623,
+      "top_prior_consumers": [
+        {
+          "source": "phase_router_results.json:pool_report",
+          "end_row": 48594377
+        },
+        {
+          "source": "checkpoints.json:registry:checkpoints[132]:metrics:perception_ab:corpus_report",
+          "end_row": 43000000
+        },
+        {
+          "source": "checkpoints.json:registry:checkpoints[133]:metrics:perception_ab:corpus_report",
+          "end_row": 43000000
+        },
+        {
+          "source": "perception_results.json:corpus_report",
+          "end_row": 43000000
+        },
+        {
+          "source": "phase_router_results.json:corpus_report:arms:op",
+          "end_row": 41320000
+        },
+        {
+          "source": "phase_router_results.json:corpus_report:arms:mg",
+          "end_row": 41320000
+        },
+        {
+          "source": "phase_router_results.json:corpus_report:arms:eg",
+          "end_row": 41320000
+        },
+        {
+          "source": "phase_router_results.json:corpus_report:arms:gen",
+          "end_row": 41320000
+        }
+      ],
+      "scanned_files": 52
+    },
+    "preflight_cot": {
+      "cot_key": "commentary_cot_cp15_v5",
+      "blend_scope": "per_shard",
+      "budget_fraction": 0.08,
+      "shards": 5,
+      "shard_rows": 2000000,
+      "shard_budget_rows": 160000,
+      "campaign_budget_rows": 800000,
+      "unique_supply_rows": 162687,
+      "unique_headroom_rows": 2687,
+      "repeats_across_campaign": 4.92,
+      "resulting_cot_rows": 800000,
+      "resulting_cot_fraction": 0.08,
+      "parent_cot_rows": 160000,
+      "cot_exposure_vs_parent": 5.0,
+      "global_blend_raw_fill_verdict": {
+        "raw_key": "rawtext_chunks_v2",
+        "raw_pool_rows": 37168,
+        "usable": false,
+        "reason": "[cot_blend] raw-overflow slice 'rawtext_chunks_v2' too small: 20,246,610 tokens available vs a 205,701,374-token target (needs >= 90%). Rebuild the raw slice with more sources, or fall back with COT_FILL=repeat.",
+        "raw_pool_tokens": 20246610,
+        "raw_target_tokens": 205701374,
+        "coverage": 0.0984
+      }
+    },
+    "build_minutes": 4.3
+  },
+  "shards": {
+    "total_rows": 10000000,
+    "shard_rows_max": 2000000,
+    "batch": 128,
+    "total_steps": 78125,
+    "shards": [
+      {
+        "index": 0,
+        "path": "chess-trainer/artifacts/scale5x_dataset.jsonl.shard0",
+        "rows": 2000000,
+        "steps": 15625,
+        "status_path": "chess-trainer/artifacts/scale5x_shard0_status.json",
+        "cot_rows": 160000
+      },
+      {
+        "index": 1,
+        "path": "chess-trainer/artifacts/scale5x_dataset.jsonl.shard1",
+        "rows": 2000000,
+        "steps": 15625,
+        "status_path": "chess-trainer/artifacts/scale5x_shard1_status.json",
+        "cot_rows": 160000
+      },
+      {
+        "index": 2,
+        "path": "chess-trainer/artifacts/scale5x_dataset.jsonl.shard2",
+        "rows": 2000000,
+        "steps": 15625,
+        "status_path": "chess-trainer/artifacts/scale5x_shard2_status.json",
+        "cot_rows": 160000
+      },
+      {
+        "index": 3,
+        "path": "chess-trainer/artifacts/scale5x_dataset.jsonl.shard3",
+        "rows": 2000000,
+        "steps": 15625,
+        "status_path": "chess-trainer/artifacts/scale5x_shard3_status.json",
+        "cot_rows": 160000
+      },
+      {
+        "index": 4,
+        "path": "chess-trainer/artifacts/scale5x_dataset.jsonl.shard4",
+        "rows": 2000000,
+        "steps": 15625,
+        "status_path": "chess-trainer/artifacts/scale5x_shard4_status.json",
+        "cot_rows": 160000
+      }
+    ]
+  },
+  "final_checkpoint_id": "scale5x_sft-d523725c",
+  "final_wide_bench": {
+    "games": 50,
+    "vs_stockfish_skill": 0,
+    "greedy": {
+      "completion_rate": 0.78,
+      "match_score": 0.39,
+      "avg_game_plies": 97.4,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 110.0,
+      "scored_moves": 2434,
+      "blunder_rate": 0.1816,
+      "severe_blunder_rate": 0.0546,
+      "reached_winning": 28,
+      "won_from_winning": 15,
+      "conversion_rate": 0.5357,
+      "mate_in_one_offered": 24,
+      "mate_in_one_played": 16,
+      "mate_conversion_rate": 0.6667
+    },
+    "sampled": {
+      "completion_rate": 0.88,
+      "match_score": 0.59,
+      "avg_game_plies": 103.4,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 105.5,
+      "scored_moves": 2588,
+      "blunder_rate": 0.1677,
+      "severe_blunder_rate": 0.0583,
+      "reached_winning": 34,
+      "won_from_winning": 23,
+      "conversion_rate": 0.6765,
+      "mate_in_one_offered": 42,
+      "mate_in_one_played": 23,
+      "mate_conversion_rate": 0.5476
+    }
+  },
+  "baseline_id": "commscale5_sft-3e25da17",
+  "note": "Trajectory candidates are screened from the Bench Watcher curve and confirmed separately; the Elo ladder is the verdict instrument (BENCH_VS_ELO.md)."
+}

@@ -1,0 +1,178 @@
+{
+  "checkpoint_id": "mixf3_sft-7f114281",
+  "sampler_path": "tinker://sample-a9facd575ed1:train:0/sampler_weights/chess-sft-sampler-7db2190a",
+  "corpus_report": {
+    "out_path": "chess-trainer/artifacts/mix_frontier3_dataset.jsonl",
+    "general_offset": 24700000,
+    "terse_rows": 180000,
+    "cot_rows": 12273,
+    "cot_ply_coverage": {
+      "min_ply": 0,
+      "median_ply": 11,
+      "max_ply": 39,
+      "frac_ply_ge_20": 0.2951,
+      "frac_ply_ge_30": 0.1411
+    },
+    "cot_generation_stats": {
+      "positions": 12273,
+      "accepted": 12273,
+      "prompts_sent": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "chunks": 0,
+      "acceptance_rate": 1.0,
+      "condensed_from": "mixfrontier2_cot_gpt-5.6-luna_cp15_mp40_s20000",
+      "avg_completion_chars_before": 462.4,
+      "avg_completion_chars_after": 197.7
+    },
+    "total_rows": 192273,
+    "cot_fraction": 0.0638,
+    "steps": 1503,
+    "disjointness": {
+      "terse": "cache tail rows [offset, offset+new) of the append-only dedup-by-FEN general cache -- disjoint from all prior runs' rows [0, offset) by construction",
+      "cot": "condensed 1:1 from mixfrontier2_cot_gpt-5.6-luna_cp15_mp40_s20000 (same FENs/moves, 1-2 sentence causal-core traces)"
+    },
+    "build_minutes": 16.2
+  },
+  "bench_games": 20,
+  "greedy": {
+    "completion_rate": 0.55,
+    "match_score": 0.125,
+    "avg_game_plies": 81.4,
+    "games": 20,
+    "fallback_move_rate": 0.0,
+    "median_forfeit_ply": 98.0,
+    "scored_moves": 810,
+    "blunder_rate": 0.1963,
+    "severe_blunder_rate": 0.0519
+  },
+  "sampled": {
+    "completion_rate": 0.9,
+    "match_score": 0.575,
+    "avg_game_plies": 74.4,
+    "games": 20,
+    "fallback_move_rate": 0.0,
+    "median_forfeit_ply": 113.5,
+    "scored_moves": 745,
+    "blunder_rate": 0.1866,
+    "severe_blunder_rate": 0.0698
+  },
+  "native_eval_arms": {
+    "mix_terse": {
+      "label": "mixed SFT, terse prompt",
+      "completion": {
+        "completion_rate": 0.3333333333333333,
+        "match_score": 0.16666666666666666,
+        "avg_game_plies": 84.0,
+        "forfeit_plies": [
+          47,
+          88,
+          143,
+          143
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 1.0,
+        "illegal_rate": 0.0,
+        "avg_cp_loss": 64.35,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 0.99375,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 5.0,
+        "avg_seconds_per_move": 0.9296916246414184,
+        "avg_reason_chars": 0.0,
+        "grounded_claims": 0,
+        "grounded_claim_rate": null
+      },
+      "samples": [
+        " h7h6\n",
+        " e4e5\n",
+        " b4a5\n"
+      ]
+    },
+    "mix_cot": {
+      "label": "mixed SFT, CoT prompt",
+      "completion": {
+        "completion_rate": 0.0,
+        "match_score": 0.0,
+        "avg_game_plies": 21.166666666666668,
+        "forfeit_plies": [
+          7,
+          10,
+          13,
+          20,
+          36,
+          41
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 0.95,
+        "illegal_rate": 0.050000000000000044,
+        "avg_cp_loss": 145.8421052631579,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 0.9375,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 50.3,
+        "avg_seconds_per_move": 1.4580596923828124,
+        "avg_reason_chars": 186.7,
+        "grounded_claims": 17,
+        "grounded_claim_rate": 0.8235294117647058
+      },
+      "samples": [
+        " 3...h6 attacks the bishop and forces it to move, gaining space and forcing it to retreat or exchange the bishop. The move is preferable to 3...Nf6, which is playable but allows 4.e4 and gives White a comfortable centre without being challenged.\n<move>h7h6</move>",
+        " 5.h3 attacks the bishop and forces it to retreat, gaining space and forcing it to retreat or exchange the bishop. The move also prevents Black from gaining space with ...dxe4 and leaves Black\u2019s bishop on g4.\n<move>h2h3</move>",
+        " White should play bxa5, removing the loose pawn and winning a pawn before Black can consolidate or capture on b4. The capture is safe because the pawn on a5 is clear and Black\u2019s queen is protected by the queen.\n<move>b4a5</move>"
+      ]
+    }
+  },
+  "wide_bench": {
+    "games": 50,
+    "vs_stockfish_skill": 0,
+    "greedy": {
+      "completion_rate": 0.4,
+      "match_score": 0.15,
+      "avg_game_plies": 81.9,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 83.5,
+      "scored_moves": 2039,
+      "blunder_rate": 0.181,
+      "severe_blunder_rate": 0.0603
+    },
+    "sampled": {
+      "completion_rate": 0.84,
+      "match_score": 0.43,
+      "avg_game_plies": 117.6,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 123.0,
+      "scored_moves": 2938,
+      "blunder_rate": 0.1722,
+      "severe_blunder_rate": 0.0589
+    }
+  },
+  "verdict": "GATE FAILED -- frontier-distilled slice did not hold the mix baseline",
+  "verdict_path": "chess-trainer/docs/research/MIX_FRONTIER3_VERDICT.md"
+}

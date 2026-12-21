@@ -1,0 +1,174 @@
+{
+  "checkpoint_id": "mixf_sft-b6b6e54f",
+  "sampler_path": "tinker://sample-1f0d077b8f48:train:0/sampler_weights/chess-sft-sampler-383af408",
+  "corpus_report": {
+    "out_path": "chess-trainer/artifacts/mix_frontier_dataset.jsonl",
+    "general_offset": 24340000,
+    "terse_rows": 180000,
+    "cot_rows": 13152,
+    "cot_ply_coverage": {
+      "min_ply": 0,
+      "median_ply": 11.0,
+      "max_ply": 39,
+      "frac_ply_ge_20": 0.2827,
+      "frac_ply_ge_30": 0.1353
+    },
+    "cot_generation_stats": {
+      "positions": 53676,
+      "accepted": 16286,
+      "prompts_sent": 94267,
+      "input_tokens": 53404187,
+      "output_tokens": 168781424,
+      "chunks": 118,
+      "acceptance_rate": 0.3034
+    },
+    "total_rows": 193152,
+    "cot_fraction": 0.0681,
+    "steps": 1509,
+    "disjointness": {
+      "terse": "cache tail rows [offset, offset+new) of the append-only dedup-by-FEN general cache -- disjoint from all prior runs' rows [0, offset) by construction",
+      "cot": "fresh frontier explore-game lineage, seeds 9000+, plies [0, 40); FEN-deduped within the slice"
+    },
+    "build_minutes": 13.6
+  },
+  "bench_games": 20,
+  "greedy": {
+    "completion_rate": 0.5,
+    "match_score": 0.125,
+    "avg_game_plies": 104.1,
+    "games": 20,
+    "fallback_move_rate": 0.0,
+    "median_forfeit_ply": 78.5,
+    "scored_moves": 1037,
+    "blunder_rate": 0.1533,
+    "severe_blunder_rate": 0.0569
+  },
+  "sampled": {
+    "completion_rate": 0.9,
+    "match_score": 0.425,
+    "avg_game_plies": 104.0,
+    "games": 20,
+    "fallback_move_rate": 0.0,
+    "median_forfeit_ply": 89.0,
+    "scored_moves": 1039,
+    "blunder_rate": 0.1694,
+    "severe_blunder_rate": 0.0645
+  },
+  "native_eval_arms": {
+    "mix_terse": {
+      "label": "mixed SFT, terse prompt",
+      "completion": {
+        "completion_rate": 0.5,
+        "match_score": 0.5,
+        "avg_game_plies": 91.33333333333333,
+        "forfeit_plies": [
+          87,
+          111,
+          196
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 1.0,
+        "illegal_rate": 0.0,
+        "avg_cp_loss": 73.8,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 1.0,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 5.0,
+        "avg_seconds_per_move": 1.0465844511985778,
+        "avg_reason_chars": 0.0,
+        "grounded_claims": 0,
+        "grounded_claim_rate": null
+      },
+      "samples": [
+        " h7h6\n",
+        " e4e5\n",
+        " b4a5\n"
+      ]
+    },
+    "mix_cot": {
+      "label": "mixed SFT, CoT prompt",
+      "completion": {
+        "completion_rate": 0.0,
+        "match_score": 0.0,
+        "avg_game_plies": 21.5,
+        "forfeit_plies": [
+          13,
+          18,
+          20,
+          21,
+          28,
+          29
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 0.95,
+        "illegal_rate": 0.050000000000000044,
+        "avg_cp_loss": 100.52631578947368,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 0.96875,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 120.8,
+        "avg_seconds_per_move": 1.8628898024559022,
+        "avg_reason_chars": 421.05,
+        "grounded_claims": 92,
+        "grounded_claim_rate": 0.9456521739130435
+      },
+      "samples": [
+        " There are no checks, and the position is otherwise quiet, but White\u2019s bishop on g5 attacks the knight on c6 and the knight on c6 is the key feature. 3...h6 attacks the bishop, gaining a tempo and forcing it to retreat before White can consolidate. The bishop must retreat, since 4...Nf6 would leave the bishop on g5 vulnerable to ...hxg5. The alternative 3...f6 also attacks the bishop but weakens the king and allows White to consolidate with e4.\n<move>h7h6</move>",
+        " There are no checks; Black\u2019s bishop on g4 attacks the knight on f3, while the bishop on g4 attacks the knight on f3, and the knight on f3 is the key feature. 5.h3 attacks the bishop, gaining a tempo and forcing it to retreat before Black can consolidate. The knight must retreat, since 5...Bxf3 6.gxf3 leaves White with the bishop pair and active lines for the bishop. By contrast, 5.e5 allows 5...Nxe5, simply losing the knight for a pawn.\n<move>h2h3</move>",
+        " There are no checks; Black\u2019s a5-pawn is attacked by the b4-pawn, while the bishop on b7 is attacked by the rook on e3. White should play bxa5, removing the advanced pawn and gaining a useful tempo while forcing Black to spend a move retreating. The alternative 7.bxa5 is less accurate because 7...Bxa5 simply wins the bishop for a pawn, while 7.bxa5? loses the b-pawn to 7...Bxa5.\n<move>b4a5</move>"
+      ]
+    }
+  },
+  "wide_bench": {
+    "games": 50,
+    "vs_stockfish_skill": 0,
+    "greedy": {
+      "completion_rate": 0.42,
+      "match_score": 0.12,
+      "avg_game_plies": 98.4,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 54.0,
+      "scored_moves": 2450,
+      "blunder_rate": 0.1624,
+      "severe_blunder_rate": 0.049
+    },
+    "sampled": {
+      "completion_rate": 0.92,
+      "match_score": 0.47,
+      "avg_game_plies": 115.5,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 92.0,
+      "scored_moves": 2886,
+      "blunder_rate": 0.1753,
+      "severe_blunder_rate": 0.0554
+    }
+  },
+  "verdict": "GATE FAILED -- frontier-distilled slice did not hold the mix baseline",
+  "verdict_path": "chess-trainer/docs/research/MIX_FRONTIER_VERDICT.md"
+}

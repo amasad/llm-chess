@@ -1,0 +1,129 @@
+{
+  "checkpoint_id": "mixd_sft-897584fa",
+  "sampler_path": "tinker://sample-a1d8b42fd434:train:0/sampler_weights/chess-sft-sampler-d9418bd8",
+  "corpus_report": {
+    "out_path": "chess-trainer/artifacts/mix_deep_dataset.jsonl",
+    "general_offset": 24160000,
+    "terse_rows": 180000,
+    "cot_rows": 20000,
+    "cot_ply_coverage": {
+      "min_ply": 30,
+      "median_ply": 89.0,
+      "max_ply": 199,
+      "frac_ply_ge_40": 0.904,
+      "frac_ply_ge_80": 0.5672
+    },
+    "total_rows": 200000,
+    "cot_fraction": 0.1,
+    "steps": 1563,
+    "disjointness": {
+      "terse": "cache tail rows [offset, offset+new) of the append-only dedup-by-FEN general cache -- disjoint from all prior runs' rows [0, offset) by construction",
+      "cot": "deep explore-game lineage, seeds 7000+, plies [30, 200); FEN-deduped within the slice"
+    },
+    "build_minutes": 44.1
+  },
+  "bench_games": 20,
+  "greedy": {
+    "completion_rate": 0.65,
+    "match_score": 0.35,
+    "avg_game_plies": 86.8,
+    "games": 20,
+    "median_forfeit_ply": 53.0
+  },
+  "sampled": {
+    "completion_rate": 0.85,
+    "match_score": 0.3,
+    "avg_game_plies": 98.2,
+    "games": 20,
+    "median_forfeit_ply": 56.0
+  },
+  "native_eval_arms": {
+    "mix_terse": {
+      "label": "mixed SFT, terse prompt",
+      "completion": {
+        "completion_rate": 0.8333333333333334,
+        "match_score": 0.75,
+        "avg_game_plies": 81.66666666666667,
+        "forfeit_plies": [
+          131
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 1.0,
+        "illegal_rate": 0.0,
+        "avg_cp_loss": 103.3,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 1.0,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 5.0,
+        "avg_seconds_per_move": 1.0917643308639526,
+        "avg_reason_chars": 0.0,
+        "grounded_claims": 0,
+        "grounded_claim_rate": NaN
+      },
+      "samples": [
+        " h7h6\n",
+        " e4e5\n",
+        " a3b5\n"
+      ]
+    },
+    "mix_cot": {
+      "label": "mixed SFT, CoT prompt",
+      "completion": {
+        "completion_rate": 0.0,
+        "match_score": 0.0,
+        "avg_game_plies": 27.833333333333332,
+        "forfeit_plies": [
+          7,
+          14,
+          20,
+          27,
+          48,
+          51
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 0.9,
+        "illegal_rate": 0.09999999999999998,
+        "avg_cp_loss": 146.44444444444446,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 0.875,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 95.55,
+        "avg_seconds_per_move": 1.741282880306244,
+        "avg_reason_chars": 272.35,
+        "grounded_claims": 16,
+        "grounded_claim_rate": 1.0
+      },
+      "samples": [
+        " Black to move in the opening. The best move looks like h6 (the pawn goes from h7 to h6), a rook-pawn push. Then it leaves Black with a clear advantage (+1.00), for example h6 Bf4 e5 e4. g6 is also fine; I'll take the top choice. I commit to it.\n<move>h7h6</move>",
+        " White to move in the opening. The best move looks like exd5 (the pawn goes from e4 to d5, taking the pawn on d5), grabbing central space. Then it leaves White with a clear advantage (+1.00), for example exd5 Nxd5 d4 c6. d3 is also fine; I'll take the top choice. So I'll play it.\n<move>e4d5</move>",
+        " White to move in the middlegame. The best move looks like bxa5 (the pawn goes from b4 to a5, taking the pawn on a5), a flank pawn advance. Then it leaves White with a clear advantage (+1.00), for example bxa5 Bxa5 g3 Nf6. g3 is also fine; I'll take the top choice. I commit to it.\n<move>b4a5</move>"
+      ]
+    }
+  },
+  "verdict": "STRUCTURAL -- deep-game CoT coverage did NOT move completion off 0% while per-move reasoning stayed intact; the CoT interface's full-game wall is not a data-coverage problem",
+  "verdict_path": "chess-trainer/docs/research/MIX_DEEP_VERDICT.md"
+}

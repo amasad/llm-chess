@@ -1,0 +1,28 @@
+# Python dependencies for chess-trainer.
+#
+# In this Replit project these are already installed into the workspace's uv
+# environment (see the root pyproject.toml / uv.lock). This file documents them
+# for portability and for anyone running the project elsewhere.
+#
+# System dependency (NOT pip-installable): Stockfish 17 must be on PATH.
+#   Replit: installed as a system package.
+#   Debian/Ubuntu: `apt-get install stockfish`
+#   macOS:  `brew install stockfish`
+
+tinker            # Thinking Machines' training API client
+chess             # python-chess: rules engine + UCI/PGN + engine wrapper
+transformers      # tokenizers only (no torch needed for this project)
+jinja2            # renders Qwen3's chat template for the native-thinking eval path
+numpy             # array plumbing for Tinker TensorData
+python-dotenv     # optional: load TINKER_API_KEY from a .env file
+replit-object-storage  # optional: park/pull built dataset slices in App Storage
+
+# Optional, only for the chat-LLM evaluation opponent:
+# openai
+
+# Optional, only for renting Google Cloud GPUs (chess_trainer.gcp.*).
+# Authentication is keyless via Workload Identity Federation -- no service
+# account key is stored. See chess-trainer/docs/ops/gcp-gpu.md.
+google-auth            # Application Default Credentials + token exchange
+google-cloud-compute   # Compute Engine: quota checks, VM create/stop/delete
+requests               # the identity-endpoint probe and authorized sessions

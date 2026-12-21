@@ -1,0 +1,114 @@
+{
+  "checkpoint_id": "blun_sft-73e72512",
+  "sampler_path": "tinker://sample-c6001eb84da6:train:0/sampler_weights/chess-sft-sampler-3923034c",
+  "corpus_report": {
+    "out_path": "chess-trainer/artifacts/blunder_sft_dataset.jsonl",
+    "general_offset": 24160000,
+    "terse_rows": 11600000,
+    "sharp_rows": 2000000,
+    "mistake_rows": 9256,
+    "mistake_upweight": 4,
+    "total_rows": 13637024,
+    "curriculum_fraction": 0.1494,
+    "realistic_counters": true,
+    "steps": 106540,
+    "disjointness": {
+      "terse": "cache tail rows [offset, offset+new) of the append-only dedup-by-FEN general cache -- disjoint from all prior runs' rows [0, offset) by construction",
+      "sharp": "mined in the same stream pass, deduped against the whole cache AND routed away from it -- disjoint from the terse tail by construction",
+      "mistakes": "fresh self-play FENs with real game counters, FEN-deduped within the slice"
+    },
+    "build_minutes": 31.5
+  },
+  "baseline_wide": {
+    "checkpoint_id": "mix_sft-35d76d5f",
+    "greedy": {
+      "completion_rate": 0.42,
+      "match_score": 0.27,
+      "avg_game_plies": 86.0,
+      "games": 50,
+      "median_forfeit_ply": 66.0,
+      "scored_moves": 2145,
+      "blunder_rate": 0.1716,
+      "severe_blunder_rate": 0.0625
+    },
+    "sampled": {
+      "completion_rate": 0.9,
+      "match_score": 0.43,
+      "avg_game_plies": 121.0,
+      "games": 50,
+      "median_forfeit_ply": 123.0,
+      "scored_moves": 3023,
+      "blunder_rate": 0.1919,
+      "severe_blunder_rate": 0.0642
+    },
+    "games": 50
+  },
+  "final_wide": {
+    "greedy": {
+      "completion_rate": 0.5,
+      "match_score": 0.29,
+      "avg_game_plies": 90.5,
+      "games": 50,
+      "median_forfeit_ply": 81.0,
+      "scored_moves": 2256,
+      "blunder_rate": 0.1777,
+      "severe_blunder_rate": 0.0559
+    },
+    "sampled": {
+      "completion_rate": 0.8,
+      "match_score": 0.42,
+      "avg_game_plies": 119.5,
+      "games": 50,
+      "median_forfeit_ply": 143.5,
+      "scored_moves": 2984,
+      "blunder_rate": 0.1776,
+      "severe_blunder_rate": 0.06
+    }
+  },
+  "bench_20": {
+    "greedy": {
+      "completion_rate": 0.4,
+      "match_score": 0.225,
+      "avg_game_plies": 87.0,
+      "games": 20,
+      "median_forfeit_ply": 100.5,
+      "scored_moves": 867,
+      "blunder_rate": 0.203,
+      "severe_blunder_rate": 0.0507
+    },
+    "sampled": {
+      "completion_rate": 0.95,
+      "match_score": 0.675,
+      "avg_game_plies": 119.4,
+      "games": 20,
+      "median_forfeit_ply": 157.0,
+      "scored_moves": 1195,
+      "blunder_rate": 0.1824,
+      "severe_blunder_rate": 0.0669
+    }
+  },
+  "deltas": {
+    "greedy": {
+      "blunder_rate": 0.0061,
+      "severe_blunder_rate": -0.0066,
+      "completion_rate": 0.08,
+      "match_score": 0.02
+    },
+    "sampled": {
+      "blunder_rate": -0.0143,
+      "severe_blunder_rate": -0.0042,
+      "completion_rate": -0.1,
+      "match_score": -0.01
+    }
+  },
+  "verdict": "NEUTRAL -- completion holds but blunder rate did not move; no finisher",
+  "pruned_shard_checkpoints": [
+    "blun_sft-86f13e10",
+    "blun_sft-3867ffd7",
+    "blun_sft-5c941ed2",
+    "blun_sft-ba92fe9f",
+    "blun_sft-3ad303b4",
+    "blun_sft-5215f640"
+  ],
+  "verdict_path": "chess-trainer/docs/research/BLUNDER_CURRICULUM_VERDICT.md"
+}

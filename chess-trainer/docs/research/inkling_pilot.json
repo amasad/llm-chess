@@ -1,0 +1,84 @@
+{
+  "recipe": {
+    "model": "thinkingmachines/Inkling-2-Mini-Base",
+    "holdout": "8512156db911ce7ecd0fd0515d4f5589099babfeeb4116a4469d561b71c9f308",
+    "rank": 16,
+    "lr": 0.0002,
+    "seed": 42,
+    "batch": 96,
+    "stages": [
+      5000,
+      20000,
+      50000
+    ]
+  },
+  "sha": "4169c99239b1c9b62e28fefd9a18f31250d4eb319827caefd3edfb71833add25",
+  "key": "example/local-data",
+  "proof": {
+    "key": "lichess_nov26_sf6k_inkling",
+    "lane": "lichess_nov26_sf6k_inkling",
+    "label": "",
+    "emitted_rows": 50000,
+    "unique_emitted_rows": 50000,
+    "internal_repeat_rows": 0,
+    "identity_repeat_rows": 0,
+    "pigeonhole_repeat_rows": 0,
+    "repeated_rows": 0,
+    "fresh_rows": 50000,
+    "declared_repeats": 0,
+    "pool_rows": 50000,
+    "unused_rows_before": 50000,
+    "consumed_rows_before": 0,
+    "consumption_exact": true,
+    "ok": true
+  },
+  "stages": [
+    {
+      "rows": 5000,
+      "state": "tinker://sample-45b1156cc54e:train:0/weights/inkling-5000",
+      "path": "tinker://sample-45b1156cc54e:train:0/sampler_weights/inkling-5000",
+      "metrics": {
+        "greedy": 74,
+        "sampled": 58,
+        "close": 31,
+        "blunders": 73,
+        "best": 15
+      }
+    },
+    {
+      "rows": 20000,
+      "state": "tinker://sample-45b1156cc54e:train:0/weights/inkling-20000",
+      "path": "tinker://sample-45b1156cc54e:train:0/sampler_weights/inkling-20000",
+      "metrics": {
+        "greedy": 83,
+        "sampled": 67,
+        "close": 36,
+        "blunders": 70,
+        "best": 23
+      }
+    },
+    {
+      "rows": 50000,
+      "state": "tinker://sample-45b1156cc54e:train:0/weights/inkling-50000",
+      "path": "tinker://sample-45b1156cc54e:train:0/sampler_weights/inkling-50000",
+      "metrics": {
+        "greedy": 94,
+        "sampled": 77,
+        "close": 45,
+        "blunders": 64,
+        "best": 25
+      }
+    }
+  ],
+  "tokens": 13933752,
+  "explanation_loss_tokens": 403117,
+  "base": {
+    "greedy": 0,
+    "sampled": 0,
+    "close": 29,
+    "blunders": 77,
+    "best": 15
+  },
+  "recorded": true,
+  "finished": true
+}

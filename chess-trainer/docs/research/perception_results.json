@@ -1,0 +1,212 @@
+{
+  "corpus_report": {
+    "total_rows": 100000,
+    "general_offset": 43000000,
+    "cot": {
+      "cot_key": "commentary_cot_cp15_v5",
+      "cot_rows": 8000,
+      "cot_fraction": 0.08,
+      "total_rows": 100000,
+      "opted_out": false,
+      "budget_rows": 8000,
+      "budget_fraction": 0.08,
+      "unique_supply_rows": 162687,
+      "requested_fill": "repeat",
+      "max_repeats": 4,
+      "fill_strategy": "unique",
+      "unique_cot_rows": 8000,
+      "repeats": 1,
+      "repeat_capped": false,
+      "pad_key": null,
+      "pad_rows": 0,
+      "shortfall_rows": 0,
+      "modes": [
+        "terse",
+        "cot"
+      ]
+    },
+    "treatment": {
+      "rows": 100000,
+      "layout_version": "v1"
+    },
+    "serving_parity": {
+      "rows_checked": 2000,
+      "byte_identical_prompts": 1858,
+      "block_identical_only": 142,
+      "mismatches": [],
+      "mismatch_count": 0,
+      "layout_version": "v1"
+    },
+    "steps": 782,
+    "chars": {
+      "control": 289.2,
+      "perception": 662.4
+    },
+    "avg_legal_moves": 29.16,
+    "disjointness": "both arms train on the SAME positions: general = cache tail rows [offset, offset+total) of the append-only dedup-by-FEN general cache (offset past every prior lineage's consumption), with the standard ~8% CoT tail swap; the treatment file is a row-by-row pure transform of the control file"
+  },
+  "arms": {
+    "control": {
+      "checkpoint_id": "percctl_sft-44090bdf",
+      "sampler_path": "tinker://sample-53e1384c18a4:train:0/sampler_weights/chess-sft-sampler-740c1681",
+      "perception": false,
+      "tokens": {
+        "available": true,
+        "rows": 100000,
+        "prompt_tokens": 11765076,
+        "completion_tokens": 837034,
+        "tokens_per_row": 126.0,
+        "prompt_tokens_per_row": 117.7
+      },
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.72,
+          "avg_game_plies": 118.0,
+          "games": 50,
+          "fallback_move_rate": 0.0108,
+          "max_game_fallback_share": 0.0702,
+          "scored_moves": 2958,
+          "blunder_rate": 0.1673,
+          "severe_blunder_rate": 0.0544,
+          "reached_winning": 38,
+          "won_from_winning": 27,
+          "conversion_rate": 0.7105,
+          "mate_in_one_offered": 27,
+          "mate_in_one_played": 27,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 2958,
+          "greedy_legal": 2926,
+          "diverged": 791,
+          "greedy_illegal": 32,
+          "divergence_rate": 0.2703,
+          "score_calls": 73949,
+          "calls_per_move": 25.0
+        },
+        "guard_arm": "guards",
+        "guards": {
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false
+        },
+        "guard_fires": {
+          "draw-guard": 14,
+          "mate-guard": 128
+        }
+      }
+    },
+    "perception": {
+      "checkpoint_id": "percprc_sft-3ab33cfe",
+      "sampler_path": "tinker://sample-b1a74951e410:train:0/sampler_weights/chess-sft-sampler-b24bce0e",
+      "perception": true,
+      "tokens": {
+        "available": true,
+        "rows": 100000,
+        "prompt_tokens": 28111740,
+        "completion_tokens": 837034,
+        "tokens_per_row": 289.5,
+        "prompt_tokens_per_row": 281.1
+      },
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.66,
+          "avg_game_plies": 108.7,
+          "games": 50,
+          "fallback_move_rate": 0.0084,
+          "max_game_fallback_share": 0.0714,
+          "scored_moves": 2722,
+          "blunder_rate": 0.1844,
+          "severe_blunder_rate": 0.0617,
+          "reached_winning": 33,
+          "won_from_winning": 23,
+          "conversion_rate": 0.697,
+          "mate_in_one_offered": 28,
+          "mate_in_one_played": 28,
+          "mate_conversion_rate": 1.0
+        },
+        "argmax_stats": {
+          "plies": 2722,
+          "greedy_legal": 2699,
+          "diverged": 687,
+          "greedy_illegal": 23,
+          "divergence_rate": 0.2545,
+          "score_calls": 67569,
+          "calls_per_move": 24.8
+        },
+        "guard_arm": "guards",
+        "guards": {
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false
+        },
+        "guard_fires": {
+          "draw-guard": 3,
+          "mate-guard": 112
+        }
+      }
+    }
+  },
+  "parent": {
+    "checkpoint_id": "commscale5_sft-3e25da17",
+    "wide_bench": {
+      "games": 50,
+      "vs_stockfish_skill": 0,
+      "greedy": {
+        "completion_rate": 1,
+        "match_score": 0.75,
+        "avg_game_plies": 120.4,
+        "games": 50,
+        "fallback_move_rate": 0.0106,
+        "max_game_fallback_share": 0.13,
+        "scored_moves": 3016,
+        "blunder_rate": 0.1575,
+        "severe_blunder_rate": 0.0494
+      },
+      "argmax_stats": {
+        "plies": 3016,
+        "greedy_legal": 2984,
+        "diverged": 849,
+        "greedy_illegal": 32,
+        "divergence_rate": 0.2845,
+        "score_calls": 74746,
+        "calls_per_move": 24.8
+      },
+      "guard_arm": "guards",
+      "guards": {
+        "mate_guard": true,
+        "draw_guard": true,
+        "draw_guard_material": 4,
+        "draw_guard_confine": 2,
+        "hang_guard": false
+      }
+    }
+  },
+  "gate": {
+    "match": {
+      "control": 0.72,
+      "perception": 0.66,
+      "delta": -0.06,
+      "noise": 0.1414
+    },
+    "blunder_rate": {
+      "control": 0.1673,
+      "perception": 0.1844,
+      "delta": 0.0171,
+      "noise": 0.0149
+    }
+  },
+  "call": "LOSE",
+  "verdict": "LOSE -- the block made the engine worse (match 0.66 vs 0.72, blunder 18.4% vs 16.7%). The representation claim in docs/01-representation.md is confirmed; the lane closes.",
+  "verdict_path": "chess-trainer/docs/research/PERCEPTION_VERDICT.md"
+}

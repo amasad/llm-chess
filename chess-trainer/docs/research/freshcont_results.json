@@ -1,0 +1,638 @@
+{
+  "campaign": "freshcont",
+  "prereg_sha256": "f3dc84ac0bb95e8ab2c6e5e5711338faebdaed6167b56449a972402ff624ac00",
+  "parent_id": "commscale5_sft-3e25da17",
+  "corpus_report": {
+    "total_rows": 2000000,
+    "general_offset": 60760000,
+    "general_rows": 1840000,
+    "general_rows_consumed": 2000000,
+    "our_end_row": 62760000,
+    "realistic_counters": true,
+    "slice_rows": 160000,
+    "slice_source_key": "agreecot2m_commscale5_cp15_s52000",
+    "seed_slice": {
+      "key": "agreecot_commscale5_cp15_s41000",
+      "rows": 12800
+    },
+    "shuffle_seed": 52000,
+    "disjointness": {
+      "lane": "public_eval_d20_47906b2b",
+      "high_water_mark": 60760000,
+      "high_water_source": "ledger:8c3d5e0f93ec0e57:agree_cot",
+      "our_offset": 60760000,
+      "our_end_row": 62760000,
+      "margin_rows": 0,
+      "top_prior_consumers": [
+        {
+          "source": "ledger:8c3d5e0f93ec0e57:agree_cot",
+          "end_row": 60760000,
+          "start_row": 60600000
+        },
+        {
+          "source": "ledger:2ada8158f46ed73a:agree_cot",
+          "end_row": 60760000,
+          "start_row": 60600000
+        },
+        {
+          "source": "agree_cot_results.json:corpus_report",
+          "end_row": 60760000
+        },
+        {
+          "source": "ledger:5a2680fa451b9606:pre-ledger-fresh2m_results",
+          "end_row": 60600000,
+          "start_row": 58600000
+        },
+        {
+          "source": "checkpoints.json:registry:checkpoints[164]:metrics:fresh2m:corpus_report",
+          "end_row": 60600000
+        },
+        {
+          "source": "checkpoints.json:registry:checkpoints[164]:metrics:fresh2m:corpus_report:disjointness",
+          "end_row": 60600000
+        },
+        {
+          "source": "fresh2m_results.json:corpus_report",
+          "end_row": 60600000
+        },
+        {
+          "source": "fresh2m_results.json:corpus_report:disjointness",
+          "end_row": 60600000
+        }
+      ],
+      "scanned_files": 66,
+      "ledger_end_row": 60760000,
+      "report_end_row": 60760000,
+      "scanner_high_water_mark": 60760000,
+      "declared_consumption_mark": 60600000,
+      "declared_consumption_source": "checkpoints.json:registry:checkpoints[164]:metrics:fresh2m:corpus_report",
+      "top_declared_consumers": [
+        {
+          "source": "checkpoints.json:registry:checkpoints[164]:metrics:fresh2m:corpus_report",
+          "end_row": 60600000
+        },
+        {
+          "source": "checkpoints.json:registry:checkpoints[164]:metrics:fresh2m:corpus_report:disjointness",
+          "end_row": 60600000
+        },
+        {
+          "source": "fresh2m_results.json:corpus_report",
+          "end_row": 60600000
+        },
+        {
+          "source": "fresh2m_results.json:corpus_report:disjointness",
+          "end_row": 60600000
+        },
+        {
+          "source": "checkpoints.json:registry:checkpoints[149]:metrics:scale5x:corpus_report",
+          "end_row": 58600000
+        }
+      ],
+      "ledger_next_offset": 60760000,
+      "ledger_evidence": {
+        "lane": "public_eval_d20_47906b2b",
+        "high_water_mark": 60760000,
+        "high_water_source": "ledger:8c3d5e0f93ec0e57:agree_cot",
+        "our_offset": 60760000,
+        "our_end_row": 62760000,
+        "margin_rows": 0,
+        "top_prior_consumers": [
+          {
+            "source": "ledger:8c3d5e0f93ec0e57:agree_cot",
+            "end_row": 60760000,
+            "start_row": 60600000
+          },
+          {
+            "source": "ledger:2ada8158f46ed73a:agree_cot",
+            "end_row": 60760000,
+            "start_row": 60600000
+          },
+          {
+            "source": "agree_cot_results.json:corpus_report",
+            "end_row": 60760000
+          },
+          {
+            "source": "ledger:5a2680fa451b9606:pre-ledger-fresh2m_results",
+            "end_row": 60600000,
+            "start_row": 58600000
+          },
+          {
+            "source": "checkpoints.json:registry:checkpoints[164]:metrics:fresh2m:corpus_report",
+            "end_row": 60600000
+          },
+          {
+            "source": "checkpoints.json:registry:checkpoints[164]:metrics:fresh2m:corpus_report:disjointness",
+            "end_row": 60600000
+          },
+          {
+            "source": "fresh2m_results.json:corpus_report",
+            "end_row": 60600000
+          },
+          {
+            "source": "fresh2m_results.json:corpus_report:disjointness",
+            "end_row": 60600000
+          }
+        ],
+        "scanned_files": 66,
+        "ledger_end_row": 60760000,
+        "report_end_row": 60760000
+      },
+      "offset_rule": "max(scale5x scanner high-water, max declared our_end_row/general_offset+consumed, consumption_ledger.next_offset) -- computed at build time, live-guarded, never a constant"
+    },
+    "generation_stats": {
+      "chunks": 1930,
+      "positions": 402648,
+      "recorded_positions": 5356,
+      "rollout_positions": 397292,
+      "unscored": 0,
+      "argmax_none": 0,
+      "stackless_positions": 0,
+      "argmax_scored": 402648,
+      "argmax_is_sf_best": 164150,
+      "argmax_cp_loss_sum": 25443396,
+      "gate_pass": 256868,
+      "gate_fail": 145780,
+      "agreement_kept": 239099,
+      "agreement_miss": 17769,
+      "salvage_kept": 109594,
+      "salvage_overlap": 97674,
+      "cand_illegal": 14769,
+      "cand_no_reason": 8,
+      "cand_too_long": 7571,
+      "cand_offgate": 402926,
+      "cand_agree": 524435,
+      "cand_salvage": 256279,
+      "prompts_sent": 301497,
+      "samples_drawn": 1205988,
+      "grounded_ok": 39672,
+      "grounded_total": 46264,
+      "salvage_grounded_ok": 14967,
+      "salvage_grounded_total": 18644,
+      "kept_completion_tokens": 8341407,
+      "salvage_completion_tokens": 4671881,
+      "gate_pass_rate": 0.6379467922354016,
+      "keep_rate_given_gate": 0.9308243922948752,
+      "yield_rows_per_position": 0.5938164351989828,
+      "grounded_claim_rate": 0.857513401348781,
+      "mean_tokens_per_kept_row": 34.88683348738389,
+      "samples_per_kept_row": 5.043885587141728,
+      "argmax_mean_cp_loss": 63.19017106753293,
+      "argmax_best_rate": 0.4076761836641434,
+      "salvage_grounded_rate": 0.8027783737395409
+    },
+    "ply_coverage": {
+      "min_ply": 0,
+      "median_ply": 18.0,
+      "max_ply": 255,
+      "frac_ply_ge_20": 0.4689,
+      "frac_ply_ge_30": 0.238
+    },
+    "steps": 15628,
+    "freshness": "terse = general-cache rows [offset, offset+total) strictly beyond every recorded consumer (scanner + declared + ledger, live-guarded); CoT = agreement-filtered traces from the shipped checkpoint at seed base 52000, seeded by the sealed #541 slice (fresh to this lineage), FEN-deduped, zero repeats, zero fill",
+    "blend": {
+      "cot_key": "agreecot2m_commscale5_cp15_s52000",
+      "cot_rows": 160000,
+      "cot_fraction": 0.08,
+      "total_rows": 2000000,
+      "opted_out": false,
+      "budget_rows": 160000,
+      "budget_fraction": 0.08,
+      "unique_supply_rows": 160000,
+      "requested_fill": "repeat",
+      "max_repeats": 1,
+      "repeats": 1,
+      "repeat_capped": false,
+      "pad_key": null,
+      "pad_rows": 0,
+      "raw_key": null,
+      "raw_overflow_rows": 0,
+      "raw_overflow_tokens": 0,
+      "raw_only": false,
+      "fill_strategy": "unique",
+      "unique_cot_rows": 160000,
+      "shortfall_rows": 0,
+      "campaign": "/home/runner/workspace/chess-trainer/artifacts/freshcont_dataset.jsonl",
+      "campaign_parts": 1,
+      "campaign_structured_rows": 160000,
+      "repeat_factor": 1.0,
+      "max_repeat_factor": 2.0,
+      "slice_fresh_rows": 160000,
+      "slice_repeated_rows": 0,
+      "slice_declared_repeats": 0,
+      "slice_freshness": [
+        {
+          "key": "agreecot2m_commscale5_cp15_s52000",
+          "lane": "agreecot2m_commscale5_cp15",
+          "label": "freshcont_dataset.jsonl",
+          "emitted_rows": 160000,
+          "unique_emitted_rows": 160000,
+          "internal_repeat_rows": 0,
+          "identity_repeat_rows": 0,
+          "pigeonhole_repeat_rows": 0,
+          "repeated_rows": 0,
+          "fresh_rows": 160000,
+          "declared_repeats": 0,
+          "pool_rows": 160000,
+          "unused_rows_before": 160000,
+          "consumed_rows_before": 0,
+          "consumption_exact": true,
+          "ok": true
+        }
+      ],
+      "structured_rows": 160000,
+      "repeat_copy_rows": 0,
+      "slice_token_share": {
+        "structured": 1.0,
+        "raw_overflow": 0.0,
+        "repeat_copies": 0.0
+      },
+      "slice_tokens": {
+        "structured": {
+          "rows": 160000,
+          "total_tokens": 42522240,
+          "loss_tokens": 5546800,
+          "mean_total_tokens": 265.8,
+          "mean_loss_tokens": 34.7,
+          "measured": "sampled(2,000 rows)"
+        },
+        "raw": {
+          "rows": 0,
+          "total_tokens": 0,
+          "loss_tokens": 0,
+          "measured": "n/a (no raw rows)"
+        },
+        "slice_rows": 160000,
+        "slice_total_tokens": 42522240,
+        "slice_loss_tokens": 5546800,
+        "terse_rows": 1840000,
+        "loss_tokens_per_terse_row": 3.01,
+        "equivalent_structured_row_fraction": 0.08,
+        "structured_loss_tokens_per_row_ref": 34.7
+      },
+      "modes": [
+        "terse",
+        "cot"
+      ],
+      "loss_tokens_per_terse_row": 3.01
+    }
+  },
+  "argmax_matches": {
+    "1": 0.64,
+    "2": 0.68,
+    "3": 0.75,
+    "4": 0.68
+  },
+  "best_mid_shard": 3,
+  "candidates": {
+    "final": {
+      "checkpoint_id": "freshcont_sft-5656f341",
+      "sampler_path": "tinker://sample-cb2cd0cc6bde:train:0/sampler_weights/chess-sft-sampler-4ea5575c",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.82,
+          "match_score": 0.47,
+          "avg_game_plies": 122.9,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 147.0,
+          "scored_moves": 3073,
+          "blunder_rate": 0.1676,
+          "severe_blunder_rate": 0.0596,
+          "reached_winning": 28,
+          "won_from_winning": 18,
+          "conversion_rate": 0.6429,
+          "mate_in_one_offered": 28,
+          "mate_in_one_played": 18,
+          "mate_conversion_rate": 0.6429
+        },
+        "sampled": {
+          "completion_rate": 0.98,
+          "match_score": 0.61,
+          "avg_game_plies": 111.0,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 79.0,
+          "scored_moves": 2778,
+          "blunder_rate": 0.1728,
+          "severe_blunder_rate": 0.058,
+          "reached_winning": 34,
+          "won_from_winning": 21,
+          "conversion_rate": 0.6176,
+          "mate_in_one_offered": 36,
+          "mate_in_one_played": 22,
+          "mate_conversion_rate": 0.6111
+        },
+        "policy": {
+          "label": "greedy + sampled vote half",
+          "always_score": false,
+          "opening_variance": false,
+          "opening_plies": 12,
+          "opening_margin": 1.0,
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false,
+          "search": false,
+          "ensemble": false,
+          "shipped": false,
+          "divergence": [
+            "always_score: off (shipped: on)",
+            "opening_variance: off (shipped: on)",
+            "sampled half: best-of-N vote (retired serving policy, kept for the sampled axis)",
+            "greedy half plays plain greedy -- no constrained rescue, unlike the serving fallback path"
+          ]
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.68,
+          "avg_game_plies": 130.7,
+          "games": 50,
+          "fallback_move_rate": 0.0055,
+          "max_game_fallback_share": 0.04,
+          "scored_moves": 3273,
+          "blunder_rate": 0.1647,
+          "severe_blunder_rate": 0.0483,
+          "reached_winning": 32,
+          "won_from_winning": 22,
+          "conversion_rate": 0.6875,
+          "mate_in_one_offered": 24,
+          "mate_in_one_played": 24,
+          "mate_conversion_rate": 1.0
+        },
+        "policy": {
+          "label": "argmax-legal on every move (always-score)",
+          "always_score": true,
+          "opening_variance": false,
+          "opening_plies": 12,
+          "opening_margin": 1.0,
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false,
+          "search": false,
+          "ensemble": false,
+          "shipped": false,
+          "divergence": [
+            "opening_variance: off (shipped: on)"
+          ]
+        },
+        "argmax_stats": {
+          "plies": 3273,
+          "greedy_legal": 3255,
+          "diverged": 864,
+          "greedy_illegal": 18,
+          "divergence_rate": 0.2654,
+          "score_calls": 75039,
+          "calls_per_move": 22.9
+        },
+        "guard_fires": {
+          "draw-guard": 12,
+          "mate-guard": 132
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": -0.005,
+        "format_rate_drop": 0.0,
+        "cp_regret_worse": 98.465,
+        "grounded_rate_drop": -0.168622,
+        "paired": true,
+        "paired_positions": 185,
+        "changed_decisions": {
+          "n": 88,
+          "better": 42,
+          "worse": 46,
+          "tied": 0,
+          "mean_delta_cp": 207.0,
+          "median_delta_cp": 2.5,
+          "warning": "NEAR-EVEN SPLIT: 42 better / 46 worse (sign-test z = -0.43 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+        },
+        "split_warning": "NEAR-EVEN SPLIT: 42 better / 46 worse (sign-test z = -0.43 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+      },
+      "cot_guard_ok": false,
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.965,
+        "greedy_format_ok_rate": 0.965,
+        "sampled_legal_rate": 0.995,
+        "mean_regret_cp": 670.720207253886,
+        "median_regret_cp": 18,
+        "best_move_rate": 0.31088082901554404,
+        "top3_rate": 0.5492227979274611,
+        "blunder_rate": 0.13471502590673576,
+        "severe_blunder_rate": 0.10880829015544041,
+        "mate_found_rate": 0.2,
+        "mate_avoided_rate": 0.9565217391304348,
+        "avg_reason_chars": 139.015,
+        "grounded_claim_rate": 0.9938650306748467,
+        "grounded_claims": 326
+      }
+    },
+    "best_mid": {
+      "checkpoint_id": "freshcont_sft-f3cc0207",
+      "sampler_path": "tinker://sample-2ead4d6e0986:train:0/sampler_weights/chess-sft-sampler-15aa54dd",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.66,
+          "match_score": 0.32,
+          "avg_game_plies": 107.9,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 79.0,
+          "scored_moves": 2695,
+          "blunder_rate": 0.1607,
+          "severe_blunder_rate": 0.0471,
+          "reached_winning": 29,
+          "won_from_winning": 11,
+          "conversion_rate": 0.3793,
+          "mate_in_one_offered": 34,
+          "mate_in_one_played": 11,
+          "mate_conversion_rate": 0.3235
+        },
+        "sampled": {
+          "completion_rate": 0.96,
+          "match_score": 0.58,
+          "avg_game_plies": 113.4,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 37.5,
+          "scored_moves": 2838,
+          "blunder_rate": 0.1741,
+          "severe_blunder_rate": 0.0627,
+          "reached_winning": 36,
+          "won_from_winning": 19,
+          "conversion_rate": 0.5278,
+          "mate_in_one_offered": 53,
+          "mate_in_one_played": 20,
+          "mate_conversion_rate": 0.3774
+        },
+        "policy": {
+          "label": "greedy + sampled vote half",
+          "always_score": false,
+          "opening_variance": false,
+          "opening_plies": 12,
+          "opening_margin": 1.0,
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false,
+          "search": false,
+          "ensemble": false,
+          "shipped": false,
+          "divergence": [
+            "always_score: off (shipped: on)",
+            "opening_variance: off (shipped: on)",
+            "sampled half: best-of-N vote (retired serving policy, kept for the sampled axis)",
+            "greedy half plays plain greedy -- no constrained rescue, unlike the serving fallback path"
+          ]
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.75,
+          "avg_game_plies": 100.7,
+          "games": 50,
+          "fallback_move_rate": 0.0115,
+          "max_game_fallback_share": 0.2,
+          "scored_moves": 2524,
+          "blunder_rate": 0.1605,
+          "severe_blunder_rate": 0.0483,
+          "reached_winning": 34,
+          "won_from_winning": 27,
+          "conversion_rate": 0.7941,
+          "mate_in_one_offered": 32,
+          "mate_in_one_played": 32,
+          "mate_conversion_rate": 1.0
+        },
+        "policy": {
+          "label": "argmax-legal on every move (always-score)",
+          "always_score": true,
+          "opening_variance": false,
+          "opening_plies": 12,
+          "opening_margin": 1.0,
+          "mate_guard": true,
+          "draw_guard": true,
+          "draw_guard_material": 4.0,
+          "draw_guard_confine": 2,
+          "hang_guard": false,
+          "search": false,
+          "ensemble": false,
+          "shipped": false,
+          "divergence": [
+            "opening_variance: off (shipped: on)"
+          ]
+        },
+        "argmax_stats": {
+          "plies": 2524,
+          "greedy_legal": 2495,
+          "diverged": 666,
+          "greedy_illegal": 29,
+          "divergence_rate": 0.2669,
+          "score_calls": 66032,
+          "calls_per_move": 26.2
+        },
+        "guard_fires": {
+          "draw-guard": 10,
+          "mate-guard": 97
+        }
+      },
+      "cot_guard": {
+        "legal_rate_drop": -0.03,
+        "format_rate_drop": -0.03,
+        "cp_regret_worse": -3.99,
+        "grounded_rate_drop": -0.067614,
+        "paired": true,
+        "paired_positions": 191,
+        "changed_decisions": {
+          "n": 86,
+          "better": 41,
+          "worse": 45,
+          "tied": 0,
+          "mean_delta_cp": -8.9,
+          "median_delta_cp": 2.5,
+          "warning": "NEAR-EVEN SPLIT: 41 better / 45 worse (sign-test z = -0.43 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+        },
+        "split_warning": "NEAR-EVEN SPLIT: 41 better / 45 worse (sign-test z = -0.43 < 2). A good mean here is carried by a fat tail of rare rescues, not a per-decision edge, and the two-ply search lane proved that shape is worth zero Elo in games (task #449). Do not pass a gate on the mean alone."
+      },
+      "cot_guard_ok": true,
+      "cot_interface": {
+        "positions": 200,
+        "greedy_legal_rate": 0.99,
+        "greedy_format_ok_rate": 0.995,
+        "sampled_legal_rate": 1.0,
+        "mean_regret_cp": 652.3737373737374,
+        "median_regret_cp": 19.0,
+        "best_move_rate": 0.32323232323232326,
+        "top3_rate": 0.5404040404040404,
+        "blunder_rate": 0.13636363636363635,
+        "severe_blunder_rate": 0.12121212121212122,
+        "mate_found_rate": 0.4,
+        "mate_avoided_rate": 0.9565217391304348,
+        "avg_reason_chars": 103.115,
+        "grounded_claim_rate": 0.8928571428571429,
+        "grounded_claims": 28
+      }
+    }
+  },
+  "ratings": {
+    "parent_control": {
+      "display": "1492 (95% CI 1440-1543)",
+      "elo": 1492,
+      "ci_low": 1440,
+      "ci_high": 1543
+    },
+    "final": {
+      "display": "1474 (95% CI 1422-1525)",
+      "elo": 1474,
+      "ci_low": 1422,
+      "ci_high": 1525
+    },
+    "best_mid": {
+      "display": "1472 (95% CI 1420-1523)",
+      "elo": 1472,
+      "ci_low": 1420,
+      "ci_high": 1523
+    }
+  },
+  "decision": {
+    "decision": "FAIL",
+    "band_pass": false,
+    "corroborated": false,
+    "corroboration": {
+      "ordering": null,
+      "ordering_detail": "",
+      "independent_verdict": "n/a",
+      "independent_note": "",
+      "corroborated": false
+    },
+    "corroboration_notes": [],
+    "noise_threshold_match": 0.2,
+    "child": "final",
+    "elo": {
+      "parent_control": 1492.0,
+      "final": 1474.0,
+      "best_mid": 1472.0,
+      "delta_child_vs_parent": -18.0,
+      "band": 50.0
+    },
+    "comparison_b": {
+      "delta_fresh": -18.0,
+      "delta_stale": -63.0,
+      "fresh_beats_stale_by_band": false,
+      "note": "registry: best stale arm sft-7ccf5882 1460 vs champion (historical) 1523"
+    }
+  }
+}

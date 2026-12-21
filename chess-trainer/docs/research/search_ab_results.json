@@ -1,0 +1,176 @@
+{
+  "arms": {
+    "oneply": {
+      "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw)",
+      "levels": [
+        {
+          "opponent_elo": 1320,
+          "games": 40,
+          "wins": 19,
+          "draws": 7,
+          "losses": 14,
+          "score": 0.5625,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 40,
+          "avg_game_plies": 111.1
+        },
+        {
+          "opponent_elo": 1500,
+          "games": 40,
+          "wins": 13,
+          "draws": 3,
+          "losses": 24,
+          "score": 0.3625,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 40,
+          "avg_game_plies": 103.1
+        },
+        {
+          "opponent_elo": 1700,
+          "games": 40,
+          "wins": 3,
+          "draws": 4,
+          "losses": 33,
+          "score": 0.125,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 40,
+          "avg_game_plies": 110.0
+        },
+        {
+          "opponent_elo": 1900,
+          "games": 40,
+          "wins": 4,
+          "draws": 4,
+          "losses": 32,
+          "score": 0.15,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 40,
+          "avg_game_plies": 107.5
+        }
+      ],
+      "elo": {
+        "display": "1406 (95% CI 1339-1471)",
+        "elo": 1406,
+        "ci_low": 1339,
+        "ci_high": 1471
+      },
+      "move_cost": {
+        "moves": 2142,
+        "searched_moves": 0,
+        "scoring_calls": 51957,
+        "scoring_tokens": 14945185,
+        "positions_scored": 2142,
+        "move_seconds": 3533.8,
+        "calls_per_move": 24.26,
+        "tokens_per_move": 6977.2,
+        "seconds_per_move": 1.65,
+        "positions_per_move": 1.0,
+        "rungs_measured": [
+          "1900"
+        ]
+      }
+    },
+    "search": {
+      "policy": "shipped argmax-legal on every move (always-score) + finishing guards (mate, draw) + 2-ply self-search(K=4, j=4, lambda=1, margin_topj)",
+      "levels": [
+        {
+          "opponent_elo": 1320,
+          "games": 40,
+          "wins": 16,
+          "draws": 7,
+          "losses": 17,
+          "score": 0.4875,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 40,
+          "avg_game_plies": 115.9
+        },
+        {
+          "opponent_elo": 1500,
+          "games": 40,
+          "wins": 11,
+          "draws": 1,
+          "losses": 28,
+          "score": 0.2875,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 40,
+          "avg_game_plies": 92.6
+        },
+        {
+          "opponent_elo": 1700,
+          "games": 40,
+          "wins": 5,
+          "draws": 4,
+          "losses": 31,
+          "score": 0.175,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 40,
+          "avg_game_plies": 105.4
+        },
+        {
+          "opponent_elo": 1900,
+          "games": 40,
+          "wins": 3,
+          "draws": 6,
+          "losses": 31,
+          "score": 0.15,
+          "fallback_games": 0,
+          "fallback_fire_rate": 0.0,
+          "honest_completions": 40,
+          "avg_game_plies": 108.6
+        }
+      ],
+      "elo": {
+        "display": "1379 (95% CI 1310-1445)",
+        "elo": 1379,
+        "ci_low": 1310,
+        "ci_high": 1445
+      },
+      "move_cost": {
+        "moves": 6116,
+        "searched_moves": 5854,
+        "scoring_calls": 870294,
+        "scoring_tokens": 279770756,
+        "positions_scored": 28890,
+        "move_seconds": 30822.17,
+        "calls_per_move": 142.3,
+        "tokens_per_move": 45744.1,
+        "seconds_per_move": 5.04,
+        "positions_per_move": 4.72,
+        "rungs_measured": [
+          "1500",
+          "1700",
+          "1900"
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "oneply_elo": 1406,
+    "oneply_display": "1406 (95% CI 1339-1471)",
+    "search_elo": 1379,
+    "search_display": "1379 (95% CI 1310-1445)",
+    "delta_elo": -27,
+    "ci_overlap": true,
+    "search_arm_searched_fraction": 0.957,
+    "cost_multiple_calls": 5.87,
+    "cost_multiple_tokens": 6.56,
+    "cost_multiple_seconds": 3.05
+  },
+  "checkpoint": "commscale5_sft-3e25da17",
+  "sampler_path": "tinker://sample-6e8185402d17:train:0/sampler_weights/chess-sft-sampler-e73ece06",
+  "levels": "1320,1500,1700,1900",
+  "games_per_rung": 40,
+  "search_knobs": {
+    "candidates": 4,
+    "replies": 4,
+    "lambda": 1.0,
+    "variant": "margin_topj"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "checkpoint_id": "mixf2_sft-ac642915",
+  "sampler_path": "tinker://sample-576520382c2e:train:0/sampler_weights/chess-sft-sampler-63a0a197",
+  "corpus_report": {
+    "out_path": "chess-trainer/artifacts/mix_frontier2_dataset.jsonl",
+    "general_offset": 24520000,
+    "terse_rows": 180000,
+    "cot_rows": 12083,
+    "cot_ply_coverage": {
+      "min_ply": 0,
+      "median_ply": 11,
+      "max_ply": 39,
+      "frac_ply_ge_20": 0.2952,
+      "frac_ply_ge_30": 0.141
+    },
+    "cot_generation_stats": {
+      "positions": 18213,
+      "accepted": 12587,
+      "prompts_sent": 12891,
+      "input_tokens": 7336189,
+      "output_tokens": 23622134,
+      "chunks": 15,
+      "acceptance_rate": 0.6911
+    },
+    "total_rows": 192083,
+    "cot_fraction": 0.0629,
+    "steps": 1501,
+    "disjointness": {
+      "terse": "cache tail rows [offset, offset+new) of the append-only dedup-by-FEN general cache -- disjoint from all prior runs' rows [0, offset) by construction",
+      "cot": "filter-seeded from mixfrontier_cot_gpt-5.6-luna_cp40_mp40_s9000 (regraded under the current gate) + fresh frontier explore-game lineage, seeds 20000+, plies [0, 40); FEN-deduped within the slice"
+    },
+    "build_minutes": 14.0
+  },
+  "bench_games": 20,
+  "greedy": {
+    "completion_rate": 0.55,
+    "match_score": 0.325,
+    "avg_game_plies": 102.7,
+    "games": 20,
+    "fallback_move_rate": 0.0,
+    "median_forfeit_ply": 96.0,
+    "scored_moves": 1025,
+    "blunder_rate": 0.1805,
+    "severe_blunder_rate": 0.0634
+  },
+  "sampled": {
+    "completion_rate": 0.7,
+    "match_score": 0.3,
+    "avg_game_plies": 118.4,
+    "games": 20,
+    "fallback_move_rate": 0.0,
+    "median_forfeit_ply": 101.0,
+    "scored_moves": 1182,
+    "blunder_rate": 0.1844,
+    "severe_blunder_rate": 0.0499
+  },
+  "native_eval_arms": {
+    "mix_terse": {
+      "label": "mixed SFT, terse prompt",
+      "completion": {
+        "completion_rate": 0.6666666666666666,
+        "match_score": 0.4166666666666667,
+        "avg_game_plies": 59.833333333333336,
+        "forfeit_plies": [
+          49,
+          74
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 1.0,
+        "illegal_rate": 0.0,
+        "avg_cp_loss": 63.4,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 0.99375,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 5.0,
+        "avg_seconds_per_move": 1.012313687801361,
+        "avg_reason_chars": 0.0,
+        "grounded_claims": 0,
+        "grounded_claim_rate": null
+      },
+      "samples": [
+        " h7h6\n",
+        " e4d5\n",
+        " b4a5\n"
+      ]
+    },
+    "mix_cot": {
+      "label": "mixed SFT, CoT prompt",
+      "completion": {
+        "completion_rate": 0.0,
+        "match_score": 0.0,
+        "avg_game_plies": 18.833333333333332,
+        "forfeit_plies": [
+          9,
+          10,
+          12,
+          17,
+          28,
+          37
+        ],
+        "games": 6
+      },
+      "move_quality": {
+        "n": 20,
+        "legal_rate": 0.85,
+        "illegal_rate": 0.15000000000000002,
+        "avg_cp_loss": 80.82352941176471,
+        "format_ok_rate": 1.0,
+        "fallback_legal_rate": 0.0
+      },
+      "sampled": {
+        "samples_per_position": 8,
+        "temperature": 0.5,
+        "sampled_legal_rate": 0.95,
+        "sampled_fallback_legal_rate": 0.0,
+        "vote_legal_rate": 1.0
+      },
+      "cost": {
+        "moves": 20,
+        "avg_completion_tokens": 129.4,
+        "avg_seconds_per_move": 6.26382839679718,
+        "avg_reason_chars": 451.45,
+        "grounded_claims": 89,
+        "grounded_claim_rate": 0.9550561797752809
+      },
+      "samples": [
+        " There are no checks, pins, or immediate captures; the position is quiet, with White\u2019s bishop on g5 eyeing the e7-pawn and Black\u2019s knight on c6 somewhat exposed. 3...h6 immediately attacks the bishop and gains a tempo while forcing it to spend a tempo relocating. The move also prevents White from consolidating comfortably with e4, whereas 3...e6 is solid but less active than the bishop\u2019s development. By contrast, 3...h6 merely drives the bishop away and allows White to consolidate with e3, so it is less precise.\n<move>h7h6</move>",
+        " There are no immediate checks; Black\u2019s bishop on g4 attacks the knight on f3, while White\u2019s e4-pawn attacks the d5-pawn, and Black\u2019s bishop on g4 attacks the knight on f3. White should play h3, attacking the bishop and gaining a tempo while preserving the option of developing. The move is safe because the bishop on e2 cannot be challenged by Black\u2019s bishop, while Black\u2019s bishop on g4 eyes the knight on f3. By contrast, 5.e5? dxe4 simply loses the e4-pawn without a clean recapture, while 5.Bg4 merely retreats and leaves Black\u2019s bishop alive.\n<move>h2h3</move>",
+        " There are no immediate checks; Black\u2019s a5-pawn attacks the b4-pawn, while White\u2019s rook on e3 attacks the e5-pawn, which is defended by the bishop on b7. 7.Rxb5 wins the loose pawn, and after ...axb4 Black can recapture with the a-pawn, White has exchanged a rook for a pawn. The alternative 7.bxa5 merely wins a pawn but leaves the b5-pawn alive and allows Black to consolidate with ...a4, so it is less effective.\n<move>e3b3</move>"
+      ]
+    }
+  },
+  "wide_bench": {
+    "games": 50,
+    "vs_stockfish_skill": 0,
+    "greedy": {
+      "completion_rate": 0.4,
+      "match_score": 0.11,
+      "avg_game_plies": 111.9,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 110.5,
+      "scored_moves": 2787,
+      "blunder_rate": 0.1636,
+      "severe_blunder_rate": 0.0545
+    },
+    "sampled": {
+      "completion_rate": 0.82,
+      "match_score": 0.47,
+      "avg_game_plies": 116.7,
+      "games": 50,
+      "fallback_move_rate": 0.0,
+      "median_forfeit_ply": 133.0,
+      "scored_moves": 2918,
+      "blunder_rate": 0.1748,
+      "severe_blunder_rate": 0.06
+    }
+  },
+  "verdict": "GATE FAILED -- frontier-distilled slice did not hold the mix baseline",
+  "verdict_path": "chess-trainer/docs/research/MIX_FRONTIER2_VERDICT.md"
+}

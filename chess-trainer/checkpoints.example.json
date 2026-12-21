@@ -1,0 +1,15 @@
+{
+  "registry": {
+    "default": "example",
+    "checkpoints": [
+      {
+        "id": "example",
+        "stage": "sft",
+        "label": "Format example only — replace with your own sampler",
+        "sampler_path": "tinker://sample-run/sampler_weights/example",
+        "modes": ["terse"],
+        "metrics": {}
+      }
+    ]
+  }
+}

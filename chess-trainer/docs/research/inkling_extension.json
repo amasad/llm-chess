@@ -1,0 +1,37 @@
+{
+  "parent": "tinker://sample-45b1156cc54e:train:0/weights/inkling-50000",
+  "key": "example/local-data",
+  "sha": "27222ba75298e7828ae666d077a0c67f838587d38917c9892f36bc7d8a7ccac9",
+  "proof": {
+    "key": "lichess_nov26_sf6k_inkling",
+    "lane": "lichess_nov26_sf6k_inkling",
+    "label": "",
+    "emitted_rows": 50000,
+    "unique_emitted_rows": 50000,
+    "internal_repeat_rows": 0,
+    "identity_repeat_rows": 0,
+    "pigeonhole_repeat_rows": 0,
+    "repeated_rows": 0,
+    "fresh_rows": 50000,
+    "declared_repeats": 0,
+    "pool_rows": 100000,
+    "unused_rows_before": 50000,
+    "consumed_rows_before": 50000,
+    "consumption_exact": true,
+    "ok": true
+  },
+  "rows": 100000,
+  "tokens": 13937041,
+  "explanation_loss_tokens": 403399,
+  "mid": "tinker://sample-78c3d577a233:train:0/weights/ink-75000",
+  "state": "tinker://sample-78c3d577a233:train:0/weights/ink-100000",
+  "path": "tinker://sample-78c3d577a233:train:0/sampler_weights/ink-100k",
+  "recorded": true,
+  "metrics": {
+    "greedy": 97,
+    "sampled": 85,
+    "close": 43,
+    "blunders": 62,
+    "best": 26
+  }
+}

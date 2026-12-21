@@ -1,0 +1,318 @@
+{
+  "arms": {
+    "control": {
+      "bench": {
+        "blunder_rate": 0.19517102615694165,
+        "blunder_rate_ci95": [
+          0.17316133377816875,
+          0.22078532657952868
+        ],
+        "divergence_rate": 0.1741,
+        "games": 50,
+        "match_score": 0.31,
+        "match_score_ci95": [
+          0.22,
+          0.4
+        ],
+        "severe_blunder_rate": 0.06304493628437291,
+        "severe_blunder_rate_ci95": [
+          0.05217920139055357,
+          0.07697332230449021
+        ]
+      },
+      "checkpoint_id": "lpctl_sft-8b5da9c6",
+      "cot": {
+        "avg_reason_chars": 774.6833333333333,
+        "best_move_rate": 0.3492063492063492,
+        "blunder_rate": 0.2222222222222222,
+        "greedy_format_ok_rate": 0.5666666666666667,
+        "greedy_format_rate": 0.5666666666666667,
+        "greedy_legal_rate": 0.525,
+        "grounded_claim_rate": null,
+        "grounded_claims": 0,
+        "mate_avoided_rate": 0.4666666666666667,
+        "mate_found_rate": null,
+        "mean_regret_cp": 883.2698412698413,
+        "median_regret_cp": 32,
+        "positions": 120,
+        "sampled_legal_rate": 0.9333333333333333,
+        "severe_blunder_rate": 0.1746031746031746,
+        "top3_rate": 0.5396825396825397
+      },
+      "ranking": {
+        "blunder_probability": 0.6381417611623047,
+        "expected_cp_regret": 1018.3374264383759,
+        "mean_legal_entropy": 1.4307611590937412,
+        "positions": 72,
+        "ranking_change": {
+          "mean_abs_probability_change": 0.03753122749654167,
+          "mean_kl_from_parent": 0.46982274892098164,
+          "top_choice_changed": 0.4444444444444444,
+          "top_choice_improved": 0.25,
+          "top_choice_worsened": 0.18055555555555555
+        },
+        "severe_blunder_probability": 0.3270857815329474,
+        "top_choice_agreement": 0.16666666666666666
+      },
+      "sampler_path": "tinker://sample-61bbb653ae4b:train:0/sampler_weights/legal-policy-control-sampler-329afdf8"
+    },
+    "treatment": {
+      "bench": {
+        "blunder_rate": 0.19868852459016392,
+        "blunder_rate_ci95": [
+          0.17509777680940702,
+          0.2229327587991231
+        ],
+        "divergence_rate": 0.1997,
+        "games": 50,
+        "match_score": 0.38,
+        "match_score_ci95": [
+          0.27,
+          0.49
+        ],
+        "severe_blunder_rate": 0.06032786885245902,
+        "severe_blunder_rate_ci95": [
+          0.050879114771236626,
+          0.07107561744115382
+        ]
+      },
+      "checkpoint_id": "lptrt_sft-3364ba65",
+      "cot": {
+        "avg_reason_chars": 1502.725,
+        "best_move_rate": 0.0,
+        "blunder_rate": 0.0,
+        "greedy_format_ok_rate": 0.0,
+        "greedy_format_rate": 0.0,
+        "greedy_legal_rate": 0.0,
+        "grounded_claim_rate": null,
+        "grounded_claims": 0,
+        "mate_avoided_rate": 0.0,
+        "mate_found_rate": null,
+        "mean_regret_cp": null,
+        "median_regret_cp": null,
+        "positions": 120,
+        "sampled_legal_rate": 0.9416666666666667,
+        "severe_blunder_rate": 0.0,
+        "top3_rate": 0.0
+      },
+      "ranking": {
+        "blunder_probability": 0.6235075438937137,
+        "expected_cp_regret": 966.8839839358908,
+        "mean_legal_entropy": 1.899649978804994,
+        "positions": 72,
+        "ranking_change": {
+          "mean_abs_probability_change": 0.02356272663157859,
+          "mean_kl_from_parent": 0.17757835823534734,
+          "top_choice_changed": 0.3194444444444444,
+          "top_choice_improved": 0.19444444444444445,
+          "top_choice_worsened": 0.125
+        },
+        "severe_blunder_probability": 0.3220149007882838,
+        "top_choice_agreement": 0.16666666666666666
+      },
+      "sampler_path": "tinker://sample-2521ce1ea14d:train:0/sampler_weights/legal-policy-treatment-sampler-d539d908"
+    }
+  },
+  "baseline": {
+    "bench": {
+      "blunder_rate": 0.17291371994342292,
+      "blunder_rate_ci95": [
+        0.15450631850613883,
+        0.19293597644363902
+      ],
+      "divergence_rate": 0.2694,
+      "games": 50,
+      "match_score": 0.62,
+      "match_score_ci95": [
+        0.51,
+        0.73
+      ],
+      "severe_blunder_rate": 0.05551626591230552,
+      "severe_blunder_rate_ci95": [
+        0.0454385967213803,
+        0.06690728233739539
+      ]
+    },
+    "cot": {
+      "avg_reason_chars": 1245.0083333333334,
+      "best_move_rate": 0.3875,
+      "blunder_rate": 0.125,
+      "greedy_format_ok_rate": 0.6666666666666666,
+      "greedy_format_rate": 0.6666666666666666,
+      "greedy_legal_rate": 0.6666666666666666,
+      "grounded_claim_rate": 1.0,
+      "grounded_claims": 14,
+      "mate_avoided_rate": 0.5333333333333333,
+      "mate_found_rate": null,
+      "mean_regret_cp": 196.4375,
+      "median_regret_cp": 11.5,
+      "positions": 120,
+      "sampled_legal_rate": 0.9666666666666667,
+      "severe_blunder_rate": 0.0875,
+      "top3_rate": 0.6125
+    },
+    "ranking": {
+      "blunder_probability": 0.6249989812894231,
+      "expected_cp_regret": 1013.2201668783362,
+      "mean_legal_entropy": 2.1887629406243523,
+      "positions": 72,
+      "severe_blunder_probability": 0.3274192220512316,
+      "top_choice_agreement": 0.125
+    }
+  },
+  "clustered_difference": {
+    "blunder_rate": {
+      "ci95": [
+        -0.030080653899386932,
+        0.036634028613402286
+      ],
+      "delta": 0.0035174984332222714,
+      "probability_below_zero": 0.4152
+    },
+    "match_score": {
+      "ci95": [
+        -0.07,
+        0.21999999999999997
+      ],
+      "delta": 0.07,
+      "probability_below_zero": 0.1508
+    },
+    "severe_blunder_rate": {
+      "ci95": [
+        -0.01941868733575831,
+        0.013038317912423035
+      ],
+      "delta": -0.00271706743191389,
+      "probability_below_zero": 0.6174
+    }
+  },
+  "default_after": "mixf_fw-381e94c3",
+  "default_before": "mixf_fw-381e94c3",
+  "default_unchanged": true,
+  "inputs": {
+    "commentary_key": "commentary_cot_cp15_all",
+    "hard_key": "mistake_mix_sft_35d76d5f_cp100_g4000",
+    "rehearsal_key": "rehearsal_commscale_n1000_cp40"
+  },
+  "pack_meta": {
+    "candidates_scored": 1800,
+    "exhausted": true,
+    "final_positions": 360,
+    "hard_key": "mistake_mix_sft_35d76d5f_cp100_g4000",
+    "holdout_fraction": 0.2,
+    "improvement_mix": 0.8,
+    "key": "legal_policy_pack_commscale_sft_bf6c5d9c_n360_h20_d12_s297_cfg0d5cd9f83558",
+    "max_candidates": 1800,
+    "params": {
+      "final_positions": 360,
+      "hard_key": "mistake_mix_sft_35d76d5f_cp100_g4000",
+      "holdout_fraction": 0.2,
+      "improvement_mix": 0.8,
+      "max_candidates": 1800,
+      "parent_id": "commscale_sft-bf6c5d9c",
+      "parent_sampler": "tinker://sample-040bcd14ea7b:train:0/sampler_weights/chess-sft-sampler-1e66eaff",
+      "parent_state": "tinker://sample-040bcd14ea7b:train:0/weights/chess-sft-final",
+      "schema": 1,
+      "score_depth": 12,
+      "seed": 297,
+      "uniform_floor": 0.02,
+      "value_temperature_cp": 120.0
+    },
+    "parent_id": "commscale_sft-bf6c5d9c",
+    "parent_lineage": {
+      "commentary_key": "commentary_cot_cp15_all",
+      "general_offset": 35760000,
+      "lora_rank": 128
+    },
+    "parent_sampler": "tinker://sample-040bcd14ea7b:train:0/sampler_weights/chess-sft-sampler-1e66eaff",
+    "parent_state": "tinker://sample-040bcd14ea7b:train:0/weights/chess-sft-final",
+    "phases": {
+      "endgame": 120,
+      "middlegame": 120,
+      "opening": 120
+    },
+    "rows": 360,
+    "score_depth": 12,
+    "seed": 297,
+    "severities": {
+      "blunder": 120,
+      "severe": 120,
+      "sound": 120
+    },
+    "signature": "0d5cd9f835585cff04639bdc87d5ba0da6917e7a996b91d35db0b198725f302b",
+    "splits": {
+      "holdout": 72,
+      "train": 288
+    },
+    "strata": {
+      "endgame|blunder": 40,
+      "endgame|severe": 40,
+      "endgame|sound": 40,
+      "middlegame|blunder": 40,
+      "middlegame|severe": 40,
+      "middlegame|sound": 40,
+      "opening|blunder": 40,
+      "opening|severe": 40,
+      "opening|sound": 40
+    },
+    "uniform_floor": 0.02,
+    "value_temperature_cp": 120.0
+  },
+  "parent": {
+    "id": "commscale_sft-bf6c5d9c",
+    "sampler": "tinker://sample-040bcd14ea7b:train:0/sampler_weights/chess-sft-sampler-1e66eaff",
+    "state": "tinker://sample-040bcd14ea7b:train:0/weights/chess-sft-final"
+  },
+  "schedule_meta": {
+    "commentary_fraction": 0.08,
+    "commentary_key": "commentary_cot_cp15_all",
+    "commentary_rows": 328,
+    "logical_batch": 4,
+    "pack_key": "legal_policy_pack_commscale_sft_bf6c5d9c_n360_h20_d12_s297_cfg0d5cd9f83558",
+    "params": {
+      "commentary_fraction": 0.08,
+      "commentary_key": "commentary_cot_cp15_all",
+      "cot_holdout": 120,
+      "logical_batch": 4,
+      "pack_signature": "0d5cd9f835585cff04639bdc87d5ba0da6917e7a996b91d35db0b198725f302b",
+      "rehearsal_key": "rehearsal_commscale_n1000_cp40",
+      "rows": 4096,
+      "schema": 1,
+      "seed": 297,
+      "target_share_overall": 0.25,
+      "train_checkpoint_every": 100
+    },
+    "rehearsal_key": "rehearsal_commscale_n1000_cp40",
+    "requested_target_share_overall": 0.25,
+    "rows": 4096,
+    "seed": 297,
+    "signature": "9dbc34d5575f716204936e5a92ad7753cccd444f89e2194b9423f75b7a62e309",
+    "target_share_of_terse": 0.2718,
+    "target_share_overall": 0.25,
+    "target_slots": 1024,
+    "terse_rows": 3768
+  },
+  "task": 297,
+  "verdict": {
+    "category": "merely sharpened existing beliefs",
+    "cot_guard_ok": false,
+    "cot_interface_guard": {
+      "cp_regret_worse": null,
+      "format_rate_drop": 0.566667,
+      "grounded_rate_drop": null,
+      "legal_rate_drop": 0.525
+    },
+    "decision_rule": {
+      "clustered_uncertainty": "game-clustered bootstrap CIs (games are the resampling unit)",
+      "positive_requires": "treatment-vs-control ranking regret AND blunder-probability improvement; >= 2pp game blunder reduction; match delta >= -0.05; CoT interface guard (legal/format no >5pp drop, regret no >25cp worse, groundedness no >10pp drop when defined)"
+    },
+    "game_blunder_rate_delta": 0.003517,
+    "game_blunder_reduction_ok": false,
+    "match_guard_ok": true,
+    "match_score_delta": 0.07,
+    "ranking_better": true,
+    "ranking_blunder_probability_delta": -0.014634,
+    "ranking_expected_cp_regret_delta": -51.453443
+  },
+  "verdict_path": "chess-trainer/docs/research/LEGAL_POLICY_VERDICT.md"
+}

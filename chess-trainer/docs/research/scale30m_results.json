@@ -1,0 +1,87 @@
+{
+  "verdict_100m": "GO",
+  "gate_rule": "GO if sampled completion >= 0.85 or greedy completion >= 0.40",
+  "gate_axis_cleared": "greedy",
+  "best_checkpoint": {
+    "checkpoint_id": "scale30m_sft-9af9e813",
+    "trajectory_step": 147712,
+    "sampler_path": "tinker://sample-c352eab9790b:train:0/sampler_weights/bench-scale30m_sft-147712-fb7e71",
+    "games_per_policy": 50,
+    "vs_stockfish_skill": 0,
+    "greedy": {
+      "completion_rate": 0.46,
+      "match_score": 0.13,
+      "avg_game_plies": 71.0,
+      "median_forfeit_ply": 73.0
+    },
+    "sampled": {
+      "policy": "shipped best-of-N legal majority vote",
+      "completion_rate": 0.68,
+      "match_score": 0.16,
+      "avg_game_plies": 88.3,
+      "median_forfeit_ply": 93.0
+    }
+  },
+  "final_epoch_checkpoint": {
+    "checkpoint_id": "scale30m_sft-1a6511f0",
+    "games_per_policy": 20,
+    "greedy": {
+      "completion_rate": 0.35,
+      "match_score": 0.0,
+      "avg_game_plies": 64.5,
+      "median_forfeit_ply": 58.0
+    },
+    "sampled": {
+      "policy": "shipped best-of-N legal majority vote",
+      "completion_rate": 0.8,
+      "match_score": 0.1,
+      "avg_game_plies": 82.7,
+      "median_forfeit_ply": 74.0
+    }
+  },
+  "corpus": {
+    "incremental_rows": 19998229,
+    "general_rows": 13698229,
+    "general_offset": 10000000,
+    "endgame_rows": 6300000,
+    "incremental_endgame_fraction": 0.315,
+    "cumulative_rows": 30198229,
+    "cumulative_endgame_rows": 6500000,
+    "cumulative_endgame_fraction": 0.2152,
+    "disjointness": {
+      "general": "append-only deduplicated Lichess-eval cache tail after the 10M offset",
+      "endgame": "fresh seed lineage deduplicated against seed 0 and all <=5-piece general-cache FENs"
+    }
+  },
+  "training": {
+    "provider": "tinker",
+    "warm_start": "scale10m_sft state checkpoint",
+    "lora_rank": 128,
+    "epochs": 1,
+    "batch_size": 128,
+    "learning_rate": 0.0002,
+    "steps": 156242,
+    "train_time_hours": 47.16
+  },
+  "baselines": {
+    "scale10m_best": {
+      "checkpoint_id": "scale10m_sft-057113c7",
+      "greedy_completion": 0.3,
+      "sampled_completion": 0.75,
+      "greedy_match_score": 0.025
+    },
+    "scale10m_final": {
+      "checkpoint_id": "scale10m_sft-2e7157aa",
+      "greedy_completion": 0.2,
+      "sampled_completion": 0.8
+    },
+    "endgame_heavy": {
+      "checkpoint_id": "eg15_sft-993f6d9e",
+      "corpus": "2M positions at 15% endgame, 74% of one epoch",
+      "greedy_completion": 0.15,
+      "sampled_completion": 0.5
+    }
+  },
+  "task_promoted_checkpoint": false,
+  "registry_default_at_campaign_close": "scale10m_sft-057113c7"
+}

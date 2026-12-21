@@ -1,0 +1,340 @@
+{
+  "primary": {
+    "summary": {
+      "holdout": {
+        "mates": 139,
+        "captures": 149,
+        "won_capture": 144,
+        "won_promotion": 139,
+        "outcomes": {
+          "repeated": 77,
+          "checkmate": 139,
+          "pawn_lost": 40
+        }
+      },
+      "geometry": {
+        "mates": 152,
+        "captures": 167,
+        "won_capture": 161,
+        "won_promotion": 152,
+        "outcomes": {
+          "repeated": 47,
+          "checkmate": 152,
+          "pawn_lost": 57
+        }
+      },
+      "champion": {
+        "mates": 236,
+        "captures": 249,
+        "won_capture": 246,
+        "won_promotion": 236,
+        "outcomes": {
+          "checkmate": 236,
+          "repeated": 20
+        }
+      },
+      "shuffle": {
+        "mates": 121,
+        "captures": 139,
+        "won_capture": 128,
+        "won_promotion": 121,
+        "outcomes": {
+          "checkmate": 121,
+          "pawn_lost": 67,
+          "repeated": 68
+        }
+      },
+      "wide": {
+        "mates": 236,
+        "captures": 249,
+        "won_capture": 246,
+        "won_promotion": 236,
+        "outcomes": {
+          "checkmate": 236,
+          "repeated": 20
+        }
+      },
+      "strict": {
+        "mates": 152,
+        "captures": 168,
+        "won_capture": 162,
+        "won_promotion": 152,
+        "outcomes": {
+          "checkmate": 152,
+          "repeated": 83,
+          "pawn_lost": 21
+        }
+      },
+      "size": {
+        "mates": 234,
+        "captures": 249,
+        "won_capture": 244,
+        "won_promotion": 234,
+        "outcomes": {
+          "checkmate": 234,
+          "repeated": 22
+        }
+      },
+      "base": {
+        "mates": 245,
+        "captures": 256,
+        "won_capture": 254,
+        "won_promotion": 245,
+        "outcomes": {
+          "checkmate": 245,
+          "repeated": 11
+        }
+      },
+      "locations": {
+        "mates": 227,
+        "captures": 240,
+        "won_capture": 237,
+        "won_promotion": 227,
+        "outcomes": {
+          "checkmate": 227,
+          "repeated": 22,
+          "pawn_lost": 7
+        }
+      },
+      "strict_rule": {
+        "mates": 198,
+        "captures": 213,
+        "won_capture": 208,
+        "won_promotion": 198,
+        "outcomes": {
+          "checkmate": 198,
+          "repeated": 29,
+          "pawn_lost": 29
+        }
+      }
+    },
+    "paired": {
+      "holdout": {
+        "gained": 98,
+        "lost": 1,
+        "pp": 37.890625,
+        "p": 3.155443620884047e-28
+      },
+      "geometry": {
+        "gained": 84,
+        "lost": 0,
+        "pp": 32.8125,
+        "p": 1.0339757656912846e-25
+      },
+      "base": {
+        "gained": 0,
+        "lost": 9,
+        "pp": -3.515625,
+        "p": 0.00390625
+      },
+      "locations": {
+        "gained": 11,
+        "lost": 2,
+        "pp": 3.515625,
+        "p": 0.0224609375
+      },
+      "shuffle": {
+        "gained": 116,
+        "lost": 1,
+        "pp": 44.921875,
+        "p": 1.4203733339855864e-33
+      }
+    },
+    "passed": false
+  },
+  "alternate": {
+    "summary": {
+      "holdout": {
+        "mates": 135,
+        "captures": 137,
+        "won_capture": 136,
+        "won_promotion": 135,
+        "outcomes": {
+          "repeated": 76,
+          "checkmate": 135,
+          "pawn_lost": 45
+        }
+      },
+      "geometry": {
+        "mates": 145,
+        "captures": 148,
+        "won_capture": 146,
+        "won_promotion": 145,
+        "outcomes": {
+          "repeated": 67,
+          "checkmate": 145,
+          "pawn_lost": 44
+        }
+      },
+      "champion": {
+        "mates": 251,
+        "captures": 253,
+        "won_capture": 252,
+        "won_promotion": 251,
+        "outcomes": {
+          "checkmate": 251,
+          "repeated": 5
+        }
+      },
+      "shuffle": {
+        "mates": 113,
+        "captures": 118,
+        "won_capture": 114,
+        "won_promotion": 113,
+        "outcomes": {
+          "checkmate": 113,
+          "pawn_lost": 59,
+          "repeated": 84
+        }
+      },
+      "wide": {
+        "mates": 250,
+        "captures": 252,
+        "won_capture": 251,
+        "won_promotion": 250,
+        "outcomes": {
+          "checkmate": 250,
+          "repeated": 5,
+          "pawn_lost": 1
+        }
+      },
+      "strict": {
+        "mates": 162,
+        "captures": 165,
+        "won_capture": 163,
+        "won_promotion": 162,
+        "outcomes": {
+          "checkmate": 162,
+          "repeated": 65,
+          "pawn_lost": 29
+        }
+      },
+      "size": {
+        "mates": 250,
+        "captures": 252,
+        "won_capture": 251,
+        "won_promotion": 250,
+        "outcomes": {
+          "checkmate": 250,
+          "repeated": 6
+        }
+      },
+      "base": {
+        "mates": 253,
+        "captures": 254,
+        "won_capture": 254,
+        "won_promotion": 253,
+        "outcomes": {
+          "repeated": 3,
+          "checkmate": 253
+        }
+      },
+      "locations": {
+        "mates": 235,
+        "captures": 238,
+        "won_capture": 236,
+        "won_promotion": 235,
+        "outcomes": {
+          "checkmate": 235,
+          "repeated": 13,
+          "pawn_lost": 8
+        }
+      },
+      "strict_rule": {
+        "mates": 207,
+        "captures": 210,
+        "won_capture": 208,
+        "won_promotion": 207,
+        "outcomes": {
+          "checkmate": 207,
+          "repeated": 20,
+          "pawn_lost": 29
+        }
+      }
+    },
+    "paired": {
+      "holdout": {
+        "gained": 117,
+        "lost": 1,
+        "pp": 45.3125,
+        "p": 7.162051980690033e-34
+      },
+      "geometry": {
+        "gained": 106,
+        "lost": 0,
+        "pp": 41.40625,
+        "p": 2.465190328815662e-32
+      },
+      "base": {
+        "gained": 2,
+        "lost": 4,
+        "pp": -0.78125,
+        "p": 0.6875
+      },
+      "locations": {
+        "gained": 16,
+        "lost": 0,
+        "pp": 6.25,
+        "p": 3.0517578125e-05
+      },
+      "shuffle": {
+        "gained": 139,
+        "lost": 1,
+        "pp": 53.90625,
+        "p": 2.023250774730744e-40
+      }
+    },
+    "passed": false
+  },
+  "overlap": {
+    "central": {
+      "fit": 16410,
+      "encoded": 27180,
+      "direct": 1372,
+      "direct_common": 1001,
+      "deep": 19531,
+      "deep_common": 15730
+    },
+    "wide": {
+      "fit": 33035,
+      "encoded": 42980,
+      "direct": 1372,
+      "direct_common": 1278,
+      "deep": 19531,
+      "deep_common": 18517
+    },
+    "strict": {
+      "fit": 5275,
+      "encoded": 8624,
+      "direct": 1372,
+      "direct_common": 0,
+      "deep": 19531,
+      "deep_common": 0
+    },
+    "size": {
+      "fit": 5275,
+      "encoded": 9971,
+      "direct": 1372,
+      "direct_common": 349,
+      "deep": 19531,
+      "deep_common": 5954
+    }
+  },
+  "guaranteed": {
+    "holdout": 53,
+    "geometry": 59,
+    "champion": 171,
+    "shuffle": 49,
+    "wide": 167,
+    "strict": 74,
+    "size": 144,
+    "base": 177,
+    "locations": 160,
+    "strict_rule": 125
+  },
+  "source": "8f8c55eddc4372f062516e489ecc2dd5e693afc23da47ed1a690c6086f0fd8f8",
+  "starts": "b2cf93dcc00bfc6a98a811a50e242799293b02d82ac367ccbc769da35c8a136d",
+  "weights": "0d63a9f1231f8b08c7f60fba0a726baddc9f30bee4bfeeb0c43bc1de8c96299a",
+  "games": "bc0e90b9f15a64ff5b61dd932c7c0a1d3100533299a18ce8b454aaf423143bdf",
+  "traces": "9f111948e243a85a1842104d1f95c0358932089a01f8b1a522c3fb7005c73875"
+}

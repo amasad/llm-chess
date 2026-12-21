@@ -1,0 +1,85 @@
+{
+  "task": 215,
+  "run_id": "mixed_rl",
+  "shakedown": false,
+  "warm_start": "mix_sft-35d76d5f",
+  "recipe": {
+    "provider": "tinker",
+    "lora_rank": 128,
+    "reward": "v2 regret-gated cp-regret (flat 20cp, clip 800cp, two-tier illegal band, legal-subset variance gating) + legality-gated reason bonus 0.1 + outcome/completion term w=0.5 (8-ply greedy self-continuation under the CoT prompt)",
+    "lr": "2e-5",
+    "entropy_coef": "0.03",
+    "onpolicy_plies": "0-60",
+    "chunks": 4,
+    "chunk_steps": 4,
+    "eval_games": 6,
+    "eval_positions": 20
+  },
+  "baseline": {
+    "cot_completion": 0.0,
+    "terse_completion": 0.833,
+    "reason_chars": 276.0,
+    "grounded_claim_rate": 0.917,
+    "source": "docs/research/mixed_sft_results.json (native_eval mix arms)"
+  },
+  "chunks_benched": [
+    {
+      "chunk": 1,
+      "steps_total": 4,
+      "sampler_path": "tinker://sample-8d477e15f0e6:train:0/sampler_weights/chess-rl-sampler-327febb9",
+      "cot": {
+        "completion_rate": 0.0,
+        "match_score": 0.0,
+        "games": 6,
+        "forfeit_plies": [
+          8,
+          11,
+          17,
+          19,
+          32,
+          44
+        ],
+        "median_forfeit_ply": 19,
+        "legal_rate": 0.9,
+        "fallback_legal_rate": 0.0,
+        "avg_cp_loss": 45.888888888888886,
+        "avg_reason_chars": 274.55,
+        "grounded_claim_rate": 0.9166666666666666,
+        "avg_completion_tokens": 95.3
+      },
+      "terse": {
+        "completion_rate": 0.16666666666666666,
+        "match_score": 0.16666666666666666,
+        "games": 6,
+        "forfeit_plies": [
+          24,
+          64,
+          71,
+          121,
+          121
+        ],
+        "median_forfeit_ply": 71,
+        "legal_rate": 1.0,
+        "fallback_legal_rate": 0.0,
+        "avg_cp_loss": 111.95,
+        "avg_reason_chars": 0.0,
+        "grounded_claim_rate": NaN,
+        "avg_completion_tokens": 5.0
+      },
+      "cot_samples": [
+        " Black to move in the opening. The strongest try is h6 (the pawn goes from h7 to h6), a rook-pawn push. Then it leaves Black with a slight edge (+0.35), for example h6 Bf4 e6 Nf3. e6 is a close second, but this is cleaner. I commit to it.\n<move>h7h6</move>",
+        " White to move in the opening. The strongest try is e5 (the pawn goes from e4 to e5), fighting for the centre. After it, it leaves White with a clear advantage (+1.56); play might continue e5 Ne4 d4 Nc6. d3 is a close second, but this is cleaner. I commit to it.\n<move>e4e5</move>",
+        " White to move in the opening. The strongest try is bxa5 (the pawn goes from b4 to a5, taking the pawn on a5), a rook-pawn push. After it, it leaves White with a clear advantage (+1.66); play might continue bxa5 d5 Nc4 Nf6. The alternative bxa5 is worse, giving up about 1.16 pawns. I commit to it.\n<move>b4a5</move>"
+      ]
+    }
+  ],
+  "stopped_early": "terse completion 17% fell below the 50% floor",
+  "best_chunk": 1,
+  "verdict": {
+    "moved_completion_off_zero": false,
+    "reasoning_preserved": true,
+    "terse_preserved": false,
+    "label": "Mixed-RL (task #215, 4 steps from mix_sft-35d76d5f): CoT completion 0% (base 0%), reason chars 275, grounded 92%, terse completion 17% -- negative result: completion never left 0%"
+  },
+  "finished": "2026-07-25T19:06:05Z"
+}

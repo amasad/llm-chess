@@ -1,0 +1,295 @@
+{
+  "generated": "2026-08-04T16:58:20Z",
+  "base_model": "Qwen/Qwen3-8B",
+  "corpus": {
+    "key": "egmix_dataset_s2000000",
+    "rows": 250000,
+    "source_rows": 2000000,
+    "path": "chess-trainer/artifacts/rank_ab_egmix_dataset_s2000000_n250000.jsonl",
+    "params": {
+      "total_rows": 2000000,
+      "general_rows": 1400000,
+      "endgame_rows": 600000,
+      "endgame_fraction": 0.3,
+      "post_blend_endgame_fraction": 0.276,
+      "endgame_slice_key": "egmix_endgame_slice_seed3000_s600000",
+      "shuffle_seed": 392,
+      "realistic_counters": true,
+      "general_offset": 39320000,
+      "cot": {
+        "cot_key": "commentary_cot_cp15_v5",
+        "cot_rows": 160000,
+        "cot_fraction": 0.08,
+        "total_rows": 2000000,
+        "opted_out": false,
+        "modes": [
+          "terse",
+          "cot"
+        ]
+      },
+      "steps": 15625,
+      "disjointness": "general = cache tail rows [offset, offset+general_rows) of the append-only dedup-by-FEN general cache; the offset must be past every prior lineage's consumption; endgame = fresh seed-lineage Syzygy rows FEN-deduped against every prior endgame_seed* cache and all <=5-piece general FENs in [0, offset+total)"
+    }
+  },
+  "control": 32,
+  "baseline_id": "commscale5_sft-3e25da17",
+  "arms": {
+    "32": {
+      "sampler_path": "tinker://sample-5652c18cf705:train:0/sampler_weights/chess-sft-sampler-b661a485",
+      "checkpoint_id": "rk32_sft-b69b67f8",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.0,
+          "match_score": 0.0,
+          "avg_game_plies": 12.3,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 10.0,
+          "scored_moves": 295,
+          "blunder_rate": 0.2407,
+          "severe_blunder_rate": 0.0746,
+          "reached_winning": 1,
+          "won_from_winning": 0,
+          "conversion_rate": 0.0,
+          "mate_in_one_offered": 1,
+          "mate_in_one_played": 0,
+          "mate_conversion_rate": 0.0
+        },
+        "sampled": {
+          "completion_rate": 0.24,
+          "match_score": 0.0,
+          "avg_game_plies": 44.1,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 35.0,
+          "scored_moves": 1090,
+          "blunder_rate": 0.3358,
+          "severe_blunder_rate": 0.1018,
+          "reached_winning": 1,
+          "won_from_winning": 0,
+          "conversion_rate": 0.0
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.17,
+          "avg_game_plies": 128.3,
+          "games": 50,
+          "fallback_move_rate": 0.4339,
+          "max_game_fallback_share": 0.625,
+          "scored_moves": 3199,
+          "blunder_rate": 0.2729,
+          "severe_blunder_rate": 0.1003,
+          "reached_winning": 5,
+          "won_from_winning": 0,
+          "conversion_rate": 0.0
+        },
+        "argmax_stats": {
+          "plies": 3199,
+          "greedy_legal": 1811,
+          "diverged": 730,
+          "greedy_illegal": 1388,
+          "divergence_rate": 0.4031,
+          "score_calls": 50371,
+          "calls_per_move": 15.7
+        },
+        "guard_fires": {
+          "mate-guard": 170
+        }
+      }
+    },
+    "64": {
+      "sampler_path": "tinker://sample-489dd8530074:train:0/sampler_weights/chess-sft-sampler-f1b9c11d",
+      "checkpoint_id": "rk64_sft-585c492e",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.0,
+          "match_score": 0.0,
+          "avg_game_plies": 17.0,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 14.0,
+          "scored_moves": 413,
+          "blunder_rate": 0.2663,
+          "severe_blunder_rate": 0.0581
+        },
+        "sampled": {
+          "completion_rate": 0.12,
+          "match_score": 0.0,
+          "avg_game_plies": 57.6,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 51.0,
+          "scored_moves": 1428,
+          "blunder_rate": 0.3543,
+          "severe_blunder_rate": 0.1008,
+          "reached_winning": 1,
+          "won_from_winning": 0,
+          "conversion_rate": 0.0
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.24,
+          "avg_game_plies": 146.6,
+          "games": 50,
+          "fallback_move_rate": 0.4203,
+          "max_game_fallback_share": 0.66,
+          "scored_moves": 3657,
+          "blunder_rate": 0.2879,
+          "severe_blunder_rate": 0.0976,
+          "reached_winning": 2,
+          "won_from_winning": 0,
+          "conversion_rate": 0.0
+        },
+        "argmax_stats": {
+          "plies": 3657,
+          "greedy_legal": 2120,
+          "diverged": 844,
+          "greedy_illegal": 1537,
+          "divergence_rate": 0.3981,
+          "score_calls": 58388,
+          "calls_per_move": 16.0
+        },
+        "guard_fires": {
+          "mate-guard": 204
+        }
+      }
+    },
+    "128": {
+      "sampler_path": "tinker://sample-12000326f2d0:train:0/sampler_weights/chess-sft-sampler-b3f8ebd0",
+      "checkpoint_id": "rk128_sft-26f0b7bd",
+      "wide_bench": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 0.0,
+          "match_score": 0.0,
+          "avg_game_plies": 15.9,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 13.0,
+          "scored_moves": 385,
+          "blunder_rate": 0.2519,
+          "severe_blunder_rate": 0.0545
+        },
+        "sampled": {
+          "completion_rate": 0.18,
+          "match_score": 0.0,
+          "avg_game_plies": 40.5,
+          "games": 50,
+          "fallback_move_rate": 0.0,
+          "median_forfeit_ply": 30.0,
+          "scored_moves": 1001,
+          "blunder_rate": 0.3467,
+          "severe_blunder_rate": 0.1259,
+          "reached_winning": 1,
+          "won_from_winning": 0,
+          "conversion_rate": 0.0
+        }
+      },
+      "wide_bench_argmax": {
+        "games": 50,
+        "vs_stockfish_skill": 0,
+        "greedy": {
+          "completion_rate": 1.0,
+          "match_score": 0.15,
+          "avg_game_plies": 106.6,
+          "games": 50,
+          "fallback_move_rate": 0.4051,
+          "max_game_fallback_share": 0.6154,
+          "scored_moves": 2656,
+          "blunder_rate": 0.2707,
+          "severe_blunder_rate": 0.0945,
+          "reached_winning": 10,
+          "won_from_winning": 0,
+          "conversion_rate": 0.0
+        },
+        "argmax_stats": {
+          "plies": 2656,
+          "greedy_legal": 1580,
+          "diverged": 635,
+          "greedy_illegal": 1076,
+          "divergence_rate": 0.4019,
+          "score_calls": 45473,
+          "calls_per_move": 17.1
+        },
+        "guard_fires": {
+          "mate-guard": 138
+        }
+      }
+    }
+  },
+  "ladder": {
+    "32": {
+      "display": "918 (95% CI 853-980; below the 962 calibration floor)",
+      "elo": 918,
+      "ci_low": 853,
+      "ci_high": 980,
+      "below_floor": true
+    },
+    "64": {
+      "display": "860 (95% CI 789-926; below the 962 calibration floor)",
+      "elo": 860,
+      "ci_low": 789,
+      "ci_high": 926,
+      "below_floor": true
+    },
+    "128": {
+      "display": "936 (95% CI 873-996; below the 962 calibration floor)",
+      "elo": 936,
+      "ci_low": 873,
+      "ci_high": 996,
+      "below_floor": true
+    }
+  },
+  "decision": {
+    "winner": 64,
+    "best": 64,
+    "control": 32,
+    "noise_threshold": 0.0194,
+    "noise_threshold_per_game": 0.1414,
+    "scored_moves": 2656,
+    "rank_matters": false,
+    "ordering": "inverted",
+    "ordering_detail": "rank 64 peaks at 0.240 while the top rank 128 scores 0.150, *below* the rank-32 control (0.170)",
+    "non_monotone": true,
+    "ladder_verdict": "contradicts",
+    "ladder_note": "the ladder disagrees -- rank 64 rates 860 Elo, below rank 128's 936, and below the rank-32 control's 918",
+    "ladder_contradicts": true,
+    "underpowered": false,
+    "control_plateaued": false,
+    "trends": {
+      "32": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "64": [
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "128": [
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ]
+    },
+    "notes": []
+  }
+}

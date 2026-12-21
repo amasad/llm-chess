@@ -1,0 +1,197 @@
+{
+  "generated": "2026-08-04T02:24:52Z",
+  "model_name": "Qwen/Qwen3-8B",
+  "forecast_rows": 250000,
+  "catalog": {
+    "deepseek-ai/DeepSeek-V3.1": {
+      "max_lora_rank": 64,
+      "max_context_length": 32768
+    },
+    "thinkingmachines/Inkling": {
+      "max_lora_rank": 64,
+      "max_context_length": 65536
+    },
+    "thinkingmachines/Inkling-Small": {
+      "max_lora_rank": 64,
+      "max_context_length": 65536
+    },
+    "thinkingmachines/Inkling-Small:peft:262144": {
+      "max_lora_rank": 64,
+      "max_context_length": 262144
+    },
+    "thinkingmachines/Inkling:peft:262144": {
+      "max_lora_rank": 64,
+      "max_context_length": 262144
+    },
+    "moonshotai/Kimi-K2.6": {
+      "max_lora_rank": 32,
+      "max_context_length": 32768
+    },
+    "moonshotai/Kimi-K2.6:peft:131072": {
+      "max_lora_rank": 32,
+      "max_context_length": 131072
+    },
+    "meta-llama/Llama-3.2-3B": {
+      "max_lora_rank": 128,
+      "max_context_length": 32768
+    },
+    "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16": {
+      "max_lora_rank": 64,
+      "max_context_length": 65536
+    },
+    "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16": {
+      "max_lora_rank": 64,
+      "max_context_length": 65536
+    },
+    "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16:peft:262144": {
+      "max_lora_rank": 64,
+      "max_context_length": 262144
+    },
+    "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
+      "max_lora_rank": 32,
+      "max_context_length": 65536
+    },
+    "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16:peft:262144": {
+      "max_lora_rank": 64,
+      "max_context_length": 262144
+    },
+    "Qwen/Qwen3-235B-A22B-Instruct-2507": {
+      "max_lora_rank": 64,
+      "max_context_length": 32768
+    },
+    "Qwen/Qwen3-30B-A3B": {
+      "max_lora_rank": 64,
+      "max_context_length": 32768
+    },
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": {
+      "max_lora_rank": 64,
+      "max_context_length": 32768
+    },
+    "Qwen/Qwen3-8B": {
+      "max_lora_rank": 128,
+      "max_context_length": 32768
+    },
+    "Qwen/Qwen3.5-35B-A3B-Base": {
+      "max_lora_rank": 64,
+      "max_context_length": 65536
+    },
+    "Qwen/Qwen3.5-397B-A17B": {
+      "max_lora_rank": 64,
+      "max_context_length": 65536
+    },
+    "Qwen/Qwen3.5-397B-A17B:peft:262144": {
+      "max_lora_rank": 128,
+      "max_context_length": 262144
+    },
+    "Qwen/Qwen3.5-4B": {
+      "max_lora_rank": 128,
+      "max_context_length": 65536
+    },
+    "Qwen/Qwen3.5-9B": {
+      "max_lora_rank": 128,
+      "max_context_length": 65536
+    },
+    "Qwen/Qwen3.5-9B-Base": {
+      "max_lora_rank": 128,
+      "max_context_length": 65536
+    },
+    "Qwen/Qwen3.6-27B": {
+      "max_lora_rank": 128,
+      "max_context_length": 65536
+    },
+    "Qwen/Qwen3.6-35B-A3B": {
+      "max_lora_rank": 64,
+      "max_context_length": 65536
+    },
+    "openai/gpt-oss-120b": {
+      "max_lora_rank": 32,
+      "max_context_length": 32768
+    },
+    "openai/gpt-oss-120b:peft:131072": {
+      "max_lora_rank": 32,
+      "max_context_length": 131072
+    },
+    "openai/gpt-oss-20b": {
+      "max_lora_rank": 32,
+      "max_context_length": 32768
+    }
+  },
+  "max_lora_rank": 128,
+  "throughput": {
+    "32": {
+      "steps_timed": 6,
+      "rounds_completed": 3,
+      "batch": 128,
+      "pipeline_depth": 3,
+      "tokens_per_batch": 16983,
+      "tokens_per_row": 132.7,
+      "seconds_per_step_samples": [
+        5.118,
+        3.369,
+        5.111
+      ],
+      "seconds_per_step_median": 5.111,
+      "seconds_per_step": 3.369,
+      "examples_per_hour": 136759,
+      "tokens_per_hour": 18145141
+    },
+    "64": {
+      "steps_timed": 6,
+      "rounds_completed": 3,
+      "batch": 128,
+      "pipeline_depth": 3,
+      "tokens_per_batch": 16983,
+      "tokens_per_row": 132.7,
+      "seconds_per_step_samples": [
+        5.414,
+        5.714,
+        4.252
+      ],
+      "seconds_per_step_median": 5.414,
+      "seconds_per_step": 4.252,
+      "examples_per_hour": 108384,
+      "tokens_per_hour": 14380320
+    },
+    "128": {
+      "steps_timed": 6,
+      "rounds_completed": 3,
+      "batch": 128,
+      "pipeline_depth": 3,
+      "tokens_per_batch": 16983,
+      "tokens_per_row": 132.7,
+      "seconds_per_step_samples": [
+        5.5,
+        6.662,
+        3.211
+      ],
+      "seconds_per_step_median": 5.5,
+      "seconds_per_step": 3.211,
+      "examples_per_hour": 143493,
+      "tokens_per_hour": 19038637
+    }
+  },
+  "forecast": {
+    "per_rank": {
+      "32": {
+        "rows": 250000,
+        "train_hours": 1.83,
+        "train_tokens": 33175000,
+        "usd": 14.6
+      },
+      "64": {
+        "rows": 250000,
+        "train_hours": 2.31,
+        "train_tokens": 33175000,
+        "usd": 14.6
+      },
+      "128": {
+        "rows": 250000,
+        "train_hours": 1.74,
+        "train_tokens": 33175000,
+        "usd": 14.6
+      }
+    },
+    "price_usd_per_mtok": 0.44,
+    "price_source": "Tinker published training price list (USD per 1M training tokens)"
+  }
+}
